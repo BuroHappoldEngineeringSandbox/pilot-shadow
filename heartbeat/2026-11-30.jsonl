@@ -1,0 +1,1 @@
+{"event": "workflow_dispatch", "healthy": true, "mode": "normal", "publish_started_at": "2026-11-30T15:57:22+00:00", "results": {"build": "success", "plan": "success", "validate": "success"}, "run_attempt": 1, "run_id": 46456168489}
