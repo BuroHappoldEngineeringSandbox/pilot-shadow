@@ -1,0 +1,15 @@
+name: canary
+
+# Target for the week-0 re-enable test. Disabling this one leaves the
+# heartbeat schedule, which week 0 is measuring, untouched.
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  canary:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "canary ran"

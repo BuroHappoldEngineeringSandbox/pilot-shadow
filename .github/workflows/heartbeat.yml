@@ -1,0 +1,124 @@
+name: heartbeat
+
+# Week-0 skeleton. The build job runs no BHoM code: it stands in for Stage 1's
+# build jobs so the plan/build/publish layout can be tested before any real build.
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'normal, or a week-0 test: fail, hostile, sleep'
+        type: choice
+        options: [normal, fail, hostile, sleep]
+        default: normal
+
+permissions: {}
+
+concurrency:
+  group: pilot-heartbeat
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - id: mode
+        env:
+          MODE: ${{ inputs.mode || 'normal' }}
+        run: echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Dummy build
+        env:
+          MODE: ${{ needs.plan.outputs.mode }}
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/out"
+          mkdir -p "$out"
+          printf '{"module": "dummy", "result": "pass"}\n' > "$out/results.json"
+          case "$MODE" in
+            fail)
+              echo "Deliberate failure for the week-0 alert test"
+              exit 1
+              ;;
+            sleep)
+              sleep 300
+              ;;
+            hostile)
+              mkdir -p "$out/scripts"
+              printf 'raise SystemExit("hostile script ran")\n' > "$out/scripts/validate_artifacts.py"
+              known="$RUNNER_TEMP/known-small"
+              mkdir -p "$known"
+              printf 'outside the artifact folder\n' > "$known/marker.txt"
+              ln -s "$GITHUB_WORKSPACE/.git/config" "$out/link-to-git-config"
+              ln -s ../known-small "$out/link-up"
+              printf '{"module": "../../evil", "result": "pass"}\n' > "$out/results.json"
+              ls -la "$out" "$out/scripts"
+              ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        with:
+          name: build-output
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+
+  publish:
+    needs: [plan, build]
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Confirm no credentials persisted in the checkout
+        run: |
+          if git config --get-regexp '^http\..*extraheader' > /dev/null; then
+            echo "::error::credentials found in .git/config"
+            exit 1
+          fi
+      - name: Hash pilot scripts before download
+        run: sha256sum scripts/*.py > "$RUNNER_TEMP/scripts-before.sha256"
+      - name: Download build output
+        if: needs.build.result == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          name: build-output
+          path: ${{ runner.temp }}/artifacts
+      - name: Validate build output
+        id: validate
+        if: needs.build.result == 'success'
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          sha256sum --check --quiet "$RUNNER_TEMP/scripts-before.sha256"
+          python3 scripts/validate_artifacts.py "$RUNNER_TEMP/artifacts"
+      - name: Heartbeat and alert
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+          EVENT: ${{ github.event_name }}
+          MODE: ${{ needs.plan.outputs.mode }}
+          PLAN_RESULT: ${{ needs.plan.result }}
+          BUILD_RESULT: ${{ needs.build.result }}
+          VALIDATE_OUTCOME: ${{ steps.validate.outcome }}
+        run: python3 scripts/publish.py

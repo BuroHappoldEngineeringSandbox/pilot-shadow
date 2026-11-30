@@ -1,0 +1,58 @@
+name: weekly-check
+
+# Re-enables pilot workflows that GitHub disabled for inactivity. Runs on the
+# push of the weekly report, never on the schedule it checks: a disabled
+# workflow cannot re-enable itself.
+
+on:
+  workflow_dispatch:
+    inputs:
+      include_manual:
+        description: 'Also re-enable workflows disabled by hand (week-0 test only)'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ['reports/**']
+
+permissions: {}
+
+concurrency:
+  group: pilot-weekly-check
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  reenable:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Re-enable disabled pilot workflows
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          INCLUDE_MANUAL: ${{ inputs.include_manual || false }}
+        run: |
+          set -euo pipefail
+          {
+            echo "| Workflow | State found | Action | Time (UTC) |"
+            echo "|---|---|---|---|"
+          } >> "$GITHUB_STEP_SUMMARY"
+          gh api "repos/$REPO/actions/workflows" --paginate \
+            --jq '.workflows[] | [.id, .path, .state] | @tsv' | tr -d '\r' |
+          while IFS=$'\t' read -r id path state; do
+            action="none"
+            if [ "$state" = "disabled_inactivity" ] || { [ "$state" = "disabled_manually" ] && [ "$INCLUDE_MANUAL" = "true" ]; }; then
+              gh api -X PUT "repos/$REPO/actions/workflows/$id/enable"
+              after=$(gh api "repos/$REPO/actions/workflows/$id" --jq .state)
+              action="re-enabled, state now $after"
+              if [ "$after" != "active" ]; then
+                echo "::error::$path still $after after re-enable"
+                exit 1
+              fi
+            fi
+            line="| $path | $state | $action | $(date -u +%Y-%m-%dT%H:%M:%SZ) |"
+            echo "$line"
+            echo "$line" >> "$GITHUB_STEP_SUMMARY"
+          done
