@@ -51,6 +51,9 @@ jobs:
           out="$RUNNER_TEMP/out"
           mkdir -p "$out"
           printf '{"module": "dummy", "result": "pass"}\n' > "$out/results.json"
+          printf 'dummy module\n' > "$RUNNER_TEMP/dummy.txt"
+          python3 -m zipfile -c "$out/dummy.zip" "$RUNNER_TEMP/dummy.txt"
+          (cd "$out" && sha256sum dummy.zip > hashes.sha256)
           case "$MODE" in
             fail)
               echo "Deliberate failure for the week-0 alert test"
@@ -71,11 +74,15 @@ jobs:
               ls -la "$out" "$out/scripts"
               ;;
           esac
+      # upload-artifact follows symlinks, so upload only a fresh, allowlisted copy.
+      - name: Stage allowlisted output
+        run: python3 scripts/stage_artifacts.py "$RUNNER_TEMP/out" "$RUNNER_TEMP/stage"
       - uses: actions/upload-artifact@v4
         with:
           name: build-output
-          path: ${{ runner.temp }}/out
+          path: ${{ runner.temp }}/stage
           if-no-files-found: error
+          retention-days: 1
 
   publish:
     needs: [plan, build]
