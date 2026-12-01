@@ -1,1 +1,2 @@
 {"event": "schedule", "healthy": true, "mode": "normal", "publish_started_at": "2026-12-01T05:44:17+00:00", "results": {"build": "success", "plan": "success", "validate": "success"}, "run_attempt": 1, "run_id": 46585101909}
+{"event": "workflow_dispatch", "healthy": false, "mode": "fail", "publish_started_at": "2026-12-01T10:12:28+00:00", "results": {"build": "failure", "plan": "success", "validate": "skipped"}, "run_attempt": 1, "run_id": 46624183352}
