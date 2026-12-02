@@ -70,7 +70,8 @@ def main(argv):
             files[entry["name"]] = base64.b64decode(data["content"]).decode("utf-8-sig")
     head = request("GET", f"repos/{INSTALLER}/commits/{ref}")["sha"]
     fleet = fleet_from_files(files)
-    fleet["installer"] = {"repo": INSTALLER, "ref": ref, "sha": head, "files": sorted(files)}
+    fleet["installer"] = {"repo": INSTALLER, "ref": ref, "sha": head, "files": sorted(files),
+                          "lists": {name: parse_lines(text) for name, text in sorted(files.items())}}
     with open(argv[1], "w", encoding="utf-8") as handle:
         json.dump(fleet, handle, indent=2)
     print(f"{len(fleet['repos'])} repos from {INSTALLER}@{head[:7]}")

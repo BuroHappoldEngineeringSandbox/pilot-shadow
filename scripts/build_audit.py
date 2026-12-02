@@ -30,13 +30,35 @@ def short(repo):
     return repo.split("/", 1)[1]
 
 
+def group_steps(results):
+    """One record per repo, merging repeated build steps in first-appearance order.
+
+    In installer order a repo can be built in several steps (an altConfigs entry
+    after its plain build). Per-repo answers use the merged record; anything
+    about write order uses the raw steps.
+    """
+    grouped, index = [], {}
+    for m in results["modules"]:
+        if m["repo"] not in index:
+            index[m["repo"]] = len(grouped)
+            grouped.append(dict(m, configs=list(m.get("configs", []))))
+            continue
+        record = grouped[index[m["repo"]]]
+        record["configs"] = record["configs"] + list(m.get("configs", []))
+        if m["status"] != "pass" and record["status"] == "pass":
+            record["status"] = m["status"]
+            record["first_error"] = m.get("first_error")
+    return grouped
+
+
 def repo_results(fleet_map, results):
     graph = {e["from"]: set() for e in fleet_map["edges"]}
     for e in fleet_map["edges"]:
         graph[e["from"]].add(e["to"])
-    status = {m["repo"]: m["status"] for m in results["modules"]}
+    modules = group_steps(results)
+    status = {m["repo"]: m["status"] for m in modules}
     rows, proposed = [], []
-    for m in results["modules"]:
+    for m in modules:
         upstream_failed = sorted(short(r) for r in closure(graph, m["repo"]) if status.get(r) != "pass")
         seconds = sum(c["restore"]["seconds"] + c["build"]["seconds"] for c in m.get("configs", []))
         error = m.get("first_error") or {}
@@ -63,7 +85,7 @@ def reference_records(results):
 
 
 def unresolved_answers(fleet_map, results):
-    by_module = {m["repo"]: m for m in results["modules"]}
+    by_module = {m["repo"]: m for m in group_steps(results)}
     resolved = {(mod, cfg, proj, stem(e["name"])) for mod, cfg, proj, e in reference_records(results)}
     rows = []
     for item in fleet_map["checks"]["unresolved"]:
@@ -167,7 +189,7 @@ def overwritten_files(results):
 def declared_unused_answers(fleet_map, results):
     order = fleet_map["order"]
     position = {r: i for i, r in enumerate(order, 1)}
-    status = {m["repo"]: m["status"] for m in results["modules"]}
+    status = {m["repo"]: m["status"] for m in group_steps(results)}
     rows = []
     for item in fleet_map["checks"]["declared_but_unused"]:
         x, y = item["repo"], item["declares"]
@@ -193,7 +215,7 @@ def predicted_against_actual(fleet_map, results):
         if row["in_main_solution"] and row["built"]:
             predicted.setdefault(row["repo"], set()).add(row["assembly"].lower())
     rows = []
-    for m in results["modules"]:
+    for m in group_steps(results):
         if m["status"] == "not_attempted":
             continue
         anywhere, assemblies = set(), set()
@@ -265,21 +287,92 @@ def render_build(analysis, results, run_url):
     return "\n".join(out).rstrip() + "\n"
 
 
+def compare_runs(a, b):
+    """Final ProgramData of run a against run b, per folder, with the writer of each differing file."""
+    fa, fb = a["programdata_final"], b["programdata_final"]
+    wa, wb = writers(a), writers(b)
+
+    def last(who, path):
+        w = who.get(path)
+        return f"{w[-1][1]} {w[-1][2]}" if w else ""
+
+    only_a = sorted(p for p in fa if p not in fb)
+    only_b = sorted(p for p in fb if p not in fa)
+    different = [{"path": p, "a": fa[p][:12], "b": fb[p][:12], "a written last by": last(wa, p),
+                  "b written last by": last(wb, p)} for p in sorted(fa) if p in fb and fa[p] != fb[p]]
+    folders = {}
+    for key, paths in (("only_in_a", only_a), ("only_in_b", only_b), ("different", [d["path"] for d in different])):
+        for path in paths:
+            folder = path.split("/", 1)[0]
+            folders.setdefault(folder, {"only_in_a": 0, "only_in_b": 0, "different": 0})[key] += 1
+    status_a = {m["repo"]: m["status"] for m in group_steps(a)}
+    status_b = {m["repo"]: m["status"] for m in group_steps(b)}
+    return {"only_in_a": only_a, "only_in_b": only_b, "different": different, "by_folder": folders,
+            "identical": sum(1 for p in fa if p in fb and fa[p] == fb[p]),
+            "files": {"a": len(fa), "b": len(fb)},
+            "status_differences": [{"repo": short(r), "a": status_a.get(r), "b": status_b.get(r)}
+                                   for r in sorted(set(status_a) | set(status_b)) if status_a.get(r) != status_b.get(r)]}
+
+
+def render_comparison(cmp, a_label, b_label):
+    folders = [dict(folder=f, **v) for f, v in sorted(cmp["by_folder"].items())]
+    upgrades = [d for d in cmp["different"] if d["path"].startswith("Upgrades/")]
+    upgrades += [{"path": p, "a": "absent", "b": "present"} for p in cmp["only_in_b"] if p.startswith("Upgrades/")]
+    upgrades += [{"path": p, "a": "present", "b": "absent"} for p in cmp["only_in_a"] if p.startswith("Upgrades/")]
+    verdict = ("The two orders leave identical ProgramData." if not (cmp["only_in_a"] or cmp["only_in_b"] or cmp["different"])
+               else "Build order changes what ProgramData holds, so the daily build uses the installer's order.")
+    out = ["", "# Build order: installer order against map order", "",
+           f"a = {a_label}; b = {b_label}. Final `C:\\ProgramData\\BHoM` compared file by file by hash. "
+           f"Files: a {cmp['files']['a']}, b {cmp['files']['b']}; identical {cmp['identical']}, "
+           f"different {len(cmp['different'])}, only in a {len(cmp['only_in_a'])}, only in b {len(cmp['only_in_b'])}.",
+           "", verdict, "", "## By folder", "", table(folders),
+           "## Upgrades", "", table(upgrades),
+           "## Every differing file", "", table(cmp["different"]),
+           "## Only in one run", "", table([{"path": p, "run": "a"} for p in cmp["only_in_a"]] +
+                                          [{"path": p, "run": "b"} for p in cmp["only_in_b"]]),
+           "## Build result differences", "", table(cmp["status_differences"])]
+    return "\n".join(out).rstrip() + "\n"
+
+
+def load(path):
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
 def main(argv):
-    if len(argv) != 5:
+    """build_audit.py <map.json> <results.json> <out-dir> <run-url> [map|installer] [<other-build.json>]
+
+    map (default): this run is the map-order build, written to build.json; an
+    installer-order build.json, if given, is compared against it.
+    installer: this run is written to build-installer-order.json and compared
+    against the map-order build.json, which must be given.
+    """
+    if len(argv) not in (5, 6, 7) or (len(argv) >= 6 and argv[5] not in ("map", "installer")):
         print(__doc__, file=sys.stderr)
         return 2
-    with open(argv[1], encoding="utf-8") as handle:
-        fleet_map = json.load(handle)
-    with open(argv[2], encoding="utf-8") as handle:
-        results = json.load(handle)
-    analysis = analyse(fleet_map, results)
+    fleet_map, results = load(argv[1]), load(argv[2])
+    order = argv[5] if len(argv) >= 6 else "map"
+    other = load(argv[6]) if len(argv) == 7 else None
+    if order == "installer" and other is None:
+        print("installer order needs the map-order build.json to compare against", file=sys.stderr)
+        return 2
     os.makedirs(argv[3], exist_ok=True)
-    with open(os.path.join(argv[3], "build.json"), "w", encoding="utf-8") as handle:
-        json.dump({"run": argv[4], "analysis": analysis, "results": results}, handle, indent=1, sort_keys=True)
+    this = {"run": argv[4], "order": order, "results": results}
+    if order == "map":
+        map_build, installer_build = dict(this, analysis=analyse(fleet_map, results)), other
+        with open(os.path.join(argv[3], "build.json"), "w", encoding="utf-8") as handle:
+            json.dump(map_build, handle, indent=1, sort_keys=True)
+    else:
+        map_build, installer_build = other, this
+        with open(os.path.join(argv[3], "build-installer-order.json"), "w", encoding="utf-8") as handle:
+            json.dump(installer_build, handle, indent=1, sort_keys=True)
+    text = render(fleet_map) + render_build(map_build["analysis"], map_build["results"], map_build["run"])
+    if installer_build:
+        text += render_comparison(compare_runs(map_build["results"], installer_build["results"]),
+                                  f"map order, {map_build['run']}", f"installer order, {installer_build['run']}")
     with open(os.path.join(argv[3], "audit.md"), "w", encoding="utf-8") as handle:
-        handle.write(render(fleet_map) + render_build(analysis, results, argv[4]))
-    print(json.dumps({k: len(v) for k, v in analysis.items()}))
+        handle.write(text)
+    print(json.dumps({k: len(v) for k, v in map_build["analysis"].items()}))
     return 0
 
 

@@ -41,7 +41,11 @@ def main(argv):
         return 2
     with open(argv[1], encoding="utf-8") as handle:
         data = json.load(handle)
-    wanted = [(r, None) if isinstance(r, str) else (r["repo"], r.get("head")) for r in data["repos"]]
+    wanted = []
+    for r in data["repos"]:
+        item = (r, None) if isinstance(r, str) else (r["repo"], r.get("head"))
+        if item[0] not in {w[0] for w in wanted}:
+            wanted.append(item)
     os.makedirs(argv[2], exist_ok=True)
     failures = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:

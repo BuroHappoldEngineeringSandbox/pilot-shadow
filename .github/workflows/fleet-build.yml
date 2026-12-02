@@ -1,12 +1,19 @@
 name: fleet-build
 
-# Component 1, post-build: build the installer fleet in map order at the heads
-# map/map.json evaluated, record outputs and reference resolution, and commit
-# map/build.json and an updated map/audit.md. Dispatch only.
+# Component 1, post-build: build the installer fleet at the heads map/map.json
+# evaluated, in map order or in the installer's own sequence, record outputs
+# and reference resolution, and commit the results and an updated
+# map/audit.md. Dispatch only.
 # The build job runs BHoM code with contents: read; only publish can write.
 
 on:
   workflow_dispatch:
+    inputs:
+      order:
+        description: 'map (dependencies first) or installer (the installer build sequence)'
+        type: choice
+        options: [map, installer]
+        default: map
 
 permissions: {}
 
@@ -24,7 +31,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 scripts/build_plan.py map/map.json "$RUNNER_TEMP/plan.json"
+      - env:
+          ORDER: ${{ inputs.order }}
+        run: python3 scripts/build_plan.py map/map.json "$RUNNER_TEMP/plan.json" "$ORDER"
       - uses: actions/upload-artifact@v4
         with:
           name: plan
@@ -84,13 +93,21 @@ jobs:
           sha256sum --check --quiet "$RUNNER_TEMP/scripts-before.sha256"
           python3 scripts/validate_artifacts.py "$RUNNER_TEMP/artifacts" build
       - name: Write the audit
+        env:
+          ORDER: ${{ inputs.order }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          python3 scripts/build_audit.py map/map.json "$RUNNER_TEMP/artifacts/results.json" "$RUNNER_TEMP/audit" \
-            "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          set -euo pipefail
+          if [ "$ORDER" = installer ]; then other=map/build.json; else other=map/build-installer-order.json; fi
+          args=(map/map.json "$RUNNER_TEMP/artifacts/results.json" "$RUNNER_TEMP/audit" "$RUN_URL" "$ORDER")
+          if [ -f "$other" ]; then args+=("$other"); fi
+          python3 scripts/build_audit.py "${args[@]}"
       - name: Commit build results
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          ORDER: ${{ inputs.order }}
         run: |
-          python3 scripts/commit_files.py main "map: fleet build results (run ${{ github.run_id }})" \
-            "map/build.json=$RUNNER_TEMP/audit/build.json" "map/audit.md=$RUNNER_TEMP/audit/audit.md"
+          if [ "$ORDER" = installer ]; then name=build-installer-order.json; else name=build.json; fi
+          python3 scripts/commit_files.py main "map: fleet build results, $ORDER order (run ${{ github.run_id }})" \
+            "map/$name=$RUNNER_TEMP/audit/$name" "map/audit.md=$RUNNER_TEMP/audit/audit.md"
