@@ -6391,6 +6391,9 @@
  ],
  "repos": {
   "BHoM/AGS_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6405,6 +6408,9 @@
    ]
   },
   "BHoM/BHoM": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [],
    "head": "f7ba043c70decbe1037e7843840c5123c91e33ce",
    "problems": [],
@@ -6414,6 +6420,9 @@
    ]
   },
   "BHoM/BHoM_Adapter": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6426,6 +6435,9 @@
    ]
   },
   "BHoM/BHoM_Datasets": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6438,6 +6450,9 @@
    ]
   },
   "BHoM/BHoM_Engine": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM"
    ],
@@ -6449,6 +6464,9 @@
    ]
   },
   "BHoM/BHoM_UI": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6463,6 +6481,9 @@
    ]
   },
   "BHoM/CSharp_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6475,6 +6496,9 @@
    ]
   },
   "BHoM/CarbonQueryDatabase_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6490,6 +6514,9 @@
    ]
   },
   "BHoM/Clipper_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6502,6 +6529,11 @@
    ]
   },
   "BHoM/ETABS_Toolkit": {
+   "configs": [
+    "Release",
+    "Release16",
+    "Release17"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6522,6 +6554,9 @@
    ]
   },
   "BHoM/EmbodiedSuffering_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6535,6 +6570,9 @@
    ]
   },
   "BHoM/Excel_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6548,6 +6586,9 @@
    ]
   },
   "BHoM/Excel_UI": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6563,6 +6604,9 @@
    ]
   },
   "BHoM/File_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6576,6 +6620,12 @@
    ]
   },
   "BHoM/GSA_Toolkit": {
+   "configs": [
+    "Release",
+    "Release87",
+    "Release101",
+    "Release102"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6595,6 +6645,9 @@
    ]
   },
   "BHoM/Grasshopper_UI": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6611,6 +6664,9 @@
    ]
   },
   "BHoM/HTTP_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6624,6 +6680,9 @@
    ]
   },
   "BHoM/IES_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6637,6 +6696,9 @@
    ]
   },
   "BHoM/Karamba3D_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6650,6 +6712,9 @@
    ]
   },
   "BHoM/LadybugTools_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6664,6 +6729,9 @@
    ]
   },
   "BHoM/LifeCycleAssessment_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6676,6 +6744,9 @@
    ]
   },
   "BHoM/Localisation_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6688,6 +6759,12 @@
    ]
   },
   "BHoM/Lusas_Toolkit": {
+   "configs": [
+    "Release",
+    "Release220",
+    "Release230",
+    "Release240"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6721,6 +6798,9 @@
    ]
   },
   "BHoM/MidasCivil_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6735,6 +6815,9 @@
    ]
   },
   "BHoM/Mongo_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6748,6 +6831,9 @@
    ]
   },
   "BHoM/OpenAI_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6761,6 +6847,9 @@
    ]
   },
   "BHoM/OpenStreetMap_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6773,6 +6862,9 @@
    ]
   },
   "BHoM/PowerPoint_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6787,6 +6879,9 @@
    ]
   },
   "BHoM/Psychrometrics_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine",
@@ -6800,6 +6895,9 @@
    ]
   },
   "BHoM/Python_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6812,6 +6910,9 @@
    ]
   },
   "BHoM/RAM_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6826,6 +6927,9 @@
    ]
   },
   "BHoM/RFEM5_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6839,6 +6943,11 @@
    ]
   },
   "BHoM/RFEM6_Toolkit": {
+   "configs": [
+    "Release",
+    "Release_V682",
+    "Release_V12"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6856,6 +6965,14 @@
    ]
   },
   "BHoM/Revit_Toolkit": {
+   "configs": [
+    "Release",
+    "Release2023",
+    "Release2024",
+    "Release2025",
+    "Release2026",
+    "Release2027"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6881,6 +6998,9 @@
    ]
   },
   "BHoM/Rhinoceros_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6893,6 +7013,9 @@
    ]
   },
   "BHoM/Robot_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6906,6 +7029,9 @@
    ]
   },
   "BHoM/SAP2000_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6920,6 +7046,9 @@
    ]
   },
   "BHoM/SAP_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6936,6 +7065,9 @@
    ]
   },
   "BHoM/SQLite_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6949,6 +7081,9 @@
    ]
   },
   "BHoM/STL_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6963,6 +7098,9 @@
    ]
   },
   "BHoM/Socket_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -6976,6 +7114,9 @@
    ]
   },
   "BHoM/TriangleNet_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -6988,6 +7129,9 @@
    ]
   },
   "BHoM/Versioning_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Engine"
@@ -7000,6 +7144,9 @@
    ]
   },
   "BHoM/XML_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",
@@ -7014,6 +7161,9 @@
    ]
   },
   "BHoM/iAuditor_Toolkit": {
+   "configs": [
+    "Release"
+   ],
    "dependencies": [
     "BHoM/BHoM",
     "BHoM/BHoM_Adapter",

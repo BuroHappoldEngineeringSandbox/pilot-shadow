@@ -275,4 +275,4 @@ Not SDK-style; need MSBuild rather than dotnet build.
 | BHoM/LifeCycleAssessment_Toolkit | BHoM/BHoM_Engine | declared | ProgramData HintPath | BHoM_Engine, Geometry_Engine, Matter_Engine, Physical_Engine, Spatial_Engine |
 | BHoM/Localisation_Toolkit | BHoM/BHoM | declared | ProgramData HintPath | BHoM, Quantities_oM |
 
-79 more rows in map.json.
+79 more rows in the JSON beside this file.
