@@ -35,7 +35,8 @@ def aggregate(dailies):
     return {
         "from": days[0]["date"] if days else None, "to": days[-1]["date"] if days else None,
         "days": len(days),
-        "runs": [{"date": d["date"], "run": d["run"].get("id"), "event": d["run"].get("event")} for d in days],
+        "runs": [{"date": d["date"], "run": d["run"].get("id"), "event": d["run"].get("event"),
+                  "note": d["run"].get("note")} for d in days],
         "repo_days": repo_days,
         "failing_repo_days": failing,
         "break_rate_per_repo_day": round(failing / repo_days, 3) if repo_days else None,

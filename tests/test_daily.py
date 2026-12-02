@@ -185,6 +185,13 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(daily["changes"]["count"], 3)
         self.assertEqual(daily["changes"]["commits"], 4)
 
+    def test_dispatch_note_is_reported(self):
+        plan = plan_fixture()
+        plan["run"]["note"] = "missed slot 2026-12-05"
+        daily = build_daily(plan, results_fixture(), None, {"event": "workflow_dispatch"})
+        self.assertIn("Note: missed slot 2026-12-05.", render_daily(daily))
+        self.assertEqual(aggregate([daily])["runs"][0]["note"], "missed slot 2026-12-05")
+
     def test_no_baseline(self):
         daily = build_daily(plan_fixture(previous_heads=False), results_fixture(), None,
                             {"event": "workflow_dispatch", "lag_hours": None, "scheduled_runs": [], "missed_slots": [],

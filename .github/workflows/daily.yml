@@ -6,11 +6,19 @@ name: daily
 # build: runs BHoM code (MSBuild evaluation and builds) with contents: read and
 #        hands results.json on as an allowlisted artifact.
 # publish: validates it, writes results/daily/<date>-<run>.json and .md.
-# The schedule is added at stop point 5, with config/daily.json schedule_start
-# set to its first slot date so missed days are counted from then.
+# Scheduled from 2026-12-03 (config/daily.json schedule_start), so missed days
+# are counted from then. A manual dispatch replacing a missed scheduled run
+# names the slot in its note; the slot still counts as missed.
 
 on:
+  schedule:
+    - cron: '17 3 * * *'
   workflow_dispatch:
+    inputs:
+      note:
+        description: 'Why this run was dispatched, e.g. "missed slot 2026-12-05"'
+        type: string
+        required: false
 
 permissions: {}
 
@@ -34,6 +42,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           RUN_ID: ${{ github.run_id }}
+          NOTE: ${{ inputs.note }}
         run: python3 scripts/daily_plan.py "$RUNNER_TEMP/daily-plan.json"
       - uses: actions/upload-artifact@v4
         with:

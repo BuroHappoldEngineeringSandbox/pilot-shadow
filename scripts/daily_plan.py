@@ -86,7 +86,8 @@ def make_plan(config, daily_dir, map_path):
                 changes[r] = changes_since(r, base["heads"][r], head)
     return {
         "date": day.isoformat(),
-        "run": {"id": run["id"], "event": run["event"], "created_at": run["created_at"], "url": run["html_url"]},
+        "run": {"id": run["id"], "event": run["event"], "created_at": run["created_at"], "url": run["html_url"],
+                "note": os.environ.get("NOTE") or None},
         "order": config["order"], "schedule_start": config.get("schedule_start"),
         "fleet": dict(fleet, installer_sha=fleet["installer"]["sha"]),
         "repos": [{"repo": r, "head": h} for r, h in sorted(heads.items())],

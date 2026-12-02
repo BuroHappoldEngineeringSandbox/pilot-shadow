@@ -117,7 +117,8 @@ def render_daily(daily):
            f"Run {run.get('url')} ({run.get('event')}), {daily['started_at']} to {daily['finished_at']}, "
            f"{daily.get('order')} order, installer list at `{(daily.get('installer_sha') or '')[:7]}`. "
            f"{counts['pass']} pass, {counts['fail']} fail, {counts['not_attempted']} not attempted. "
-           f"Restore and build {daily['build_minutes']} min.",
+           f"Restore and build {daily['build_minutes']} min."
+           + (f" Note: {run['note']}." if run.get("note") else ""),
            "", "Baseline for changes and attribution: " + (daily["baseline"]["source"] if daily["baseline"] else "none (first run)") + ".",
            "", "## Failures", "",
            table([{"repo": f["repo"], "config": f["config"], "first error": f["first_error"],
