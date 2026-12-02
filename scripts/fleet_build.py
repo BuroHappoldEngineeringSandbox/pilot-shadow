@@ -17,6 +17,7 @@ script exits non-zero only if the harness itself breaks.
 import datetime
 import hashlib
 import json
+import ntpath
 import os
 import re
 import shutil
@@ -103,7 +104,7 @@ def first_error(log_text, clone_root):
 
 
 def relative_paths(text, clone_root):
-    return text.replace(clone_root + os.sep, "").replace(clone_root, "")
+    return text.replace(clone_root + "\\", "").replace(clone_root, "")
 
 
 def read_log(path):
@@ -133,7 +134,7 @@ def classify_path(path):
 
 
 def is_watched(path, watch):
-    stem = os.path.splitext(os.path.basename(path))[0].lower()
+    stem = ntpath.splitext(ntpath.basename(path))[0].lower()
     lowered = path.lower()
     return stem in watch["names_lower"] or any(f"\\{p}\\" in lowered for p in watch["packages_lower"])
 
@@ -157,7 +158,7 @@ def resolve_references(msbuild, repo_dir, module, project, hasher, watch):
         kind = classify_path(full)
         counts[kind] = counts.get(kind, 0) + 1
         if kind == "programdata" or is_watched(full, watch):
-            entry = {"name": os.path.basename(full), "kind": kind, "path": relative_paths(full, os.path.dirname(repo_dir)),
+            entry = {"name": ntpath.basename(full), "kind": kind, "path": relative_paths(full, os.path.dirname(repo_dir)),
                      "sha256": hasher(full) if os.path.isfile(full) else None}
             recorded.append(entry)
     return {"ok": code == 0, "exit_code": code, "seconds": seconds, "counts": counts, "references": recorded}
