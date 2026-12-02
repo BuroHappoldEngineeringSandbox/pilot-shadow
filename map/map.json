@@ -2765,6 +2765,89 @@
    "userInterfaces.txt",
    "versioning.txt"
   ],
+  "lists": {
+   "adapterCore.txt": [
+    "BHoM/BHoM_Adapter",
+    "BHoM/CSharp_Toolkit",
+    "BHoM/Localisation_Toolkit"
+   ],
+   "alphaConfigs.txt": [],
+   "alphaIncludes.txt": [
+    "BHoM/AGS_Toolkit",
+    "BHoM/EmbodiedSuffering_Toolkit",
+    "BHoM/Karamba3D_Toolkit",
+    "BHoM/PowerPoint_Toolkit",
+    "BHoM/SAP_Toolkit",
+    "BHoM/SQLite_Toolkit"
+   ],
+   "altConfigs.txt": [
+    "BHoM/Revit_Toolkit/Release2023",
+    "BHoM/Revit_Toolkit/Release2024",
+    "BHoM/Revit_Toolkit/Release2025",
+    "BHoM/Revit_Toolkit/Release2026",
+    "BHoM/Revit_Toolkit/Release2027",
+    "BHoM/ETABS_Toolkit/Release",
+    "BHoM/ETABS_Toolkit/Release16",
+    "BHoM/ETABS_Toolkit/Release17",
+    "BHoM/Lusas_Toolkit/Release220",
+    "BHoM/Lusas_Toolkit/Release230",
+    "BHoM/Lusas_Toolkit/Release240",
+    "BHoM/GSA_Toolkit/Release87",
+    "BHoM/GSA_Toolkit/Release101",
+    "BHoM/GSA_Toolkit/Release102",
+    "BHoM/RFEM6_Toolkit/Release",
+    "BHoM/RFEM6_Toolkit/Release_V682",
+    "BHoM/RFEM6_Toolkit/Release_V12"
+   ],
+   "core.txt": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "dependencies.txt": [
+    "BHoM/Clipper_Toolkit",
+    "BHoM/Excel_Toolkit",
+    "BHoM/HTTP_Toolkit",
+    "BHoM/Psychrometrics_Toolkit",
+    "BHoM/Python_Toolkit",
+    "BHoM/Rhinoceros_Toolkit",
+    "BHoM/Socket_Toolkit",
+    "BHoM/TriangleNet_Toolkit"
+   ],
+   "include.txt": [
+    "BHoM/BHoM_Datasets",
+    "BHoM/CarbonQueryDatabase_Toolkit",
+    "BHoM/ETABS_Toolkit",
+    "BHoM/File_Toolkit",
+    "BHoM/GSA_Toolkit",
+    "BHoM/IES_Toolkit",
+    "BHoM/LadybugTools_Toolkit",
+    "BHoM/LifeCycleAssessment_Toolkit",
+    "BHoM/Lusas_Toolkit",
+    "BHoM/MidasCivil_Toolkit",
+    "BHoM/Mongo_Toolkit",
+    "BHoM/OpenAI_Toolkit",
+    "BHoM/OpenStreetMap_Toolkit",
+    "BHoM/RAM_Toolkit",
+    "BHoM/Revit_Toolkit",
+    "BHoM/RFEM5_Toolkit",
+    "BHoM/RFEM6_Toolkit",
+    "BHoM/Robot_Toolkit",
+    "BHoM/SAP2000_Toolkit",
+    "BHoM/STL_Toolkit",
+    "BHoM/XML_Toolkit",
+    "BHoM/iAuditor_Toolkit"
+   ],
+   "uiCore.txt": [
+    "BHoM/BHoM_UI"
+   ],
+   "userInterfaces.txt": [
+    "BHoM/Grasshopper_UI",
+    "BHoM/Excel_UI"
+   ],
+   "versioning.txt": [
+    "BHoM/Versioning_Toolkit"
+   ]
+  },
   "ref": "develop",
   "repo": "BHoM/BHoM_Installer",
   "sha": "1d302577e302bd338c4657a5cdefa137d97a5dad"
