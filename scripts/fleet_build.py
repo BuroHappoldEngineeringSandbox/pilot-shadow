@@ -1,6 +1,9 @@
-"""Build the fleet in map order on a Windows runner and record what happened.
+"""Build the fleet in plan order on a Windows runner and record what happened.
 
-usage: fleet_build.py <plan.json> <clones-dir> <out-dir>
+usage: fleet_build.py <plan.json> <clones-dir> <out-dir> [<map.json>]
+
+With a map, it is copied into results.json so the publish job can use the
+map evaluated at the same heads.
 
 Runs BHoM code: use only in a job with contents: read. Writes
 <out-dir>/results.json, the only output handed on.
@@ -265,7 +268,7 @@ def build_repo(entry, clones, msbuild, nuget, hasher, watch, state, logs):
 
 
 def main(argv):
-    if len(argv) != 4:
+    if len(argv) not in (4, 5):
         print(__doc__, file=sys.stderr)
         return 2
     with open(argv[1], encoding="utf-8") as handle:
@@ -299,7 +302,11 @@ def main(argv):
                    "image": os.environ.get("ImageOS", "") + " " + os.environ.get("ImageVersion", "")},
         "programdata_initial": initial,
         "programdata_final": {p: v["sha256"] for p, v in state["programdata"].items()},
+        "order": plan.get("order", "map"),
     }
+    if len(argv) == 5:
+        with open(argv[4], encoding="utf-8") as handle:
+            results["map"] = json.load(handle)
     with open(os.path.join(out_dir, "results.json"), "w", encoding="utf-8") as handle:
         json.dump(results, handle, indent=1)
     counts = {}

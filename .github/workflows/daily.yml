@@ -1,0 +1,133 @@
+name: daily
+
+# Stage 1 part B: report-only daily build of the installer repos at develop
+# heads. No known-good lists, no releases, no policies.
+# plan: pilot code and public data (heads, changes, pull requests, nuget.org).
+# build: runs BHoM code (MSBuild evaluation and builds) with contents: read and
+#        hands results.json on as an allowlisted artifact.
+# publish: validates it, writes results/daily/<date>-<run>.json and .md.
+# The schedule is added at stop point 5, with config/daily.json schedule_start
+# set to its first slot date so missed days are counted from then.
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pilot-daily
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Plan the build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        run: python3 scripts/daily_plan.py "$RUNNER_TEMP/daily-plan.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: daily-plan
+          path: ${{ runner.temp }}/daily-plan.json
+          if-no-files-found: error
+          retention-days: 7
+
+  build:
+    needs: plan
+    runs-on: windows-2025-vs2026
+    timeout-minutes: 300
+    permissions:
+      contents: read
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-plan
+          path: ${{ runner.temp }}/plan
+      - name: Clone at the planned heads
+        run: |
+          python scripts/clone_fleet.py "$env:RUNNER_TEMP\plan\daily-plan.json" "$env:RUNNER_TEMP\repos"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python scripts/daily_plan.py --fleet "$env:RUNNER_TEMP\plan\daily-plan.json" "$env:RUNNER_TEMP\fleet.json"
+      - name: Map the fleet at these heads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $msbuild = & $vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\**\Bin\MSBuild.exe" | Select-Object -First 1
+          if (-not $msbuild) { throw "MSBuild not located via vswhere" }
+          python scripts/evaluate_projects.py "$env:RUNNER_TEMP\fleet.json" "$env:RUNNER_TEMP\repos" "$env:RUNNER_TEMP\evaluation.json" $msbuild
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python scripts/fleet_map.py "$env:RUNNER_TEMP\evaluation.json" "$env:RUNNER_TEMP\map"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $order = (Get-Content config/daily.json | ConvertFrom-Json).order
+          python scripts/build_plan.py "$env:RUNNER_TEMP\map\map.json" "$env:RUNNER_TEMP\build-plan.json" $order
+      - name: Build the fleet
+        run: python scripts/fleet_build.py "$env:RUNNER_TEMP\build-plan.json" "$env:RUNNER_TEMP\repos" "$env:RUNNER_TEMP\out" "$env:RUNNER_TEMP\map\map.json"
+      # upload-artifact follows symlinks, so upload only a fresh, allowlisted copy.
+      - name: Stage allowlisted output
+        run: python scripts/stage_artifacts.py "$env:RUNNER_TEMP\out" "$env:RUNNER_TEMP\stage"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: build-output
+          path: ${{ runner.temp }}/stage
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: [plan, build]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Hash pilot scripts before download
+        run: sha256sum scripts/*.py > "$RUNNER_TEMP/scripts-before.sha256"
+      - uses: actions/download-artifact@v4
+        with:
+          name: build-output
+          path: ${{ runner.temp }}/artifacts
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-plan
+          path: ${{ runner.temp }}/plan
+      - name: Validate build output
+        run: |
+          set -euo pipefail
+          sha256sum --check --quiet "$RUNNER_TEMP/scripts-before.sha256"
+          python3 scripts/validate_artifacts.py "$RUNNER_TEMP/artifacts" build
+      - name: Write the daily record
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          mkdir -p results/daily
+          python3 scripts/daily_report.py "$RUNNER_TEMP/plan/daily-plan.json" "$RUNNER_TEMP/artifacts/results.json" \
+            results/daily "$RUNNER_TEMP/daily"
+      - name: Commit the daily record
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          args=()
+          for f in "$RUNNER_TEMP"/daily/*; do args+=("results/daily/$(basename "$f")=$f"); done
+          python3 scripts/commit_files.py main "results: daily build (run ${{ github.run_id }})" "${args[@]}"

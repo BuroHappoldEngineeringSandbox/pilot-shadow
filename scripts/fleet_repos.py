@@ -61,7 +61,14 @@ def main(argv):
     if len(argv) not in (2, 3):
         print(__doc__, file=sys.stderr)
         return 2
-    ref = argv[2] if len(argv) == 3 else "develop"
+    fleet = read_fleet(argv[2] if len(argv) == 3 else "develop")
+    with open(argv[1], "w", encoding="utf-8") as handle:
+        json.dump(fleet, handle, indent=2)
+    print(f"{len(fleet['repos'])} repos from {INSTALLER}@{fleet['installer']['sha'][:7]}")
+    return 0
+
+
+def read_fleet(ref):
     listing = request("GET", f"repos/{INSTALLER}/contents/IncludedRepos?ref={ref}")
     files = {}
     for entry in listing:
@@ -72,10 +79,7 @@ def main(argv):
     fleet = fleet_from_files(files)
     fleet["installer"] = {"repo": INSTALLER, "ref": ref, "sha": head, "files": sorted(files),
                           "lists": {name: parse_lines(text) for name, text in sorted(files.items())}}
-    with open(argv[1], "w", encoding="utf-8") as handle:
-        json.dump(fleet, handle, indent=2)
-    print(f"{len(fleet['repos'])} repos from {INSTALLER}@{head[:7]}")
-    return 0
+    return fleet
 
 
 if __name__ == "__main__":
