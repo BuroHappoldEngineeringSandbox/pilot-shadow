@@ -279,15 +279,15 @@ Not SDK-style; need MSBuild rather than dotnet build.
 
 # Fleet build
 
-Run: https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/46923921284. 2026-12-02T16:16:45+00:00 to 2026-12-02T16:28:29+00:00. Runner win25-vs2026 20261123.321.1, MSBuild 18.12.3.55912, NuGet Version: 8.0.0.137. Each repo in map order at the head the map evaluated; per configuration `nuget restore` then MSBuild on the main solution, as the installer does.
+Run: https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/46932179415. 2026-12-02T17:11:23+00:00 to 2026-12-02T17:21:01+00:00. Runner win25-vs2026 20261123.321.1, MSBuild 18.12.3.55912, NuGet Version: 8.0.0.137. Each repo in map order at the head the map evaluated; per configuration `nuget restore` then MSBuild on the main solution, as the installer does.
 
-Results: 45 pass. Restore and build time 8.4 min.
+Results: 45 pass. Restore and build time 7.8 min.
 
 ## Per-repo results
 
 | # | repo | result | configs | minutes | first error | failed upstream |
 |---|---|---|---|---|---|---|
-| 1 | BHoM | pass | Release:ok | 0.7 |  |  |
+| 1 | BHoM | pass | Release:ok | 0.5 |  |  |
 | 2 | BHoM_Datasets | pass | Release:ok | 0.1 |  |  |
 | 3 | BHoM_Engine | pass | Release:ok | 0.7 |  |  |
 | 4 | BHoM_Adapter | pass | Release:ok | 0.1 |  |  |
@@ -298,17 +298,17 @@ Results: 45 pass. Restore and build time 8.4 min.
 | 9 | Excel_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 10 | Excel_UI | pass | Release:ok | 0.1 |  |  |
 | 11 | File_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 12 | GSA_Toolkit | pass | Release:ok, Release87:ok, Release101:ok, Release102:ok | 0.3 |  |  |
+| 12 | GSA_Toolkit | pass | Release:ok, Release87:ok, Release101:ok, Release102:ok | 0.2 |  |  |
 | 13 | HTTP_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 14 | IES_Toolkit | pass | Release:ok | 0.2 |  |  |
-| 15 | Karamba3D_Toolkit | pass | Release:ok | 0.2 |  |  |
+| 14 | IES_Toolkit | pass | Release:ok | 0.1 |  |  |
+| 15 | Karamba3D_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 16 | LifeCycleAssessment_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 17 | Localisation_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 18 | AGS_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 19 | CarbonQueryDatabase_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 20 | ETABS_Toolkit | pass | Release:ok, Release16:ok, Release17:ok | 0.3 |  |  |
+| 20 | ETABS_Toolkit | pass | Release:ok, Release16:ok, Release17:ok | 0.2 |  |  |
 | 21 | iAuditor_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 22 | Lusas_Toolkit | pass | Release:ok, Release220:ok, Release230:ok, Release240:ok | 0.3 |  |  |
+| 22 | Lusas_Toolkit | pass | Release:ok, Release220:ok, Release230:ok, Release240:ok | 0.2 |  |  |
 | 23 | MidasCivil_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 24 | Mongo_Toolkit | pass | Release:ok | 0.2 |  |  |
 | 25 | OpenAI_Toolkit | pass | Release:ok | 0.1 |  |  |
@@ -319,17 +319,17 @@ Results: 45 pass. Restore and build time 8.4 min.
 | 30 | LadybugTools_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 31 | RAM_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 32 | RFEM5_Toolkit | pass | Release:ok | 0.2 |  |  |
-| 33 | RFEM6_Toolkit | pass | Release:ok, Release_V682:ok, Release_V12:ok | 0.4 |  |  |
+| 33 | RFEM6_Toolkit | pass | Release:ok, Release_V682:ok, Release_V12:ok | 0.3 |  |  |
 | 34 | Rhinoceros_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 35 | Grasshopper_UI | pass | Release:ok | 0.1 |  |  |
 | 36 | Robot_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 37 | SAP2000_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 38 | Socket_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 39 | Revit_Toolkit | pass | Release:ok, Release2023:ok, Release2024:ok, Release2025:ok, Release2026:ok, Release2027:ok | 1.2 |  |  |
-| 40 | SQLite_Toolkit | pass | Release:ok | 0.3 |  |  |
+| 39 | Revit_Toolkit | pass | Release:ok, Release2023:ok, Release2024:ok, Release2025:ok, Release2026:ok, Release2027:ok | 1.0 |  |  |
+| 40 | SQLite_Toolkit | pass | Release:ok | 0.4 |  |  |
 | 41 | TriangleNet_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 42 | STL_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 43 | Versioning_Toolkit | pass | Release:ok | 0.1 |  |  |
+| 43 | Versioning_Toolkit | pass | Release:ok | 0.4 |  |  |
 | 44 | XML_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 45 | SAP_Toolkit | pass | Release:ok | 0.2 |  |  |
 
@@ -510,7 +510,26 @@ Compiled against:
 
 None.
 
+### rfemwebservicelibrary
+
+Final copies:
+
+| programdata path | sha256 | written by (in order) | matches |
+|---|---|---|---|
+| Assemblies/RFEM6_Client/RFEM6_V12_11/RFEMWebServiceLibrary.dll | 80030c38f6cf | RFEM6_Toolkit Release | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.12.11\lib\net48\RFEMWebServiceLibrary.dll |
+| Assemblies/RFEM6_Client/RFEM6_V8_2/RFEMWebServiceLibrary.dll | 9ad1136580a2 | RFEM6_Toolkit Release_V682 | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.8.2\lib\net48\RFEMWebServiceLibrary.dll |
+
+Compiled against:
+
+| repo | config | project | compiled against | kind | sha256 |
+|---|---|---|---|---|---|
+| RFEM6_Toolkit | Release | RFEM6_Adapter/RFEM6_Adapter.csproj | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.12.11\lib\net48\RFEMWebServiceLibrary.dll | nuget_cache | 80030c38f6cf |
+| RFEM6_Toolkit | Release_V12 | RFEM6_Adapter/RFEM6_Adapter.csproj | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.12.11\lib\net48\RFEMWebServiceLibrary.dll | nuget_cache | 80030c38f6cf |
+| RFEM6_Toolkit | Release_V682 | RFEM6_Adapter/RFEM6_Adapter.csproj | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.8.2\lib\net48\RFEMWebServiceLibrary.dll | nuget_cache | 9ad1136580a2 |
+
 ### Package versions restored
+
+A meta-package such as Microsoft.Windows.Compatibility brings its DLLs through dependency packages, so it is not traced by name above; any collision it causes in ProgramData appears in the next section.
 
 | package | repo | project | config | restored version |
 |---|---|---|---|---|
@@ -550,6 +569,23 @@ None.
 | Microsoft.Windows.Compatibility | BHoM_Engine | Versioning_Engine/Versioning_Engine.csproj | Release | 5.0.2 |
 | Microsoft.Windows.Compatibility | SAP_Toolkit | Argyle_Adapter/Argyle_Adapter.csproj | Release | 6.0.9 |
 | Microsoft.Windows.Compatibility | SAP_Toolkit | SAP_Adapter/SAP_Adapter.csproj | Release | 6.0.9 |
+
+## ProgramData files overwritten during the build
+
+Written with different content by more than one build; the installer ships the last. Not predictable from the map: most are third-party copies that come from transitive packages.
+
+| programdata path | writes, in order | final | kind |
+|---|---|---|---|
+| Assemblies/GSA87_Adapter.dll | GSA_Toolkit Release 6763b335f09f; GSA_Toolkit Release87 d0127504408f | d0127504408f | configurations of one repo |
+| Assemblies/RFEM6_Engine.dll | RFEM6_Toolkit Release 4215dc75596f; RFEM6_Toolkit Release_V682 6d4849ac93fa; RFEM6_Toolkit Release_V12 e176e5461359 | e176e5461359 | configurations of one repo |
+| Assemblies/RFEM6_oM.dll | RFEM6_Toolkit Release 4f8beecc038e; RFEM6_Toolkit Release_V682 31e7895b8679; RFEM6_Toolkit Release_V12 32675a67efe1 | 32675a67efe1 | configurations of one repo |
+| Assemblies/Revit_Core_Adapter_2023.dll | Revit_Toolkit Release 0f708b48789f; Revit_Toolkit Release2023 7a60bbc18191 | 7a60bbc18191 | configurations of one repo |
+| Assemblies/Revit_Core_Engine_2023.dll | Revit_Toolkit Release 6c04f70a5d0b; Revit_Toolkit Release2023 67b2481f1a67 | 67b2481f1a67 | configurations of one repo |
+| Assemblies/System.Buffers.dll | CSharp_Toolkit Release 9444b5a41a81; Mongo_Toolkit Release c65fff603b28 | c65fff603b28 | different repos |
+| Assemblies/System.Memory.dll | CSharp_Toolkit Release 41b5e1a4c59a; Mongo_Toolkit Release d2e3949fcf3a | d2e3949fcf3a | different repos |
+| Assemblies/System.Runtime.CompilerServices.Unsafe.dll | BHoM_Engine Release fd67abc4c4af; Mongo_Toolkit Release 52fb179fb0ec | 52fb179fb0ec | different repos |
+| Assemblies/System.Text.Encoding.CodePages.dll | CSharp_Toolkit Release 809a9712030d; Mongo_Toolkit Release 51ce387387a8 | 51ce387387a8 | different repos |
+| Assemblies/System.Threading.Tasks.Extensions.dll | CSharp_Toolkit Release 1f54718bbab6; Mongo_Toolkit Release 09901f63ebc4 | 09901f63ebc4 | different repos |
 
 ## Declared but not reached: effect on build order
 
