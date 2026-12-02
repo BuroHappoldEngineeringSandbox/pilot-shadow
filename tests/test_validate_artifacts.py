@@ -117,6 +117,53 @@ class FindProblemsTests(ArtifactTestCase):
         self.assertProblem("zip for a module not in results.json: stranger.zip")
 
 
+class ProfileTests(ArtifactTestCase):
+    def write_map(self, data=None):
+        self.write("map.json", json.dumps(data if data is not None else
+                                          {k: {} for k in ("installer", "repos", "projects", "edges", "order", "checks")}))
+        self.write("audit.md", "# audit\n")
+
+    def test_results_object_with_modules_list_passes(self):
+        self.write("results.json", json.dumps({"modules": [{"module": "BHoM_Engine"}], "runner": "x"}))
+        self.assertEqual(find_problems(self.root), [])
+
+    def test_results_object_with_bad_module_is_rejected(self):
+        self.write("results.json", json.dumps({"modules": [{"module": "../x"}]}))
+        self.assertTrue(any("invalid module name" in p for p in find_problems(self.root)))
+
+    def test_map_profile_passes(self):
+        self.write_map()
+        self.assertEqual(find_problems(self.root, "map"), [])
+
+    def test_map_profile_rejects_build_files_and_extras(self):
+        self.write_map()
+        self.write("results.json", "{}")
+        self.assertIn("unexpected entry: results.json", find_problems(self.root, "map"))
+
+    def test_map_profile_needs_keys_and_both_files(self):
+        self.write("map.json", json.dumps({"installer": {}}))
+        problems = find_problems(self.root, "map")
+        self.assertTrue(any("lacks keys" in p for p in problems), problems)
+        self.assertIn("audit.md missing", problems)
+
+    def test_map_profile_rejects_non_utf8_audit(self):
+        self.write_map()
+        self.write("audit.md", bytes([0xFF, 0xFE, 0x00]) + b"bad")
+        self.assertTrue(any("not UTF-8" in p for p in find_problems(self.root, "map")))
+
+    def test_map_files_are_not_allowed_in_build_profile(self):
+        self.write_results("dummy")
+        self.write("audit.md", "x")
+        self.assertIn("unexpected entry: audit.md", find_problems(self.root))
+
+    def test_stage_map_profile(self):
+        self.write_map()
+        self.write("evaluation.json", "{}")
+        staged = os.path.join(self.tmp.name, "stage")
+        self.assertEqual(stage(self.root, staged, "map"), [])
+        self.assertEqual(sorted(os.listdir(staged)), ["audit.md", "map.json"])
+
+
 class StageTests(ArtifactTestCase):
     def setUp(self):
         super().setUp()

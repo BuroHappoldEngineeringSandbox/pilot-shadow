@@ -1,0 +1,82 @@
+name: map
+
+# Component 1, pre-build: evaluate every installer repo's projects at develop
+# heads and commit map/map.json and map/audit.md. Dispatch only.
+# MSBuild evaluation runs BHoM project files, so it gets contents: read and
+# hands its output on as an allowlisted artifact; only publish can write.
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pilot-map
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  evaluate:
+    runs-on: windows-2025-vs2026
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read the installer set
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/fleet_repos.py "$env:RUNNER_TEMP\fleet.json"
+      - name: Clone at develop
+        run: python scripts/clone_fleet.py "$env:RUNNER_TEMP\fleet.json" "$env:RUNNER_TEMP\repos"
+      - name: Evaluate projects
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $msbuild = & $vswhere -latest -requires Microsoft.Component.MSBuild -find "MSBuild\**\Bin\MSBuild.exe" | Select-Object -First 1
+          if (-not $msbuild) { throw "MSBuild not located via vswhere" }
+          python scripts/evaluate_projects.py "$env:RUNNER_TEMP\fleet.json" "$env:RUNNER_TEMP\repos" "$env:RUNNER_TEMP\evaluation.json" $msbuild
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python scripts/fleet_map.py "$env:RUNNER_TEMP\evaluation.json" "$env:RUNNER_TEMP\out"
+      - name: Stage allowlisted output
+        run: python scripts/stage_artifacts.py "$env:RUNNER_TEMP\out" "$env:RUNNER_TEMP\stage" map
+      - uses: actions/upload-artifact@v4
+        with:
+          name: map-output
+          path: ${{ runner.temp }}/stage
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: evaluate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Hash pilot scripts before download
+        run: sha256sum scripts/*.py > "$RUNNER_TEMP/scripts-before.sha256"
+      - uses: actions/download-artifact@v4
+        with:
+          name: map-output
+          path: ${{ runner.temp }}/artifacts
+      - name: Validate map output
+        run: |
+          set -euo pipefail
+          sha256sum --check --quiet "$RUNNER_TEMP/scripts-before.sha256"
+          python3 scripts/validate_artifacts.py "$RUNNER_TEMP/artifacts" map
+      - name: Commit map
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 scripts/commit_files.py main "map: regenerate from develop heads (run ${{ github.run_id }})" \
+            "map/map.json=$RUNNER_TEMP/artifacts/map.json" "map/audit.md=$RUNNER_TEMP/artifacts/audit.md"
