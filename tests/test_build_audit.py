@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 
 from build_audit import analyse, render_build  # noqa: E402
 from build_plan import make_plan  # noqa: E402
-from fleet_build import classify_path, diff, first_error, is_watched  # noqa: E402
+from fleet_build import classify_path, diff, first_error, is_watched, parse_items  # noqa: E402
 
 
 def project_row(repo, project, assembly, config="Release", in_main=True):
@@ -21,6 +21,7 @@ FLEET_MAP = {
         ("BHoM/BHoM", "a" * 40, ["Release"]), ("BHoM/Datasets", "b" * 40, ["Release"]),
         ("BHoM/ETABS", "c" * 40, ["Release", "Release16"]), ("BHoM/SAP", "d" * 40, None))},
     "projects": [project_row("BHoM/BHoM", "BHoM/BHoM.csproj", "BHoM"),
+                 project_row("BHoM/BHoM", "UI/UI.csproj", "BH.UI.Tool"),
                  project_row("BHoM/ETABS", "ETABS_Adapter/ETABS_Adapter.csproj", "ETABS_Adapter"),
                  project_row("BHoM/ETABS", "ETABS_Adapter/ETABS_Adapter.csproj", "ETABS_Adapter", config="Release16"),
                  project_row("BHoM/SAP", "SAP_Adapter/SAP_Adapter.csproj", "SAP_Adapter"),
@@ -52,7 +53,7 @@ RESULTS = {
     "runner": {"image": "win25", "msbuild": "18", "nuget": "NuGet 6"},
     "modules": [
         {"module": "BHoM", "repo": "BHoM/BHoM", "position": 1, "status": "pass",
-         "configs": [config_result("Release", written=["Assemblies/BHoM.dll"])]},
+         "configs": [config_result("Release", written=["Assemblies/BHoM.dll", "Plugin/BH.UI.Tool.gha"])]},
         {"module": "Datasets", "repo": "BHoM/Datasets", "position": 2, "status": "pass",
          "configs": [config_result("Release", written=["Datasets/x.json"])]},
         {"module": "ETABS", "repo": "BHoM/ETABS", "position": 3, "status": "pass",
@@ -106,6 +107,11 @@ class HarnessHelperTests(unittest.TestCase):
         error, count = first_error(log, root)
         self.assertTrue(error.startswith("Tool\\x.cs(3,1): error CS0246"))
         self.assertEqual(count, 2)
+
+    def test_parse_items_ignores_trailing_warnings(self):
+        out = ('{\n  "Items": {\n    "ReferencePath": [ { "Identity": "a.dll" } ]\n  }\n}\n'
+               'C:\\x\\Microsoft.Common.CurrentVersion.targets(2468,5): warning MSB3270: mismatch {braces}\n')
+        self.assertEqual(parse_items(out, "ReferencePath"), [{"Identity": "a.dll"}])
 
     def test_classify_and_watch(self):
         self.assertEqual(classify_path("C:\\ProgramData\\BHoM\\Assemblies\\BHoM.dll"), "programdata")

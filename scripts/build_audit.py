@@ -23,7 +23,7 @@ from fleet_map import build_order, closure
 
 def stem(name):
     base = name.rsplit("/", 1)[-1].rsplit("\\", 1)[-1]
-    return base[:-4].lower() if base.lower().endswith((".dll", ".exe")) else base.lower()
+    return base[:-4].lower() if base.lower().endswith((".dll", ".exe", ".gha")) else base.lower()
 
 
 def short(repo):
@@ -173,13 +173,15 @@ def predicted_against_actual(fleet_map, results):
     for m in results["modules"]:
         if m["status"] == "not_attempted":
             continue
-        written = set()
+        anywhere, assemblies = set(), set()
         for c in m.get("configs", []):
             for path in c["programdata"]["added"] + c["programdata"]["changed"]:
-                if path.lower().startswith("assemblies/") and path.lower().endswith(".dll"):
-                    written.add(stem(path))
+                if path.lower().endswith((".dll", ".exe", ".gha")):
+                    anywhere.add(stem(path))
+                    if path.lower().startswith("assemblies/") and path.lower().endswith(".dll"):
+                        assemblies.add(stem(path))
         expected = predicted.get(m["repo"], set())
-        missing, extra = sorted(expected - written), sorted(written - expected)
+        missing, extra = sorted(expected - anywhere), sorted(assemblies - expected)
         if missing or extra:
             rows.append({"repo": m["module"], "result": m["status"], "predicted, not written": missing,
                          "written, not predicted": extra})
@@ -224,8 +226,10 @@ def render_build(analysis, results, run_url):
             "## Declared but not reached: effect on build order", "", table(analysis["declared_unused"]),
             "Positions that change if the declarations are added as edges:", "", table(analysis["order_with_declarations"]),
             "## Predicted against actual", "",
-            "Assemblies each repo's main solution should produce (map) against the DLLs its build wrote to "
-            "`ProgramData\\BHoM\\Assemblies`. Repos that match exactly are not listed.", "",
+            "Assemblies each repo's main solution should produce (map) against what its build wrote. \"Predicted, not "
+            "written\" means no file of that name (.dll, .exe or .gha) was written anywhere under `ProgramData\\BHoM`. "
+            "\"Written, not predicted\" lists DLLs written to `Assemblies` that no project of that repo produces, mostly "
+            "third-party copies. Repos that match exactly are not listed.", "",
             table(analysis["predicted_against_actual"])]
     return "\n".join(out).rstrip() + "\n"
 

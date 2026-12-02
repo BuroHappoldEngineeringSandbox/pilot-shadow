@@ -7,9 +7,10 @@ Runs BHoM code: use only in a job with contents: read. Writes
 
 For each repo in plan order and each of its configurations, as the installer
 does: nuget restore <Repo>.sln, then MSBuild <Repo>.sln -p:Configuration=<c>.
-Before the build, each solution project's assembly references are resolved
+After each build, each solution project's assembly references are resolved
 (ResolveAssemblyReferences, project references not built) so the record shows
-the exact files it compiles against, with hashes. ProgramData\\BHoM is hashed
+the exact files it compiles against, with ProgramData hashes taken from before
+the build. ProgramData\\BHoM is hashed
 before and after each build. A repo failing is a result, not an error: the
 script exits non-zero only if the harness itself breaks.
 """
@@ -139,8 +140,20 @@ def is_watched(path, watch):
     return stem in watch["names_lower"] or any(f"\\{p}\\" in lowered for p in watch["packages_lower"])
 
 
-def resolve_references(msbuild, repo_dir, module, project, hasher, watch):
-    """Files the project compiles against, before the build, for ProgramData and watched names."""
+def parse_items(out, name):
+    """Items from MSBuild's -getItem JSON, which may be followed by warnings or errors."""
+    data, _ = json.JSONDecoder().raw_decode(out, out.index("{"))
+    return data["Items"].get(name, [])
+
+
+def resolve_references(msbuild, repo_dir, module, project, hasher, watch, before):
+    """Files the project compiles against, for ProgramData and watched names.
+
+    Queried after the build, because some repos restore per configuration inside
+    their own build. A ProgramData file is hashed from the snapshot taken before
+    the build, which is what the compiler saw; one this build itself changed is
+    flagged.
+    """
     path = os.path.join(repo_dir, project["project"])
     props = dict(solution_properties(repo_dir, module), Configuration=project["config"],
                  Platform=project["platform"].replace("Any CPU", "AnyCPU"), BuildProjectReferences="false")
@@ -148,7 +161,7 @@ def resolve_references(msbuild, repo_dir, module, project, hasher, watch):
     args += [f"-p:{k}={v}" for k, v in props.items()]
     code, out, seconds = run(args, timeout=600)
     try:
-        items = json.loads(out[out.index("{"):])["Items"].get("ReferencePath", [])
+        items = parse_items(out, "ReferencePath")
     except (ValueError, KeyError):
         return {"ok": False, "exit_code": code, "seconds": seconds,
                 "output_tail": relative_paths("\n".join(out.strip().splitlines()[-4:]), os.path.dirname(repo_dir))}
@@ -158,15 +171,26 @@ def resolve_references(msbuild, repo_dir, module, project, hasher, watch):
         kind = classify_path(full)
         counts[kind] = counts.get(kind, 0) + 1
         if kind == "programdata" or is_watched(full, watch):
-            entry = {"name": ntpath.basename(full), "kind": kind, "path": relative_paths(full, os.path.dirname(repo_dir)),
-                     "sha256": hasher(full) if os.path.isfile(full) else None}
+            entry = {"name": ntpath.basename(full), "kind": kind, "path": relative_paths(full, os.path.dirname(repo_dir))}
+            if kind == "programdata":
+                rel = full[len(PROGRAMDATA) + 1:].replace("\\", "/")
+                entry["sha256"] = (before.get(rel) or {}).get("sha256")
+                entry["changed_by_this_build"] = rel not in before or before[rel]["sha256"] != state_hash(full, hasher)
+            else:
+                entry["sha256"] = hasher(full) if os.path.isfile(full) else None
             recorded.append(entry)
     return {"ok": code == 0, "exit_code": code, "seconds": seconds, "counts": counts, "references": recorded}
 
 
+def state_hash(path, hasher):
+    return hasher(path) if os.path.isfile(path) else None
+
+
 def watched_packages(repo_dir, project, watch):
-    assets = os.path.join(repo_dir, os.path.dirname(project["project"]), "obj", "project.assets.json")
-    if not os.path.isfile(assets):
+    obj = os.path.join(repo_dir, os.path.dirname(project["project"]), "obj")
+    candidates = [os.path.join(obj, project["config"], "project.assets.json"), os.path.join(obj, "project.assets.json")]
+    assets = next((c for c in candidates if os.path.isfile(c)), None)
+    if assets is None:
         return None
     with open(assets, encoding="utf-8-sig") as handle:
         libraries = json.load(handle).get("libraries", {})
@@ -204,13 +228,6 @@ def build_repo(entry, clones, msbuild, nuget, hasher, watch, state, logs):
         result["restore"] = {"exit_code": code, "seconds": seconds}
         if code != 0:
             result["restore"]["output_tail"] = relative_paths("\n".join(out.strip().splitlines()[-6:]), clone_root)[:1500]
-        result["resolution"] = {}
-        result["packages"] = {}
-        for project in config_entry["projects"]:
-            result["resolution"][project["project"]] = resolve_references(msbuild, repo_dir, module, project, hasher, watch)
-            packages = watched_packages(repo_dir, project, watch)
-            if packages:
-                result["packages"][project["project"]] = packages
         error_log = os.path.join(logs, f"{module}-{config}-errors.log")
         warning_log = os.path.join(logs, f"{module}-{config}-warnings.log")
         code, out, seconds = run([msbuild, sln, "-nologo", "-verbosity:minimal", f"-p:Configuration={config}",
@@ -222,6 +239,14 @@ def build_repo(entry, clones, msbuild, nuget, hasher, watch, state, logs):
                            if REFERENCE_WARNINGS.search(l)})
         result["build"] = {"exit_code": code, "seconds": seconds, "first_error": error, "error_count": error_count,
                            "reference_warnings": warnings[:LIST_CAP], "reference_warning_count": len(warnings)}
+        result["resolution"] = {}
+        result["packages"] = {}
+        for project in config_entry["projects"]:
+            result["resolution"][project["project"]] = resolve_references(msbuild, repo_dir, module, project, hasher,
+                                                                          watch, state["programdata"])
+            packages = watched_packages(repo_dir, project, watch)
+            if packages:
+                result["packages"][project["project"]] = packages
         after = snapshot(PROGRAMDATA, hasher)
         result["programdata"] = diff(state["programdata"], after)
         result["programdata"]["hashes"] = {p: after[p]["sha256"] for p in
