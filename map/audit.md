@@ -279,7 +279,7 @@ Not SDK-style; need MSBuild rather than dotnet build.
 
 # Fleet build
 
-Run: https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/46921430922. 2026-12-02T16:00:54+00:00 to 2026-12-02T16:11:59+00:00. Runner win25-vs2026 20261123.321.1, MSBuild 18.12.3.55912, NuGet Version: 8.0.0.137. Each repo in map order at the head the map evaluated; per configuration `nuget restore` then MSBuild on the main solution, as the installer does.
+Run: https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/46923921284. 2026-12-02T16:16:45+00:00 to 2026-12-02T16:28:29+00:00. Runner win25-vs2026 20261123.321.1, MSBuild 18.12.3.55912, NuGet Version: 8.0.0.137. Each repo in map order at the head the map evaluated; per configuration `nuget restore` then MSBuild on the main solution, as the installer does.
 
 Results: 45 pass. Restore and build time 8.4 min.
 
@@ -287,9 +287,9 @@ Results: 45 pass. Restore and build time 8.4 min.
 
 | # | repo | result | configs | minutes | first error | failed upstream |
 |---|---|---|---|---|---|---|
-| 1 | BHoM | pass | Release:ok | 0.6 |  |  |
+| 1 | BHoM | pass | Release:ok | 0.7 |  |  |
 | 2 | BHoM_Datasets | pass | Release:ok | 0.1 |  |  |
-| 3 | BHoM_Engine | pass | Release:ok | 0.8 |  |  |
+| 3 | BHoM_Engine | pass | Release:ok | 0.7 |  |  |
 | 4 | BHoM_Adapter | pass | Release:ok | 0.1 |  |  |
 | 5 | BHoM_UI | pass | Release:ok | 0.1 |  |  |
 | 6 | Clipper_Toolkit | pass | Release:ok | 0.1 |  |  |
@@ -298,19 +298,19 @@ Results: 45 pass. Restore and build time 8.4 min.
 | 9 | Excel_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 10 | Excel_UI | pass | Release:ok | 0.1 |  |  |
 | 11 | File_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 12 | GSA_Toolkit | pass | Release:ok, Release87:ok, Release101:ok, Release102:ok | 0.2 |  |  |
+| 12 | GSA_Toolkit | pass | Release:ok, Release87:ok, Release101:ok, Release102:ok | 0.3 |  |  |
 | 13 | HTTP_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 14 | IES_Toolkit | pass | Release:ok | 0.1 |  |  |
+| 14 | IES_Toolkit | pass | Release:ok | 0.2 |  |  |
 | 15 | Karamba3D_Toolkit | pass | Release:ok | 0.2 |  |  |
 | 16 | LifeCycleAssessment_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 17 | Localisation_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 18 | AGS_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 19 | CarbonQueryDatabase_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 20 | ETABS_Toolkit | pass | Release:ok, Release16:ok, Release17:ok | 0.2 |  |  |
+| 20 | ETABS_Toolkit | pass | Release:ok, Release16:ok, Release17:ok | 0.3 |  |  |
 | 21 | iAuditor_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 22 | Lusas_Toolkit | pass | Release:ok, Release220:ok, Release230:ok, Release240:ok | 0.2 |  |  |
+| 22 | Lusas_Toolkit | pass | Release:ok, Release220:ok, Release230:ok, Release240:ok | 0.3 |  |  |
 | 23 | MidasCivil_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 24 | Mongo_Toolkit | pass | Release:ok | 0.1 |  |  |
+| 24 | Mongo_Toolkit | pass | Release:ok | 0.2 |  |  |
 | 25 | OpenAI_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 26 | OpenStreetMap_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 27 | PowerPoint_Toolkit | pass | Release:ok | 0.1 |  |  |
@@ -319,14 +319,14 @@ Results: 45 pass. Restore and build time 8.4 min.
 | 30 | LadybugTools_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 31 | RAM_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 32 | RFEM5_Toolkit | pass | Release:ok | 0.2 |  |  |
-| 33 | RFEM6_Toolkit | pass | Release:ok, Release_V682:ok, Release_V12:ok | 0.3 |  |  |
+| 33 | RFEM6_Toolkit | pass | Release:ok, Release_V682:ok, Release_V12:ok | 0.4 |  |  |
 | 34 | Rhinoceros_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 35 | Grasshopper_UI | pass | Release:ok | 0.1 |  |  |
 | 36 | Robot_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 37 | SAP2000_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 38 | Socket_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 39 | Revit_Toolkit | pass | Release:ok, Release2023:ok, Release2024:ok, Release2025:ok, Release2026:ok, Release2027:ok | 1.7 |  |  |
-| 40 | SQLite_Toolkit | pass | Release:ok | 0.4 |  |  |
+| 39 | Revit_Toolkit | pass | Release:ok, Release2023:ok, Release2024:ok, Release2025:ok, Release2026:ok, Release2027:ok | 1.2 |  |  |
+| 40 | SQLite_Toolkit | pass | Release:ok | 0.3 |  |  |
 | 41 | TriangleNet_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 42 | STL_Toolkit | pass | Release:ok | 0.1 |  |  |
 | 43 | Versioning_Toolkit | pass | Release:ok | 0.1 |  |  |
@@ -395,7 +395,10 @@ None.
 
 Compiled against:
 
-None.
+| repo | config | project | compiled against | kind | sha256 |
+|---|---|---|---|---|---|
+| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.DynamPro.dll | packages_folder | ab8ca120aaec |
+| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.DynamPro.dll | packages_folder | 2fa0a4c99d9d |
 
 ### dlubal.rfem3
 
@@ -405,7 +408,10 @@ None.
 
 Compiled against:
 
-None.
+| repo | config | project | compiled against | kind | sha256 |
+|---|---|---|---|---|---|
+| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM3.1.0.0\lib\net45\Dlubal.RFEM3.dll | packages_folder | f41dc4db31a6 |
+| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM3.1.0.0\lib\net45\Dlubal.RFEM3.dll | packages_folder | f41dc4db31a6 |
 
 ### dlubal.rfem5
 
@@ -415,7 +421,10 @@ None.
 
 Compiled against:
 
-None.
+| repo | config | project | compiled against | kind | sha256 |
+|---|---|---|---|---|---|
+| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.RFEM5.dll | packages_folder | 82c164656c4d |
+| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.RFEM5.dll | packages_folder | f67c06edbcc9 |
 
 ### dlubal.rfemwebservicelibrary
 
@@ -435,7 +444,10 @@ None.
 
 Compiled against:
 
-None.
+| repo | config | project | compiled against | kind | sha256 |
+|---|---|---|---|---|---|
+| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.SteelSurfaces.dll | packages_folder | b8127d50abe1 |
+| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.SteelSurfaces.dll | packages_folder | 7d44b036bb08 |
 
 ### dlubal.timberpro
 
@@ -445,7 +457,10 @@ None.
 
 Compiled against:
 
-None.
+| repo | config | project | compiled against | kind | sha256 |
+|---|---|---|---|---|---|
+| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.TimberPro.dll | packages_folder | ec0a91d86d88 |
+| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.TimberPro.dll | packages_folder | 30f6aee6009d |
 
 ### interop.ramdataaccesslib
 
@@ -468,7 +483,9 @@ None.
 
 Compiled against:
 
-None.
+| repo | config | project | compiled against | kind | sha256 |
+|---|---|---|---|---|---|
+| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM3.1.0.0\lib\net45\Interop.RFEM3.dll | packages_folder | 7a02bdfd3c95 |
 
 ### interop.robotom
 
@@ -557,7 +574,7 @@ Positions that change if the declarations are added as edges:
 
 ## Predicted against actual
 
-Assemblies each repo's main solution should produce (map) against the DLLs its build wrote to `ProgramData\BHoM\Assemblies`. Repos that match exactly are not listed.
+Assemblies each repo's main solution should produce (map) against what its build wrote. "Predicted, not written" means no file of that name (.dll, .exe or .gha) was written anywhere under `ProgramData\BHoM`. "Written, not predicted" lists DLLs written to `Assemblies` that no project of that repo produces, mostly third-party copies. Repos that match exactly are not listed.
 
 | repo | result | predicted, not written | written, not predicted |
 |---|---|---|---|
@@ -577,8 +594,6 @@ Assemblies each repo's main solution should produce (map) against the DLLs its b
 | OpenStreetMap_Toolkit | pass |  | coordinatesharp |
 | Psychrometrics_Toolkit | pass |  | psychrolib |
 | RFEM6_Toolkit | pass |  | rfemwebservicelibrary |
-| Grasshopper_UI | pass | bh.ui.grasshopper |  |
 | SAP2000_Toolkit | pass |  | sap2000v1 |
 | SQLite_Toolkit | pass | sqlite_toolkit.tests | e_sqlite3, microsoft.data.sqlite, sqlitepclraw.batteries_v2, sqlitepclraw.core, sqlitepclraw.provider.e_sqlite3 |
 | TriangleNet_Toolkit | pass |  | triangle |
-| Versioning_Toolkit | pass | bhomupgrades, postbuild |  |
