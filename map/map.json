@@ -1,0 +1,7032 @@
+{
+ "checks": {
+  "committed_dll_same_name_as_bhom_assembly": [],
+  "cycles": [],
+  "declared_but_unused": [
+   {
+    "declares": "BHoM/BHoM",
+    "repo": "BHoM/BHoM_Datasets"
+   },
+   {
+    "declares": "BHoM/BHoM_Engine",
+    "repo": "BHoM/BHoM_Datasets"
+   },
+   {
+    "declares": "BHoM/CSharp_Toolkit",
+    "repo": "BHoM/BHoM_UI"
+   },
+   {
+    "declares": "BHoM/CSharp_Toolkit",
+    "repo": "BHoM/Excel_UI"
+   },
+   {
+    "declares": "BHoM/CSharp_Toolkit",
+    "repo": "BHoM/Grasshopper_UI"
+   }
+  ],
+  "evaluation_failures": [],
+  "hint_paths_filled_by_restore": [
+   {
+    "config": "Release",
+    "hint_path": "C:\\__nuget_package_root__\\interop.ramdataaccesslib_v15_x64\\1.0.0\\lib\\Interop.RAMDATAACCESSLib.dll",
+    "kind": "nuget_package_root",
+    "project": "RAM_Adapter/RAM_Adapter.csproj",
+    "reference": "Interop.RAMDATAACCESSLib",
+    "repo": "BHoM/RAM_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "C:\\__nuget_package_root__\\interop.ramdataaccesslib_v15_x64\\1.0.0\\lib\\Interop.RAMDATAACCESSLib.dll",
+    "kind": "nuget_package_root",
+    "project": "RAM_Engine/RAM_Engine.csproj",
+    "reference": "Interop.RAMDATAACCESSLib",
+    "repo": "BHoM/RAM_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM5.1.0.0\\lib\\net45\\x86\\Dlubal.DynamPro.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Adapter/RFEM5_Adapter.csproj",
+    "reference": "Dlubal.DynamPro",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM3.1.0.0\\lib\\net45\\Dlubal.RFEM3.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Adapter/RFEM5_Adapter.csproj",
+    "reference": "Dlubal.RFEM3",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM5.1.0.0\\lib\\net45\\x86\\Dlubal.RFEM5.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Adapter/RFEM5_Adapter.csproj",
+    "reference": "Dlubal.RFEM5",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM5.1.0.0\\lib\\net45\\x86\\Dlubal.SteelSurfaces.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Adapter/RFEM5_Adapter.csproj",
+    "reference": "Dlubal.SteelSurfaces",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM5.1.0.0\\lib\\net45\\x86\\Dlubal.TimberPro.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Adapter/RFEM5_Adapter.csproj",
+    "reference": "Dlubal.TimberPro",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM3.1.0.0\\lib\\net45\\Interop.RFEM3.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Adapter/RFEM5_Adapter.csproj",
+    "reference": "Interop.RFEM3",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM_5.1.0.0\\lib\\net45\\Dlubal.DynamPro.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Engine/RFEM5_Engine.csproj",
+    "reference": "Dlubal.DynamPro",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM3.1.0.0\\lib\\net45\\Dlubal.RFEM3.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Engine/RFEM5_Engine.csproj",
+    "reference": "Dlubal.RFEM3",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM_5.1.0.0\\lib\\net45\\Dlubal.RFEM5.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Engine/RFEM5_Engine.csproj",
+    "reference": "Dlubal.RFEM5",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM_5.1.0.0\\lib\\net45\\Dlubal.SteelSurfaces.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Engine/RFEM5_Engine.csproj",
+    "reference": "Dlubal.SteelSurfaces",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.RFEM_5.1.0.0\\lib\\net45\\Dlubal.TimberPro.dll",
+    "kind": "packages_folder",
+    "project": "RFEM_Engine/RFEM5_Engine.csproj",
+    "reference": "Dlubal.TimberPro",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "config": "Release",
+    "hint_path": "..\\packages\\BHoM.Interop.Robot2018.1.0.0\\lib\\net45\\Interop.RobotOM.dll",
+    "kind": "packages_folder",
+    "project": "Robot_Adapter/Robot_Adapter.csproj",
+    "reference": "Interop.RobotOM",
+    "repo": "BHoM/Robot_Toolkit"
+   }
+  ],
+  "missing_hint_paths": [],
+  "missing_project_references": [],
+  "name_collisions": [],
+  "name_collisions_within_repo": [],
+  "old_style_projects": [
+   {
+    "in_main_solution": false,
+    "project": ".ci/code/UI_Test/UI_Test.csproj",
+    "repo": "BHoM/BHoM_UI"
+   },
+   {
+    "in_main_solution": false,
+    "project": "GHManipulator_Alligator/GHManipulator_Alligator.csproj",
+    "repo": "BHoM/Grasshopper_UI"
+   },
+   {
+    "in_main_solution": true,
+    "project": "RFEM_Adapter/RFEM5_Adapter.csproj",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "in_main_solution": true,
+    "project": "RFEM_Engine/RFEM5_Engine.csproj",
+    "repo": "BHoM/RFEM5_Toolkit"
+   },
+   {
+    "in_main_solution": true,
+    "project": "RFEM_oM/RFEM5_oM.csproj",
+    "repo": "BHoM/RFEM5_Toolkit"
+   }
+  ],
+  "one_version_committed_dlls": [
+   {
+    "copies": [
+     {
+      "blob": "26c059fcc1eaba30d025ce0e55e1d24b522f4bbd",
+      "path": "libs/CSiAPIv1.dll",
+      "repo": "BHoM/ETABS_Toolkit"
+     },
+     {
+      "blob": "70657150c68370a16200b4d21a3febcc143bfba0",
+      "path": "libs/v26/CSiAPIv1.dll",
+      "repo": "BHoM/SAP2000_Toolkit"
+     }
+    ],
+    "dll": "CSiAPIv1.dll"
+   }
+  ],
+  "one_version_packages": [
+   {
+    "package": "CoordinateSharp",
+    "versions": {
+     "2.3.1.1": [
+      "BHoM/OpenStreetMap_Toolkit"
+     ],
+     "2.5.1.1": [
+      "BHoM/OpenStreetMap_Toolkit"
+     ]
+    }
+   },
+   {
+    "package": "Dlubal.RFEMWebServiceLibrary",
+    "versions": {
+     "6.12.11": [
+      "BHoM/RFEM6_Toolkit"
+     ],
+     "6.8.2": [
+      "BHoM/RFEM6_Toolkit"
+     ]
+    }
+   },
+   {
+    "package": "Microsoft.Windows.Compatibility",
+    "versions": {
+     "5.0.2": [
+      "BHoM/BHoM_Engine"
+     ],
+     "6.0.9": [
+      "BHoM/SAP_Toolkit"
+     ]
+    }
+   }
+  ],
+  "own_assembly_through_programdata": [],
+  "repo_problems": {},
+  "resolved_only_by_committed_dll": [],
+  "resolved_only_outside_main_solution": [],
+  "undeclared_build_order_risk": [
+   {
+    "assemblies": [
+     "File_Engine"
+    ],
+    "configs": [
+     "Release"
+    ],
+    "from": "BHoM/OpenAI_Toolkit",
+    "status": "build_order_risk",
+    "to": "BHoM/File_Toolkit",
+    "via": [
+     "ProgramData HintPath"
+    ]
+   }
+  ],
+  "undeclared_declaration_only": [],
+  "unresolved": [
+   {
+    "config": "Release",
+    "project": "Grasshopper_UI/Grasshopper_UI.csproj",
+    "reference": "BHoM_Windows_UI",
+    "repo": "BHoM/Grasshopper_UI"
+   },
+   {
+    "config": "Release",
+    "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+    "reference": "Dimensional_Engine",
+    "repo": "BHoM/Revit_Toolkit"
+   },
+   {
+    "config": "Release2023",
+    "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+    "reference": "Dimensional_Engine",
+    "repo": "BHoM/Revit_Toolkit"
+   },
+   {
+    "config": "Release2024",
+    "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+    "reference": "Dimensional_Engine",
+    "repo": "BHoM/Revit_Toolkit"
+   },
+   {
+    "config": "Release2025",
+    "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+    "reference": "Dimensional_Engine",
+    "repo": "BHoM/Revit_Toolkit"
+   },
+   {
+    "config": "Release2026",
+    "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+    "reference": "Dimensional_Engine",
+    "repo": "BHoM/Revit_Toolkit"
+   },
+   {
+    "config": "Release2027",
+    "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+    "reference": "Dimensional_Engine",
+    "repo": "BHoM/Revit_Toolkit"
+   }
+  ]
+ },
+ "edges": [
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Geometry_oM",
+    "Ground_oM",
+    "Quantities_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/AGS_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/AGS_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Data_Engine",
+    "Geometry_Engine",
+    "Ground_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/AGS_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Units_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/AGS_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Localisation_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Diffing_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/BHoM_Adapter",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Data_Engine",
+    "Diffing_Engine",
+    "Geometry_Engine",
+    "Reflection_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/BHoM_Adapter",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Acoustic_oM",
+    "Analytical_oM",
+    "Architecture_oM",
+    "BHoM",
+    "Classification_oM",
+    "Data_oM",
+    "Diffing_oM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Facade_oM",
+    "Geometry_oM",
+    "Graphics_oM",
+    "Ground_oM",
+    "Humans_oM",
+    "Inspection_oM",
+    "Lighting_oM",
+    "MEP_oM",
+    "Matter_oM",
+    "Physical_oM",
+    "Planning_oM",
+    "Programming_oM",
+    "Quantities_oM",
+    "Search_oM",
+    "Security_oM",
+    "Spatial_oM",
+    "Structure_oM",
+    "Verification_oM",
+    "Versioning_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/BHoM_Engine",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM",
+    "Geometry_oM",
+    "Programming_oM",
+    "Quantities_oM",
+    "Test_oM",
+    "Versioning_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/BHoM_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/BHoM_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Data_Engine",
+    "Geometry_Engine",
+    "Library_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine",
+    "Settings_Engine",
+    "Versioning_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/BHoM_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Programming_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/CSharp_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Library_Engine",
+    "Programming_Engine",
+    "Reflection_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/CSharp_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM",
+    "LifeCycleAssessment_oM",
+    "Physical_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/CarbonQueryDatabase_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/CarbonQueryDatabase_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/CarbonQueryDatabase_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "HTTP_Engine",
+    "HTTP_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/CarbonQueryDatabase_Toolkit",
+   "status": "declared",
+   "to": "BHoM/HTTP_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Units_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/CarbonQueryDatabase_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Localisation_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Dimensional_oM",
+    "Geometry_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Clipper_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Clipper_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "Architecture_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Quantities_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release",
+    "Release16",
+    "Release17"
+   ],
+   "from": "BHoM/ETABS_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter",
+    "Structure_AdapterModules"
+   ],
+   "configs": [
+    "Release",
+    "Release16",
+    "Release17"
+   ],
+   "from": "BHoM/ETABS_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Serialiser_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release",
+    "Release16",
+    "Release17"
+   ],
+   "from": "BHoM/ETABS_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Units_Engine"
+   ],
+   "configs": [
+    "Release",
+    "Release16",
+    "Release17"
+   ],
+   "from": "BHoM/ETABS_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Localisation_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Physical_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/EmbodiedSuffering_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/EmbodiedSuffering_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Library_Engine",
+    "Reflection_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/EmbodiedSuffering_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Excel_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Excel_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Data_Engine",
+    "Reflection_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Excel_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM",
+    "Versioning_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Excel_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Excel_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Excel_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_UI",
+    "UI_Engine",
+    "UI_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Excel_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM_UI",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM",
+    "Diffing_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/File_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/File_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Diffing_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/File_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Quantities_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release",
+    "Release101",
+    "Release102",
+    "Release87"
+   ],
+   "from": "BHoM/GSA_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter",
+    "Structure_AdapterModules"
+   ],
+   "configs": [
+    "Release",
+    "Release101",
+    "Release102",
+    "Release87"
+   ],
+   "from": "BHoM/GSA_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Library_Engine",
+    "Serialiser_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release",
+    "Release101",
+    "Release102",
+    "Release87"
+   ],
+   "from": "BHoM/GSA_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Graphics_oM",
+    "Planning_oM",
+    "Programming_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Grasshopper_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Grasshopper_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Data_Engine",
+    "Geometry_Engine",
+    "Library_Engine",
+    "Programming_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Grasshopper_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_UI",
+    "UI_Engine",
+    "UI_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Grasshopper_UI",
+   "status": "declared",
+   "to": "BHoM/BHoM_UI",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Rhinoceros_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Grasshopper_UI",
+   "status": "declared",
+   "to": "BHoM/Rhinoceros_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/HTTP_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/HTTP_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/HTTP_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Geometry_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/IES_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/IES_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Environment_Engine",
+    "Geometry_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/IES_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Karamba3D_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Karamba3D_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Library_Engine",
+    "Reflection_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Karamba3D_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Quantities_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/LadybugTools_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/LadybugTools_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Environment_Engine",
+    "Geometry_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/LadybugTools_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Python_Engine",
+    "Python_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/LadybugTools_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Python_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Geometry_oM",
+    "LifeCycleAssessment_oM",
+    "MEP_oM",
+    "Physical_oM",
+    "Quantities_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/LifeCycleAssessment_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Matter_Engine",
+    "Physical_Engine",
+    "Spatial_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/LifeCycleAssessment_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Quantities_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Localisation_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Localisation_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Diffing_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Quantities_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release",
+    "Release220",
+    "Release230",
+    "Release240"
+   ],
+   "from": "BHoM/Lusas_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter",
+    "Structure_AdapterModules"
+   ],
+   "configs": [
+    "Release",
+    "Release220",
+    "Release230",
+    "Release240"
+   ],
+   "from": "BHoM/Lusas_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_Engine",
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release",
+    "Release220",
+    "Release230",
+    "Release240"
+   ],
+   "from": "BHoM/Lusas_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/MidasCivil_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter",
+    "Structure_AdapterModules"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/MidasCivil_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Library_Engine",
+    "Serialiser_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/MidasCivil_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Units_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/MidasCivil_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Localisation_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Mongo_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Mongo_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Mongo_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/OpenAI_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/OpenAI_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/OpenAI_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "File_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/OpenAI_Toolkit",
+   "status": "build_order_risk",
+   "to": "BHoM/File_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Dimensional_oM",
+    "Geometry_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/OpenStreetMap_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/OpenStreetMap_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM",
+    "Geometry_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/PowerPoint_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/PowerPoint_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/PowerPoint_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Excel_Engine",
+    "Excel_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/PowerPoint_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Excel_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Quantities_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Psychrometrics_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Psychrometrics_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Units_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Psychrometrics_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Localisation_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Python_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Python_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "Architecture_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/RAM_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter",
+    "Structure_AdapterModules"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/RAM_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/RAM_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Units_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/RAM_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Localisation_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/RFEM5_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter",
+    "Structure_AdapterModules"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/RFEM5_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/RFEM5_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Search_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release",
+    "Release_V12",
+    "Release_V682"
+   ],
+   "from": "BHoM/RFEM6_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter",
+    "Structure_AdapterModules"
+   ],
+   "configs": [
+    "Release",
+    "Release_V12",
+    "Release_V682"
+   ],
+   "from": "BHoM/RFEM6_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Library_Engine",
+    "Search_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release",
+    "Release_V12",
+    "Release_V682"
+   ],
+   "from": "BHoM/RFEM6_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "Architecture_oM",
+    "BHoM",
+    "Data_oM",
+    "Diffing_oM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Facade_oM",
+    "Geometry_oM",
+    "Graphics_oM",
+    "Lighting_oM",
+    "MEP_oM",
+    "Physical_oM",
+    "Quantities_oM",
+    "Spatial_oM",
+    "Structure_oM",
+    "Verification_oM"
+   ],
+   "configs": [
+    "Release",
+    "Release2023",
+    "Release2024",
+    "Release2025",
+    "Release2026",
+    "Release2027"
+   ],
+   "from": "BHoM/Revit_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release",
+    "Release2023",
+    "Release2024",
+    "Release2025",
+    "Release2026",
+    "Release2027"
+   ],
+   "from": "BHoM/Revit_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_Engine",
+    "Architecture_Engine",
+    "BHoM_Engine",
+    "Data_Engine",
+    "Diffing_Engine",
+    "Environment_Engine",
+    "Facade_Engine",
+    "Geometry_Engine",
+    "Graphics_Engine",
+    "Library_Engine",
+    "MEP_Engine",
+    "Matter_Engine",
+    "Physical_Engine",
+    "Reflection_Engine",
+    "Spatial_Engine",
+    "Structure_Engine",
+    "Verification_Engine"
+   ],
+   "configs": [
+    "Release",
+    "Release2023",
+    "Release2024",
+    "Release2025",
+    "Release2026",
+    "Release2027"
+   ],
+   "from": "BHoM/Revit_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "UI_Engine",
+    "UI_oM"
+   ],
+   "configs": [
+    "Release",
+    "Release2023",
+    "Release2024",
+    "Release2025",
+    "Release2026",
+    "Release2027"
+   ],
+   "from": "BHoM/Revit_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_UI",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Socket_Adapter",
+    "Socket_oM"
+   ],
+   "configs": [
+    "Release",
+    "Release2023",
+    "Release2024",
+    "Release2025",
+    "Release2026",
+    "Release2027"
+   ],
+   "from": "BHoM/Revit_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Socket_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Graphics_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Rhinoceros_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Rhinoceros_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Robot_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter",
+    "Structure_AdapterModules"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Robot_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Serialiser_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Robot_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Acoustic_oM",
+    "Analytical_oM",
+    "Architecture_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Geometry_oM",
+    "Graphics_oM",
+    "Humans_oM",
+    "Physical_oM",
+    "Planning_oM",
+    "Quantities_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP2000_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter",
+    "Structure_AdapterModules"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP2000_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Geometry_Engine",
+    "Library_Engine",
+    "Physical_Engine",
+    "Results_Engine",
+    "Serialiser_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP2000_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Units_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP2000_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Localisation_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "Architecture_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Geometry_oM",
+    "Quantities_oM",
+    "Spatial_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Data_Engine",
+    "Diffing_Engine",
+    "Environment_Engine",
+    "Geometry_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Excel_Adapter",
+    "Excel_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Excel_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Units_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Localisation_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "XML_Adapter",
+    "XML_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SAP_Toolkit",
+   "status": "declared",
+   "to": "BHoM/XML_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Diffing_oM",
+    "Dimensional_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Quantities_oM",
+    "Spatial_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SQLite_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SQLite_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Data_Engine",
+    "Reflection_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/SQLite_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Geometry_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/STL_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/STL_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Environment_Engine",
+    "Geometry_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/STL_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "TriangleNet_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/STL_Toolkit",
+   "status": "declared",
+   "to": "BHoM/TriangleNet_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Socket_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Socket_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Socket_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Geometry_oM",
+    "Graphics_oM",
+    "Quantities_oM",
+    "Structure_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/TriangleNet_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Data_Engine",
+    "Environment_Engine",
+    "Geometry_Engine",
+    "Graphics_Engine",
+    "Reflection_Engine",
+    "Spatial_Engine",
+    "Structure_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/TriangleNet_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Versioning_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Versioning_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/Versioning_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Analytical_oM",
+    "Architecture_oM",
+    "BHoM",
+    "Data_oM",
+    "Dimensional_oM",
+    "Environment_oM",
+    "Geometry_oM",
+    "Physical_oM",
+    "Spatial_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/XML_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_Engine",
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/XML_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Environment_Engine",
+    "Geometry_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/XML_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "TriangleNet_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/XML_Toolkit",
+   "status": "declared",
+   "to": "BHoM/TriangleNet_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM",
+    "Data_oM",
+    "Geometry_oM",
+    "Inspection_oM",
+    "LifeCycleAssessment_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/iAuditor_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Adapter_oM",
+    "BHoM_Adapter"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/iAuditor_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Adapter",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "BHoM_Engine",
+    "Reflection_Engine",
+    "Serialiser_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/iAuditor_Toolkit",
+   "status": "declared",
+   "to": "BHoM/BHoM_Engine",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "HTTP_Engine",
+    "HTTP_oM"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/iAuditor_Toolkit",
+   "status": "declared",
+   "to": "BHoM/HTTP_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  },
+  {
+   "assemblies": [
+    "Units_Engine"
+   ],
+   "configs": [
+    "Release"
+   ],
+   "from": "BHoM/iAuditor_Toolkit",
+   "status": "declared",
+   "to": "BHoM/Localisation_Toolkit",
+   "via": [
+    "ProgramData HintPath"
+   ]
+  }
+ ],
+ "installer": {
+  "files": [
+   "adapterCore.txt",
+   "alphaConfigs.txt",
+   "alphaIncludes.txt",
+   "altConfigs.txt",
+   "core.txt",
+   "dependencies.txt",
+   "include.txt",
+   "uiCore.txt",
+   "userInterfaces.txt",
+   "versioning.txt"
+  ],
+  "ref": "develop",
+  "repo": "BHoM/BHoM_Installer",
+  "sha": "1d302577e302bd338c4657a5cdefa137d97a5dad"
+ },
+ "msbuild": "18.12.3.55912",
+ "order": [
+  "BHoM/BHoM",
+  "BHoM/BHoM_Datasets",
+  "BHoM/BHoM_Engine",
+  "BHoM/BHoM_Adapter",
+  "BHoM/BHoM_UI",
+  "BHoM/Clipper_Toolkit",
+  "BHoM/CSharp_Toolkit",
+  "BHoM/EmbodiedSuffering_Toolkit",
+  "BHoM/Excel_Toolkit",
+  "BHoM/Excel_UI",
+  "BHoM/File_Toolkit",
+  "BHoM/GSA_Toolkit",
+  "BHoM/HTTP_Toolkit",
+  "BHoM/IES_Toolkit",
+  "BHoM/Karamba3D_Toolkit",
+  "BHoM/LifeCycleAssessment_Toolkit",
+  "BHoM/Localisation_Toolkit",
+  "BHoM/AGS_Toolkit",
+  "BHoM/CarbonQueryDatabase_Toolkit",
+  "BHoM/ETABS_Toolkit",
+  "BHoM/iAuditor_Toolkit",
+  "BHoM/Lusas_Toolkit",
+  "BHoM/MidasCivil_Toolkit",
+  "BHoM/Mongo_Toolkit",
+  "BHoM/OpenAI_Toolkit",
+  "BHoM/OpenStreetMap_Toolkit",
+  "BHoM/PowerPoint_Toolkit",
+  "BHoM/Psychrometrics_Toolkit",
+  "BHoM/Python_Toolkit",
+  "BHoM/LadybugTools_Toolkit",
+  "BHoM/RAM_Toolkit",
+  "BHoM/RFEM5_Toolkit",
+  "BHoM/RFEM6_Toolkit",
+  "BHoM/Rhinoceros_Toolkit",
+  "BHoM/Grasshopper_UI",
+  "BHoM/Robot_Toolkit",
+  "BHoM/SAP2000_Toolkit",
+  "BHoM/Socket_Toolkit",
+  "BHoM/Revit_Toolkit",
+  "BHoM/SQLite_Toolkit",
+  "BHoM/TriangleNet_Toolkit",
+  "BHoM/STL_Toolkit",
+  "BHoM/Versioning_Toolkit",
+  "BHoM/XML_Toolkit",
+  "BHoM/SAP_Toolkit"
+ ],
+ "projects": [
+  {
+   "assembly": "AGS_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "AGS_Adapter/AGS_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/AGS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "AGS_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "AGS_Engine/AGS_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/AGS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "AGS_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "AGS_oM/AGS_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/AGS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Acoustic_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Acoustic_oM/Acoustic_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Analytical_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Analytical_oM/Analytical_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Architecture_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Architecture_oM/Architecture_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "BHoM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "BHoM/BHoM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Classification_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Classification_oM/Classification_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Data_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Data_oM/Data_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "DeepLearning_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "DeepLearning_oM/DeepLearning_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Diffing_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Diffing_oM/Diffing_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Dimensional_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Dimensional_oM/Dimensional_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Environment_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Environment_oM/Environment_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Facade_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Facade_oM/Facade_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Geometry_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Geometry_oM/Geometry_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Graphics_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Graphics_oM/Graphics_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Ground_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Ground_oM/Ground_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Humans_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Humans_oM/Humans_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Inspection_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Inspection_oM/Inspection_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LifeCycleAssessment_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "LifeCycleAssessment_oM/LifeCycleAssessment_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lighting_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Lighting_oM/Lighting_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "MEP_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "MEP_oM/MEP_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Matter_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Matter_oM/Matter_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Physical_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Physical_oM/Physical_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Planning_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Planning_oM/Planning_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Programming_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Programming_oM/Programming_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Quantities_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Quantities_oM/Quantities_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Search_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Search_oM/Search_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Security_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Security_oM/Security_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Spatial_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Spatial_oM/Spatial_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Structure_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Structure_oM/Structure_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Test_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Test_oM/Test_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Verification_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Verification_oM/Verification_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Versioning_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Versioning_oM/Versioning_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM",
+   "sdk_style": true
+  },
+  {
+   "assembly": "BHoM_Adapter_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "net6.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net6.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/BHoM_Adapter_Tests/BHoM_Adapter_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/BHoM_Adapter",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Adapter_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Adapter_Engine/Adapter_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Adapter",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Adapter_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Adapter_oM/Adapter_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Adapter",
+   "sdk_style": true
+  },
+  {
+   "assembly": "BHoM_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "BHoM_Adapter/BHoM_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Adapter",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Structure_AdapterModules",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Structure_AdapterModules/Structure_AdapterModules.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Adapter",
+   "sdk_style": true
+  },
+  {
+   "assembly": "BHoM_Datasets",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "BHoM_Datasets/BHoM_Datasets.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Datasets",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Engine_Test",
+   "built": false,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": ".ci/code/Engine_Test/Engine_Test.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Serialiser_Test",
+   "built": false,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": ".ci/code/Serialiser_Test/Serialiser_Test.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Base_Engine_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/Base_Engine_Tests/Base_Engine_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Serialiser_Engine_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/Serialiser_Engine_Tests/Serialiser_Engine_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Structure_Engine_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/Structure_Engine_Tests/Structure_Engine_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "TestHelper_Engine",
+   "built": false,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/TestHelper_Engine/TestHelper_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Versioning_Engine_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/Versioning_Engine_Tests/Versioning_Engine_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Acoustic_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Acoustic_Engine/Acoustic_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Analytical_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Analytical_Engine/Analytical_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Architecture_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Architecture_Engine/Architecture_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "BHoM_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "BHoM_Engine/BHoM_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Classification_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Classification_Engine/Classification_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Data_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Data_Engine/Data_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Diffing_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Diffing_Engine/Diffing_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Environment_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Environment_Engine/Environment_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Facade_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Facade_Engine/Facade_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Geometry_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Geometry_Engine/Geometry_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Graphics_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Graphics_Engine/Graphics_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Ground_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Ground_Engine/Ground_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Humans_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Humans_Engine/Humans_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Library_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Library_Engine/Library_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lighting_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Lighting_Engine/Lighting_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "MEP_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "MEP_Engine/MEP_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Matter_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Matter_Engine/Matter_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Physical_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Physical_Engine/Physical_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Planning_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Planning_Engine/Planning_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Programming_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Programming_Engine/Programming_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Reflection_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Reflection_Engine/Reflection_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Results_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Results_Engine/Results_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Search_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Search_Engine/Search_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Security_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Security_Engine/Security_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Serialiser_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Serialiser_Engine/Serialiser_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Settings_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Settings_Engine/Settings_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Spatial_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Spatial_Engine/Spatial_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Structure_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Structure_Engine/Structure_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Verification_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Verification_Engine/Verification_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Versioning_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Versioning_Engine/Versioning_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_Engine",
+   "sdk_style": true
+  },
+  {
+   "assembly": "UI_Test",
+   "built": false,
+   "config": "Release",
+   "framework": "v4.7.2",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\",
+   "output_type": "Library",
+   "project": ".ci/code/UI_Test/UI_Test.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/BHoM_UI",
+   "sdk_style": false
+  },
+  {
+   "assembly": "BHoM_UI",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "BHoM_UI/BHoM_UI.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_UI",
+   "sdk_style": true
+  },
+  {
+   "assembly": "UI_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "UI_Engine/UI_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_UI",
+   "sdk_style": true
+  },
+  {
+   "assembly": "UI_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "UI_oM/UI_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/BHoM_UI",
+   "sdk_style": true
+  },
+  {
+   "assembly": "CSharp_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "CSharp_Engine/CSharp_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/CSharp_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "CSharp_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "CSharp_oM/CSharp_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/CSharp_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "CarbonQueryDatabase_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "CarbonQueryDatabase_Adapter/CarbonQueryDatabase_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/CarbonQueryDatabase_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "CarbonQueryDatabase_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "CarbonQueryDatabase_Engine/CarbonQueryDatabase_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/CarbonQueryDatabase_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "CarbonQueryDatabase_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "CarbonQueryDatabase_oM/CarbonQueryDatabase_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/CarbonQueryDatabase_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Clipper_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Clipper_Engine/Clipper_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Clipper_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Clipper_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Clipper_oM/Clipper_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Clipper_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "ETABS_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "ETABS_Engine/ETABS_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/ETABS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "ETABS_Engine",
+   "built": true,
+   "config": "Release16",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "ETABS_Engine/ETABS_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/ETABS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "ETABS_Engine",
+   "built": true,
+   "config": "Release17",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "ETABS_Engine/ETABS_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/ETABS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "ETABS_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "ETABS_oM/ETABS_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/ETABS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "ETABS_oM",
+   "built": true,
+   "config": "Release16",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "ETABS_oM/ETABS_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/ETABS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "ETABS_oM",
+   "built": true,
+   "config": "Release17",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "ETABS_oM/ETABS_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/ETABS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "ETABS_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Etabs_Adapter/ETABS_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/ETABS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Etabs2016_Adapter",
+   "built": true,
+   "config": "Release16",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Etabs_Adapter/ETABS_Adapter.csproj",
+   "project_config": "Release16",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/ETABS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "ETABS17_Adapter",
+   "built": true,
+   "config": "Release17",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Etabs_Adapter/ETABS_Adapter.csproj",
+   "project_config": "Release17",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/ETABS_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "EmbodiedSuffering_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "EmbodiedSuffering_Adapter/EmbodiedSuffering_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/EmbodiedSuffering_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "EmbodiedSuffering_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "EmbodiedSuffering_Engine/EmbodiedSuffering_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/EmbodiedSuffering_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "EmbodiedSuffering_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "EmbodiedSuffering_oM/EmbodiedSuffering_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/EmbodiedSuffering_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Excel_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Excel_Adapter/Excel_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Excel_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Excel_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Excel_Engine/Excel_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Excel_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Excel_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Excel_oM/Excel_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Excel_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "ExcelUI_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "ExcelUI_Engine/ExcelUI_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Excel_UI",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Excel_UI",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Excel_UI/Excel_UI.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Excel_UI",
+   "sdk_style": true
+  },
+  {
+   "assembly": "File_Toolkit_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "net6.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net6.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/File_Toolkit_Tests/File_Toolkit_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/File_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "File_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "File_Adapter/File_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/File_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "File_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "File_Engine/File_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/File_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "File_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "File_oM/File_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/File_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA87_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "GSA_Adapter/GSA_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA101_Adapter",
+   "built": true,
+   "config": "Release101",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "GSA_Adapter/GSA_Adapter.csproj",
+   "project_config": "Release101",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA102_Adapter",
+   "built": true,
+   "config": "Release102",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "GSA_Adapter/GSA_Adapter.csproj",
+   "project_config": "Release102",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA87_Adapter",
+   "built": true,
+   "config": "Release87",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "GSA_Adapter/GSA_Adapter.csproj",
+   "project_config": "Release87",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "GSA_Engine/GSA_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA_Engine",
+   "built": true,
+   "config": "Release101",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "GSA_Engine/GSA_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA_Engine",
+   "built": true,
+   "config": "Release102",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "GSA_Engine/GSA_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA_Engine",
+   "built": true,
+   "config": "Release87",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "GSA_Engine/GSA_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "GSA_oM/GSA_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA_oM",
+   "built": true,
+   "config": "Release101",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "GSA_oM/GSA_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA_oM",
+   "built": true,
+   "config": "Release102",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "GSA_oM/GSA_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GSA_oM",
+   "built": true,
+   "config": "Release87",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "GSA_oM/GSA_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/GSA_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "GHManipulator_Alligator",
+   "built": false,
+   "config": "Release",
+   "framework": "v4.7.2",
+   "in_main_solution": false,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "GHManipulator_Alligator/GHManipulator_Alligator.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/Grasshopper_UI",
+   "sdk_style": false
+  },
+  {
+   "assembly": "Grasshopper_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Grasshopper_Engine/Grasshopper_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Grasshopper_UI",
+   "sdk_style": true
+  },
+  {
+   "assembly": "BH.UI.Grasshopper",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Grasshopper_UI/Grasshopper_UI.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Grasshopper_UI",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Grasshopper_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Grasshopper_oM/Grasshopper_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Grasshopper_UI",
+   "sdk_style": true
+  },
+  {
+   "assembly": "HTTP_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "HTTP_Adapter/HTTP_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/HTTP_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "HTTP_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "HTTP_Engine/HTTP_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/HTTP_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "HTTP_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "HTTP_oM/HTTP_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/HTTP_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "IES_Adapter_Test",
+   "built": false,
+   "config": "Release",
+   "framework": "net6.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net6.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/IES_Adapter_Test/IES_Adapter_Test.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/IES_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "IES_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "IES_Adapter/IES_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/IES_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "IES_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "IES_Engine/IES_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/IES_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "IES_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "IES_oM/IES_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/IES_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Karamba3D_ToolkitTests",
+   "built": false,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net48\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/Karamba3D_Engine_Tests/Karamba3D_Engine_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/Karamba3D_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Karamba3D_ToolkitTests",
+   "built": false,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net48\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/Karamba3D_Engine_Tests/Karamba3D_ToolkitTests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/Karamba3D_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Karamba3D_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\net48\\",
+   "output_type": "Library",
+   "project": "Karamba3D_Adapter/Karamba3D_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Karamba3D_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Karamba3D_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\net48\\",
+   "output_type": "Library",
+   "project": "Karamba3D_Engine/Karamba3D_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Karamba3D_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Karamba3D_ToolkitTests",
+   "built": false,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net48\\",
+   "output_type": "Library",
+   "project": "Karamba3D_ToolkitTests/Karamba3D_ToolkitTests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/Karamba3D_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Karamba3D_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\net48\\",
+   "output_type": "Library",
+   "project": "Karamba3D_oM/Karamba3D_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Karamba3D_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LadybugTools_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "LadybugTools_Adapter/LadybugTools_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/LadybugTools_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LadybugTools_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "LadybugTools_Engine/LadybugTools_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/LadybugTools_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LadybugTools_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "LadybugTools_oM/LadybugTools_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/LadybugTools_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LifeCycleAssessment_Engine_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "net6.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net6.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/LifeCycleAssessment_Engine_Tests/LifeCycleAssessment_Engine_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/LifeCycleAssessment_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LifeCycleAssessment_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "LifeCycleAssessment_Engine/LifeCycleAssessment_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/LifeCycleAssessment_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Units_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Units_Engine/Units_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Localisation_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Units_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Units_oM/Units_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Localisation_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LusasV240_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_Adapter/Lusas_Adapter.csproj",
+   "project_config": "Release240",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LusasV220_Adapter",
+   "built": true,
+   "config": "Release220",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_Adapter/Lusas_Adapter.csproj",
+   "project_config": "Release220",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LusasV230_Adapter",
+   "built": true,
+   "config": "Release230",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_Adapter/Lusas_Adapter.csproj",
+   "project_config": "Release230",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "LusasV240_Adapter",
+   "built": true,
+   "config": "Release240",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_Adapter/Lusas_Adapter.csproj",
+   "project_config": "Release240",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lusas_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_Engine/Lusas_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lusas_Engine",
+   "built": true,
+   "config": "Release220",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_Engine/Lusas_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lusas_Engine",
+   "built": true,
+   "config": "Release230",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_Engine/Lusas_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lusas_Engine",
+   "built": true,
+   "config": "Release240",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_Engine/Lusas_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lusas_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_oM/Lusas_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lusas_oM",
+   "built": true,
+   "config": "Release220",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_oM/Lusas_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lusas_oM",
+   "built": true,
+   "config": "Release230",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_oM/Lusas_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Lusas_oM",
+   "built": true,
+   "config": "Release240",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Lusas_oM/Lusas_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Lusas_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "MidasCivil_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "MidasCivil_Adapter/MidasCivil_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/MidasCivil_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "MidasCivil_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "MidasCivil_Engine/MidasCivil_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/MidasCivil_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "MidasCivil_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "MidasCivil_oM/MidasCivil_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/MidasCivil_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Mongo_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Mongo_Adapter/Mongo_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Mongo_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Mongo_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Mongo_Engine/Mongo_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Mongo_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Mongo_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Mongo_oM/Mongo_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Mongo_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "OpenAI_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "OpenAI_Adapter/OpenAI_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/OpenAI_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "OpenAI_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "OpenAI_Engine/OpenAI_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/OpenAI_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "OpenAI_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "OpenAI_oM/OpenAI_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/OpenAI_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "OpenStreetMap_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "OpenStreetMap_Engine/OpenStreetMap_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/OpenStreetMap_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "OpenStreetMap_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "OpenStreetMap_oM/OpenStreetMap_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/OpenStreetMap_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "PowerPoint_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "PowerPoint_Adapter/PowerPoint_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/PowerPoint_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "PowerPoint_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "PowerPoint_Engine/PowerPoint_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/PowerPoint_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "PowerPoint_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "PowerPoint_oM/PowerPoint_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/PowerPoint_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Psychrometrics_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Psychrometrics_Engine/Psychrometrics_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Psychrometrics_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Python_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Python_Engine/Python_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Python_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Python_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Python_oM/Python_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Python_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RAM_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "RAM_Adapter/RAM_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RAM_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RAM_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "RAM_Engine/RAM_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RAM_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RAM_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "RAM_oM/RAM_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RAM_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM5_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "v4.7.2",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "RFEM_Adapter/RFEM5_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM5_Toolkit",
+   "sdk_style": false
+  },
+  {
+   "assembly": "RFEM5_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "v4.7.2",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "RFEM_Engine/RFEM5_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM5_Toolkit",
+   "sdk_style": false
+  },
+  {
+   "assembly": "RFEM5_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "v4.7.2",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "RFEM_oM/RFEM5_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM5_Toolkit",
+   "sdk_style": false
+  },
+  {
+   "assembly": "RFEM_Toolkit_Test",
+   "built": false,
+   "config": "Release",
+   "framework": "net6.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net6.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/RFEM_Toolkit_Test/RFEM_Toolkit_Test.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM6_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\net48\\",
+   "output_type": "Library",
+   "project": "RFEM6_Adapter/RFEM6_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM6_V12_11_Adapter",
+   "built": true,
+   "config": "Release_V12",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release_V12\\net48\\",
+   "output_type": "Library",
+   "project": "RFEM6_Adapter/RFEM6_Adapter.csproj",
+   "project_config": "Release_V12",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM6_V8_2_Adapter",
+   "built": true,
+   "config": "Release_V682",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release_V682\\net48\\",
+   "output_type": "Library",
+   "project": "RFEM6_Adapter/RFEM6_Adapter.csproj",
+   "project_config": "Release_V682",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM6_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\net48\\",
+   "output_type": "Library",
+   "project": "RFEM6_Engine/RFEM6_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM6_Engine",
+   "built": true,
+   "config": "Release_V12",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "bin\\Release_V12\\net48\\",
+   "output_type": "Library",
+   "project": "RFEM6_Engine/RFEM6_Engine.csproj",
+   "project_config": "Release_V12",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM6_Engine",
+   "built": true,
+   "config": "Release_V682",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "bin\\Release_V682\\net48\\",
+   "output_type": "Library",
+   "project": "RFEM6_Engine/RFEM6_Engine.csproj",
+   "project_config": "Release_V682",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM6_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\net48\\",
+   "output_type": "Library",
+   "project": "RFEM6_oM/RFEM6_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM6_oM",
+   "built": true,
+   "config": "Release_V12",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "bin\\Release_V12\\net48\\",
+   "output_type": "Library",
+   "project": "RFEM6_oM/RFEM6_oM.csproj",
+   "project_config": "Release_V12",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "RFEM6_oM",
+   "built": true,
+   "config": "Release_V682",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "bin\\Release_V682\\net48\\",
+   "output_type": "Library",
+   "project": "RFEM6_oM/RFEM6_oM.csproj",
+   "project_config": "Release_V682",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/RFEM6_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Adapter/Revit_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Adapter",
+   "built": true,
+   "config": "Release2023",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Adapter/Revit_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Adapter",
+   "built": true,
+   "config": "Release2024",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Adapter/Revit_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Adapter",
+   "built": true,
+   "config": "Release2025",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Adapter/Revit_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Adapter",
+   "built": true,
+   "config": "Release2026",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Adapter/Revit_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Adapter",
+   "built": true,
+   "config": "Release2027",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Adapter/Revit_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Adapter_2023",
+   "built": true,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Adapter/Revit_Core_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Adapter_2023",
+   "built": true,
+   "config": "Release2023",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Adapter/Revit_Core_Adapter.csproj",
+   "project_config": "Release2023",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Adapter_2024",
+   "built": true,
+   "config": "Release2024",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Adapter/Revit_Core_Adapter.csproj",
+   "project_config": "Release2024",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Adapter_2025",
+   "built": true,
+   "config": "Release2025",
+   "framework": "net8.0-windows",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Adapter/Revit_Core_Adapter.csproj",
+   "project_config": "Release2025",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Adapter_2026",
+   "built": true,
+   "config": "Release2026",
+   "framework": "net8.0-windows",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Adapter/Revit_Core_Adapter.csproj",
+   "project_config": "Release2026",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Adapter_2027",
+   "built": true,
+   "config": "Release2027",
+   "framework": "net10.0-windows",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Adapter/Revit_Core_Adapter.csproj",
+   "project_config": "Release2027",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Engine_2023",
+   "built": true,
+   "config": "Release",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Engine_2023",
+   "built": true,
+   "config": "Release2023",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+   "project_config": "Release2023",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Engine_2024",
+   "built": true,
+   "config": "Release2024",
+   "framework": "net48",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+   "project_config": "Release2024",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Engine_2025",
+   "built": true,
+   "config": "Release2025",
+   "framework": "net8.0-windows",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+   "project_config": "Release2025",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Engine_2026",
+   "built": true,
+   "config": "Release2026",
+   "framework": "net8.0-windows",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+   "project_config": "Release2026",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Core_Engine_2027",
+   "built": true,
+   "config": "Release2027",
+   "framework": "net10.0-windows",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Core_Engine/Revit_Core_Engine.csproj",
+   "project_config": "Release2027",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Engine/Revit_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Engine",
+   "built": true,
+   "config": "Release2023",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Engine/Revit_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Engine",
+   "built": true,
+   "config": "Release2024",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Engine/Revit_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Engine",
+   "built": true,
+   "config": "Release2025",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Engine/Revit_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Engine",
+   "built": true,
+   "config": "Release2026",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Engine/Revit_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_Engine",
+   "built": true,
+   "config": "Release2027",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_Engine/Revit_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_oM/Revit_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_oM",
+   "built": true,
+   "config": "Release2023",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_oM/Revit_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_oM",
+   "built": true,
+   "config": "Release2024",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_oM/Revit_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_oM",
+   "built": true,
+   "config": "Release2025",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_oM/Revit_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_oM",
+   "built": true,
+   "config": "Release2026",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_oM/Revit_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Revit_oM",
+   "built": true,
+   "config": "Release2027",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\",
+   "output_type": "Library",
+   "project": "Revit_oM/Revit_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Revit_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Rhinoceros_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Rhinoceros_Engine/Rhinoceros_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Rhinoceros_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Rhinoceros_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Rhinoceros_oM/Rhinoceros_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Rhinoceros_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Robot_Adapter_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "net6.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net6.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/Robot_Adapter_Tests/Robot_Adapter_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/Robot_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Robot_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Robot_Adapter/Robot_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Robot_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Robot_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Robot_Engine/Robot_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Robot_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Robot_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "Robot_oM/Robot_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Robot_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SAP2000_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "SAP2000_Adapter/SAP2000_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SAP2000_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SAP2000_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "SAP2000_Engine/SAP2000_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SAP2000_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SAP2000_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "SAP2000_oM/SAP2000_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SAP2000_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SAP_Toolkit_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "net6.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net6.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/SAP_Toolkit_Tests/SAP_Toolkit_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/SAP_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Argyle_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Argyle_Adapter/Argyle_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SAP_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SAP_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "SAP_Adapter/SAP_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SAP_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SAP_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "SAP_Engine/SAP_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SAP_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SAP_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "SAP_oM/SAP_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SAP_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SQLite_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "SQLite_Adapter/SQLite_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SQLite_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SQLite_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "SQLite_Engine/SQLite_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SQLite_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SQLite_Toolkit.Tests",
+   "built": true,
+   "config": "Release",
+   "framework": "net6.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\net6.0\\",
+   "output_type": "Library",
+   "project": "SQLite_Toolkit.Tests/SQLite_Toolkit.Tests.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SQLite_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "SQLite_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "SQLite_oM/SQLite_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/SQLite_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "STL_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "STL_Adapter/STL_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/STL_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "STL_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "STL_Engine/STL_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/STL_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "STL_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": "STL_oM/STL_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/STL_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Socket_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Socket_Adapter/Socket_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Socket_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Socket_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "Socket_oM/Socket_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Socket_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "TriangleNet_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "bin\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "TriangleNet_Engine/TriangleNet_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/TriangleNet_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "TestRunner",
+   "built": false,
+   "config": "Release",
+   "framework": "net8.0-windows",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net8.0-windows\\",
+   "output_type": "Exe",
+   "project": ".ci/code/TestRunner/TestRunner.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/Versioning_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "Versioning_Test",
+   "built": false,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": false,
+   "output_path": "..\\Build\\net472\\",
+   "output_type": "Library",
+   "project": ".ci/code/Versioning_Test/Versioning_Test.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/Versioning_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "BHoMUpgrades",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\Release\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "BHoMUpgrades/BHoMUpgrades.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Versioning_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "PostBuild",
+   "built": true,
+   "config": "Release",
+   "framework": "net472",
+   "in_main_solution": true,
+   "output_path": "Build\\",
+   "output_type": "Exe",
+   "project": "PostBuild/PostBuild.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/Versioning_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "XML_Adapter_Tests",
+   "built": false,
+   "config": "Release",
+   "framework": "net6.0",
+   "in_main_solution": false,
+   "output_path": "bin\\Release\\net6.0\\",
+   "output_type": "Library",
+   "project": ".ci/unit-tests/XML_Adapter_Tests/XML_Adapter_Tests.csproj",
+   "project_config": "Release",
+   "project_platform": null,
+   "repo": "BHoM/XML_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "XML_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "XML_Adapter/XML_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/XML_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "XML_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "XML_Engine/XML_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/XML_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "XML_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "XML_oM/XML_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/XML_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "iAuditor_Adapter",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "iAuditor_Adapter/iAuditor_Adapter.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/iAuditor_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "iAuditor_Engine",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "iAuditor_Engine/iAuditor_Engine.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/iAuditor_Toolkit",
+   "sdk_style": true
+  },
+  {
+   "assembly": "iAuditor_oM",
+   "built": true,
+   "config": "Release",
+   "framework": "netstandard2.0",
+   "in_main_solution": true,
+   "output_path": "..\\Build\\netstandard2.0\\",
+   "output_type": "Library",
+   "project": "iAuditor_oM/iAuditor_oM.csproj",
+   "project_config": "Release",
+   "project_platform": "Any CPU",
+   "repo": "BHoM/iAuditor_Toolkit",
+   "sdk_style": true
+  }
+ ],
+ "repos": {
+  "BHoM/AGS_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/Localisation_Toolkit"
+   ],
+   "head": "5b21ff52d1ecda8eeae0ace5c791271295df61bb",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/BHoM": {
+   "dependencies": [],
+   "head": "f7ba043c70decbe1037e7843840c5123c91e33ce",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/BHoM_Adapter": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "4ce149cc0ceca18bc2c098ed85b707805206eb52",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/BHoM_Datasets": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "1dd61fab36c0836188a60cf334e8d950ee456d45",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/BHoM_Engine": {
+   "dependencies": [
+    "BHoM/BHoM"
+   ],
+   "head": "e3b390941772ef460a18061338c28e51604f0d6a",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/BHoM_UI": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/CSharp_Toolkit"
+   ],
+   "head": "e0f31854c8cad58e9dba25780ebd738880b99b5a",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/CSharp_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "afada8f6e75e8039f4537175c34e6852c914b6ab",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/CarbonQueryDatabase_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/HTTP_Toolkit",
+    "BHoM/Localisation_Toolkit"
+   ],
+   "head": "aa45613300d64078d654891ff04c7c327912181c",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Clipper_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "21988eb59935a4c360ee465fb827f66978bfadcf",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/ETABS_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/Localisation_Toolkit"
+   ],
+   "head": "f6833b797e5a28c49fa792a058bd1f885aa83e51",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Debug16",
+    "Debug17",
+    "Debug18",
+    "Release",
+    "Release16",
+    "Release17",
+    "Release18"
+   ]
+  },
+  "BHoM/EmbodiedSuffering_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "23f165f1970a1334522dcfcce2b5f20b5fe9ed32",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Excel_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "7f21db51a93ba5606a195830f1b898783d8e6f28",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Excel_UI": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/BHoM_UI",
+    "BHoM/CSharp_Toolkit"
+   ],
+   "head": "dfbb868e27d4da143dc8077cb833d7fe0bbfa097",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/File_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "76a2b4ae422bc1ada3c68b5b09370107dd00df2a",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/GSA_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "d89638fb51eef02285429bdfa00ea96763130cf6",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Debug101",
+    "Debug102",
+    "Debug87",
+    "Release",
+    "Release101",
+    "Release102",
+    "Release87"
+   ]
+  },
+  "BHoM/Grasshopper_UI": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/BHoM_UI",
+    "BHoM/CSharp_Toolkit",
+    "BHoM/Rhinoceros_Toolkit"
+   ],
+   "head": "c815d71197f367ad1931dae6ee22043a57a1be4c",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/HTTP_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "3c9dfa19dba91fe65d840c445972144ad7a3e4b1",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/IES_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "3224b736d3a9fbab1b8cde6de2ef19949025f52f",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Karamba3D_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "bf134025d62ba8c7f0381d09b54f7a4f5f099306",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/LadybugTools_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/Python_Toolkit"
+   ],
+   "head": "d5e4038c2bac55fcb4b6f28caf3c7943ee13f9e8",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/LifeCycleAssessment_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "7600b5e63ad24c256145429987d10f1ff88efdfe",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Localisation_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "a99a3e78f6d0871be96be04c8df32ede4af81a38",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Lusas_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "699cdbce2ded8a47de49564e659cfd26eef8389a",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Debug17",
+    "Debug18",
+    "Debug19",
+    "Debug191",
+    "Debug200",
+    "Debug210",
+    "Debug211",
+    "Debug220",
+    "Debug230",
+    "Debug240",
+    "Release",
+    "Release17",
+    "Release18",
+    "Release19",
+    "Release191",
+    "Release200",
+    "Release210",
+    "Release211",
+    "Release220",
+    "Release230",
+    "Release240"
+   ]
+  },
+  "BHoM/MidasCivil_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/Localisation_Toolkit"
+   ],
+   "head": "8b35a1dc5eb480084cbdaf5d530f44cd7555533b",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Mongo_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "0681a2431b18a7311639d23a90db7b401d3b7de7",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/OpenAI_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "36c0cca37ad3282b096577f76381167587065c0a",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/OpenStreetMap_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "57d3e66a6224f33c6ef3721a042378cdc1774ce7",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/PowerPoint_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/Excel_Toolkit"
+   ],
+   "head": "a070e108865ca4e21aa23e849cdada8679676cbe",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Psychrometrics_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine",
+    "BHoM/Localisation_Toolkit"
+   ],
+   "head": "230a46eb267452ee71fb6a465165e06f0b5888f5",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Python_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "d7bc2eab9c714a89c0a775d89abfb6448ff84caf",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/RAM_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/Localisation_Toolkit"
+   ],
+   "head": "938c4027f13ac8a6cfb6da471c48be5d806f3117",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/RFEM5_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "36d771b5d87820b5a7a9a7c1e05049775376ad87",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/RFEM6_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "6d880060a744b222a385ed64499d64a7b08e3b44",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Debug_V12",
+    "Debug_V682",
+    "Release",
+    "Release_V12",
+    "Release_V682"
+   ]
+  },
+  "BHoM/Revit_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/BHoM_UI",
+    "BHoM/Socket_Toolkit"
+   ],
+   "head": "07c5b1e7c68424577f619f71d9e13b4c8c915525",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Debug2023",
+    "Debug2024",
+    "Debug2025",
+    "Debug2026",
+    "Debug2027",
+    "Release",
+    "Release2023",
+    "Release2024",
+    "Release2025",
+    "Release2026",
+    "Release2027"
+   ]
+  },
+  "BHoM/Rhinoceros_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "d287ec440969e4fc3d23defa07733ef6196ea885",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Robot_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "7d5160c271996adb9e650524906d06c72ae49392",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/SAP2000_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/Localisation_Toolkit"
+   ],
+   "head": "b9c0de8fcb6a6e5d8b70ca8fc934a05db84a6df7",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/SAP_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/Excel_Toolkit",
+    "BHoM/Localisation_Toolkit",
+    "BHoM/XML_Toolkit"
+   ],
+   "head": "5cdccab07a8cbc32509a9e71c26cfcb70f2df39e",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/SQLite_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "042e4379dd6799f661fd8f49b0fa231a380a87f2",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/STL_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/TriangleNet_Toolkit"
+   ],
+   "head": "40085feb430aacf08cbfd34bb1d22fa54bbd067e",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Socket_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "f5e21279a52d17f47847c3abed255f0a31367b60",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/TriangleNet_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "22f6965ce2c41a9e78a829896cf57cdaed18e6c1",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/Versioning_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Engine"
+   ],
+   "head": "21146494ae6df779c1cd59ecb103254ffc283bff",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/XML_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/TriangleNet_Toolkit"
+   ],
+   "head": "2b464ae7c606af9a09b3e55052e875f0aa5cfa8a",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  },
+  "BHoM/iAuditor_Toolkit": {
+   "dependencies": [
+    "BHoM/BHoM",
+    "BHoM/BHoM_Adapter",
+    "BHoM/BHoM_Engine",
+    "BHoM/HTTP_Toolkit",
+    "BHoM/Localisation_Toolkit"
+   ],
+   "head": "1c4e9796efb5a1b1a92660173cba7c243b3e2234",
+   "problems": [],
+   "solution_configurations": [
+    "Debug",
+    "Release"
+   ]
+  }
+ }
+}
