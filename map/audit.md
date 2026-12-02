@@ -285,53 +285,53 @@ Results: 45 pass. Restore and build time 9.7 min.
 
 ## Per-repo results
 
-| # | repo | result | configs | minutes | first error | failed upstream |
+| # | configs | failed upstream | first error | minutes | repo | result |
 |---|---|---|---|---|---|---|
-| 1 | BHoM | pass | Release:ok | 0.9 |  |  |
-| 2 | BHoM_Datasets | pass | Release:ok | 0.1 |  |  |
-| 3 | BHoM_Engine | pass | Release:ok | 1.2 |  |  |
-| 4 | BHoM_Adapter | pass | Release:ok | 0.1 |  |  |
-| 5 | BHoM_UI | pass | Release:ok | 0.1 |  |  |
-| 6 | Clipper_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 7 | CSharp_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 8 | EmbodiedSuffering_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 9 | Excel_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 10 | Excel_UI | pass | Release:ok | 0.1 |  |  |
-| 11 | File_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 12 | GSA_Toolkit | pass | Release:ok, Release87:ok, Release101:ok, Release102:ok | 0.3 |  |  |
-| 13 | HTTP_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 14 | IES_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 15 | Karamba3D_Toolkit | pass | Release:ok | 0.2 |  |  |
-| 16 | LifeCycleAssessment_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 17 | Localisation_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 18 | AGS_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 19 | CarbonQueryDatabase_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 20 | ETABS_Toolkit | pass | Release:ok, Release16:ok, Release17:ok | 0.2 |  |  |
-| 21 | iAuditor_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 22 | Lusas_Toolkit | pass | Release:ok, Release220:ok, Release230:ok, Release240:ok | 0.3 |  |  |
-| 23 | MidasCivil_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 24 | Mongo_Toolkit | pass | Release:ok | 0.2 |  |  |
-| 25 | OpenAI_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 26 | OpenStreetMap_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 27 | PowerPoint_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 28 | Psychrometrics_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 29 | Python_Toolkit | pass | Release:ok | 0.2 |  |  |
-| 30 | LadybugTools_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 31 | RAM_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 32 | RFEM5_Toolkit | pass | Release:ok | 0.7 |  |  |
-| 33 | RFEM6_Toolkit | pass | Release:ok, Release_V682:ok, Release_V12:ok | 0.4 |  |  |
-| 34 | Rhinoceros_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 35 | Grasshopper_UI | pass | Release:ok | 0.1 |  |  |
-| 36 | Robot_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 37 | SAP2000_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 38 | Socket_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 39 | Revit_Toolkit | pass | Release:ok, Release2023:ok, Release2024:ok, Release2025:ok, Release2026:ok, Release2027:ok | 1.3 |  |  |
-| 40 | SQLite_Toolkit | pass | Release:ok | 0.4 |  |  |
-| 41 | TriangleNet_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 42 | STL_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 43 | Versioning_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 44 | XML_Toolkit | pass | Release:ok | 0.1 |  |  |
-| 45 | SAP_Toolkit | pass | Release:ok | 0.2 |  |  |
+| 1 | Release:ok |  |  | 0.9 | BHoM | pass |
+| 2 | Release:ok |  |  | 0.1 | BHoM_Datasets | pass |
+| 3 | Release:ok |  |  | 1.2 | BHoM_Engine | pass |
+| 4 | Release:ok |  |  | 0.1 | BHoM_Adapter | pass |
+| 5 | Release:ok |  |  | 0.1 | BHoM_UI | pass |
+| 6 | Release:ok |  |  | 0.1 | Clipper_Toolkit | pass |
+| 7 | Release:ok |  |  | 0.1 | CSharp_Toolkit | pass |
+| 8 | Release:ok |  |  | 0.1 | EmbodiedSuffering_Toolkit | pass |
+| 9 | Release:ok |  |  | 0.1 | Excel_Toolkit | pass |
+| 10 | Release:ok |  |  | 0.1 | Excel_UI | pass |
+| 11 | Release:ok |  |  | 0.1 | File_Toolkit | pass |
+| 12 | Release:ok, Release87:ok, Release101:ok, Release102:ok |  |  | 0.3 | GSA_Toolkit | pass |
+| 13 | Release:ok |  |  | 0.1 | HTTP_Toolkit | pass |
+| 14 | Release:ok |  |  | 0.1 | IES_Toolkit | pass |
+| 15 | Release:ok |  |  | 0.2 | Karamba3D_Toolkit | pass |
+| 16 | Release:ok |  |  | 0.1 | LifeCycleAssessment_Toolkit | pass |
+| 17 | Release:ok |  |  | 0.1 | Localisation_Toolkit | pass |
+| 18 | Release:ok |  |  | 0.1 | AGS_Toolkit | pass |
+| 19 | Release:ok |  |  | 0.1 | CarbonQueryDatabase_Toolkit | pass |
+| 20 | Release:ok, Release16:ok, Release17:ok |  |  | 0.2 | ETABS_Toolkit | pass |
+| 21 | Release:ok |  |  | 0.1 | iAuditor_Toolkit | pass |
+| 22 | Release:ok, Release220:ok, Release230:ok, Release240:ok |  |  | 0.3 | Lusas_Toolkit | pass |
+| 23 | Release:ok |  |  | 0.1 | MidasCivil_Toolkit | pass |
+| 24 | Release:ok |  |  | 0.2 | Mongo_Toolkit | pass |
+| 25 | Release:ok |  |  | 0.1 | OpenAI_Toolkit | pass |
+| 26 | Release:ok |  |  | 0.1 | OpenStreetMap_Toolkit | pass |
+| 27 | Release:ok |  |  | 0.1 | PowerPoint_Toolkit | pass |
+| 28 | Release:ok |  |  | 0.1 | Psychrometrics_Toolkit | pass |
+| 29 | Release:ok |  |  | 0.2 | Python_Toolkit | pass |
+| 30 | Release:ok |  |  | 0.1 | LadybugTools_Toolkit | pass |
+| 31 | Release:ok |  |  | 0.1 | RAM_Toolkit | pass |
+| 32 | Release:ok |  |  | 0.7 | RFEM5_Toolkit | pass |
+| 33 | Release:ok, Release_V682:ok, Release_V12:ok |  |  | 0.4 | RFEM6_Toolkit | pass |
+| 34 | Release:ok |  |  | 0.1 | Rhinoceros_Toolkit | pass |
+| 35 | Release:ok |  |  | 0.1 | Grasshopper_UI | pass |
+| 36 | Release:ok |  |  | 0.1 | Robot_Toolkit | pass |
+| 37 | Release:ok |  |  | 0.1 | SAP2000_Toolkit | pass |
+| 38 | Release:ok |  |  | 0.1 | Socket_Toolkit | pass |
+| 39 | Release:ok, Release2023:ok, Release2024:ok, Release2025:ok, Release2026:ok, Release2027:ok |  |  | 1.3 | Revit_Toolkit | pass |
+| 40 | Release:ok |  |  | 0.4 | SQLite_Toolkit | pass |
+| 41 | Release:ok |  |  | 0.1 | TriangleNet_Toolkit | pass |
+| 42 | Release:ok |  |  | 0.1 | STL_Toolkit | pass |
+| 43 | Release:ok |  |  | 0.1 | Versioning_Toolkit | pass |
+| 44 | Release:ok |  |  | 0.1 | XML_Toolkit | pass |
+| 45 | Release:ok |  |  | 0.2 | SAP_Toolkit | pass |
 
 ## Proposed exclusions
 
@@ -341,15 +341,15 @@ None.
 
 ## Unresolved references on the runner
 
-| repo | project | config | reference | answer |
+| answer | config | project | reference | repo |
 |---|---|---|---|---|
-| Grasshopper_UI | Grasshopper_UI/Grasshopper_UI.csproj | Release | BHoM_Windows_UI | build passes without it, MSB3245 warning: unused or stale |
-| Revit_Toolkit | Revit_Core_Engine/Revit_Core_Engine.csproj | Release | Dimensional_Engine | build passes without it, MSB3245 warning: unused or stale |
-| Revit_Toolkit | Revit_Core_Engine/Revit_Core_Engine.csproj | Release2023 | Dimensional_Engine | build passes without it, MSB3245 warning: unused or stale |
-| Revit_Toolkit | Revit_Core_Engine/Revit_Core_Engine.csproj | Release2024 | Dimensional_Engine | build passes without it, MSB3245 warning: unused or stale |
-| Revit_Toolkit | Revit_Core_Engine/Revit_Core_Engine.csproj | Release2025 | Dimensional_Engine | build passes without it, MSB3245 warning: unused or stale |
-| Revit_Toolkit | Revit_Core_Engine/Revit_Core_Engine.csproj | Release2026 | Dimensional_Engine | build passes without it, MSB3245 warning: unused or stale |
-| Revit_Toolkit | Revit_Core_Engine/Revit_Core_Engine.csproj | Release2027 | Dimensional_Engine | build passes without it, MSB3245 warning: unused or stale |
+| build passes without it, MSB3245 warning: unused or stale | Release | Grasshopper_UI/Grasshopper_UI.csproj | BHoM_Windows_UI | Grasshopper_UI |
+| build passes without it, MSB3245 warning: unused or stale | Release | Revit_Core_Engine/Revit_Core_Engine.csproj | Dimensional_Engine | Revit_Toolkit |
+| build passes without it, MSB3245 warning: unused or stale | Release2023 | Revit_Core_Engine/Revit_Core_Engine.csproj | Dimensional_Engine | Revit_Toolkit |
+| build passes without it, MSB3245 warning: unused or stale | Release2024 | Revit_Core_Engine/Revit_Core_Engine.csproj | Dimensional_Engine | Revit_Toolkit |
+| build passes without it, MSB3245 warning: unused or stale | Release2025 | Revit_Core_Engine/Revit_Core_Engine.csproj | Dimensional_Engine | Revit_Toolkit |
+| build passes without it, MSB3245 warning: unused or stale | Release2026 | Revit_Core_Engine/Revit_Core_Engine.csproj | Dimensional_Engine | Revit_Toolkit |
+| build passes without it, MSB3245 warning: unused or stale | Release2027 | Revit_Core_Engine/Revit_Core_Engine.csproj | Dimensional_Engine | Revit_Toolkit |
 
 ## One-version findings after the full build
 
@@ -359,33 +359,33 @@ Final copies are what `C:\ProgramData\BHoM` holds after the last repo. Consumers
 
 Final copies:
 
-| programdata path | sha256 | written by (in order) | matches |
+| matches | programdata path | sha256 | written by (in order) |
 |---|---|---|---|
-| Assemblies/CoordinateSharp.dll | bf0ed4952831 | OpenStreetMap_Toolkit Release | C:\Users\runneradmin\.nuget\packages\coordinatesharp\2.5.1.1\lib\netstandard2.0\CoordinateSharp.dll |
+| C:\Users\runneradmin\.nuget\packages\coordinatesharp\2.5.1.1\lib\netstandard2.0\CoordinateSharp.dll | Assemblies/CoordinateSharp.dll | bf0ed4952831 | OpenStreetMap_Toolkit Release |
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| OpenStreetMap_Toolkit | Release | OpenStreetMap_Engine/OpenStreetMap_Engine.csproj | C:\Users\runneradmin\.nuget\packages\coordinatesharp\2.5.1.1\lib\netstandard2.0\CoordinateSharp.dll | nuget_cache | bf0ed4952831 |
-| OpenStreetMap_Toolkit | Release | OpenStreetMap_oM/OpenStreetMap_oM.csproj | C:\Users\runneradmin\.nuget\packages\coordinatesharp\2.3.1.1\lib\netstandard2.0\CoordinateSharp.dll | nuget_cache | 2eb1652d95d7 |
+| C:\Users\runneradmin\.nuget\packages\coordinatesharp\2.5.1.1\lib\netstandard2.0\CoordinateSharp.dll | Release | nuget_cache | OpenStreetMap_Engine/OpenStreetMap_Engine.csproj | OpenStreetMap_Toolkit | bf0ed4952831 |
+| C:\Users\runneradmin\.nuget\packages\coordinatesharp\2.3.1.1\lib\netstandard2.0\CoordinateSharp.dll | Release | nuget_cache | OpenStreetMap_oM/OpenStreetMap_oM.csproj | OpenStreetMap_Toolkit | 2eb1652d95d7 |
 
 ### csiapiv1
 
 Final copies:
 
-| programdata path | sha256 | written by (in order) | matches |
+| matches | programdata path | sha256 | written by (in order) |
 |---|---|---|---|
-| Assemblies/CSiAPIv1.dll | a4e74cbdb51f | ETABS_Toolkit Release | ETABS_Toolkit\libs\CSiAPIv1.dll; committed ETABS_Toolkit/libs/CSiAPIv1.dll |
+| ETABS_Toolkit\libs\CSiAPIv1.dll; committed ETABS_Toolkit/libs/CSiAPIv1.dll | Assemblies/CSiAPIv1.dll | a4e74cbdb51f | ETABS_Toolkit Release |
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| ETABS_Toolkit | Release | Etabs_Adapter/ETABS_Adapter.csproj | ETABS_Toolkit\libs\CSiAPIv1.dll | other | a4e74cbdb51f |
-| ETABS_Toolkit | Release16 | Etabs_Adapter/ETABS_Adapter.csproj | ETABS_Toolkit\libs\CSiAPIv1.dll | other | a4e74cbdb51f |
-| ETABS_Toolkit | Release17 | Etabs_Adapter/ETABS_Adapter.csproj | ETABS_Toolkit\libs\CSiAPIv1.dll | other | a4e74cbdb51f |
-| SAP2000_Toolkit | Release | SAP2000_Adapter/SAP2000_Adapter.csproj | SAP2000_Toolkit\libs\v26\CSiAPIv1.dll | other | bc7d11461360 |
+| ETABS_Toolkit\libs\CSiAPIv1.dll | Release | other | Etabs_Adapter/ETABS_Adapter.csproj | ETABS_Toolkit | a4e74cbdb51f |
+| ETABS_Toolkit\libs\CSiAPIv1.dll | Release16 | other | Etabs_Adapter/ETABS_Adapter.csproj | ETABS_Toolkit | a4e74cbdb51f |
+| ETABS_Toolkit\libs\CSiAPIv1.dll | Release17 | other | Etabs_Adapter/ETABS_Adapter.csproj | ETABS_Toolkit | a4e74cbdb51f |
+| SAP2000_Toolkit\libs\v26\CSiAPIv1.dll | Release | other | SAP2000_Adapter/SAP2000_Adapter.csproj | SAP2000_Toolkit | bc7d11461360 |
 
 ### dlubal.dynampro
 
@@ -395,10 +395,10 @@ None.
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.DynamPro.dll | packages_folder | ab8ca120aaec |
-| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.DynamPro.dll | packages_folder | 2fa0a4c99d9d |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.DynamPro.dll | Release | packages_folder | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit | ab8ca120aaec |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.DynamPro.dll | Release | packages_folder | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit | 2fa0a4c99d9d |
 
 ### dlubal.rfem3
 
@@ -408,10 +408,10 @@ None.
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM3.1.0.0\lib\net45\Dlubal.RFEM3.dll | packages_folder | f41dc4db31a6 |
-| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM3.1.0.0\lib\net45\Dlubal.RFEM3.dll | packages_folder | f41dc4db31a6 |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM3.1.0.0\lib\net45\Dlubal.RFEM3.dll | Release | packages_folder | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit | f41dc4db31a6 |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM3.1.0.0\lib\net45\Dlubal.RFEM3.dll | Release | packages_folder | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit | f41dc4db31a6 |
 
 ### dlubal.rfem5
 
@@ -421,10 +421,10 @@ None.
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.RFEM5.dll | packages_folder | 82c164656c4d |
-| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.RFEM5.dll | packages_folder | f67c06edbcc9 |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.RFEM5.dll | Release | packages_folder | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit | 82c164656c4d |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.RFEM5.dll | Release | packages_folder | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit | f67c06edbcc9 |
 
 ### dlubal.rfemwebservicelibrary
 
@@ -444,10 +444,10 @@ None.
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.SteelSurfaces.dll | packages_folder | b8127d50abe1 |
-| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.SteelSurfaces.dll | packages_folder | 7d44b036bb08 |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.SteelSurfaces.dll | Release | packages_folder | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit | b8127d50abe1 |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.SteelSurfaces.dll | Release | packages_folder | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit | 7d44b036bb08 |
 
 ### dlubal.timberpro
 
@@ -457,10 +457,10 @@ None.
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.TimberPro.dll | packages_folder | ec0a91d86d88 |
-| RFEM5_Toolkit | Release | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.TimberPro.dll | packages_folder | 30f6aee6009d |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM5.1.0.0\lib\net45\x86\Dlubal.TimberPro.dll | Release | packages_folder | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit | ec0a91d86d88 |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM_5.1.0.0\lib\net45\Dlubal.TimberPro.dll | Release | packages_folder | RFEM_Engine/RFEM5_Engine.csproj | RFEM5_Toolkit | 30f6aee6009d |
 
 ### interop.ramdataaccesslib
 
@@ -470,10 +470,10 @@ None.
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| RAM_Toolkit | Release | RAM_Adapter/RAM_Adapter.csproj | C:\Users\runneradmin\.nuget\packages\interop.ramdataaccesslib_v15_x64\1.0.0\lib\Interop.RAMDATAACCESSLib.dll | nuget_cache | a032998db8f7 |
-| RAM_Toolkit | Release | RAM_Engine/RAM_Engine.csproj | C:\Users\runneradmin\.nuget\packages\interop.ramdataaccesslib_v15_x64\1.0.0\lib\Interop.RAMDATAACCESSLib.dll | nuget_cache | a032998db8f7 |
+| C:\Users\runneradmin\.nuget\packages\interop.ramdataaccesslib_v15_x64\1.0.0\lib\Interop.RAMDATAACCESSLib.dll | Release | nuget_cache | RAM_Adapter/RAM_Adapter.csproj | RAM_Toolkit | a032998db8f7 |
+| C:\Users\runneradmin\.nuget\packages\interop.ramdataaccesslib_v15_x64\1.0.0\lib\Interop.RAMDATAACCESSLib.dll | Release | nuget_cache | RAM_Engine/RAM_Engine.csproj | RAM_Toolkit | a032998db8f7 |
 
 ### interop.rfem3
 
@@ -483,9 +483,9 @@ None.
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| RFEM5_Toolkit | Release | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit\packages\BHoM.Interop.RFEM3.1.0.0\lib\net45\Interop.RFEM3.dll | packages_folder | 7a02bdfd3c95 |
+| RFEM5_Toolkit\packages\BHoM.Interop.RFEM3.1.0.0\lib\net45\Interop.RFEM3.dll | Release | packages_folder | RFEM_Adapter/RFEM5_Adapter.csproj | RFEM5_Toolkit | 7a02bdfd3c95 |
 
 ### interop.robotom
 
@@ -495,10 +495,10 @@ None.
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| Robot_Toolkit | Release | Robot_Adapter/Robot_Adapter.csproj | C:\Users\runneradmin\.nuget\packages\bhom.interop.robot2018\1.0.0\lib\net45\Interop.RobotOM.dll | nuget_cache | 1cc25aa4fbce |
-| Robot_Toolkit | Release | Robot_Engine/Robot_Engine.csproj | C:\Users\runneradmin\.nuget\packages\bhom.interop.robot2018\1.0.0\lib\net45\Interop.RobotOM.dll | nuget_cache | 1cc25aa4fbce |
+| C:\Users\runneradmin\.nuget\packages\bhom.interop.robot2018\1.0.0\lib\net45\Interop.RobotOM.dll | Release | nuget_cache | Robot_Adapter/Robot_Adapter.csproj | Robot_Toolkit | 1cc25aa4fbce |
+| C:\Users\runneradmin\.nuget\packages\bhom.interop.robot2018\1.0.0\lib\net45\Interop.RobotOM.dll | Release | nuget_cache | Robot_Engine/Robot_Engine.csproj | Robot_Toolkit | 1cc25aa4fbce |
 
 ### microsoft.windows.compatibility
 
@@ -514,122 +514,154 @@ None.
 
 Final copies:
 
-| programdata path | sha256 | written by (in order) | matches |
+| matches | programdata path | sha256 | written by (in order) |
 |---|---|---|---|
-| Assemblies/RFEM6_Client/RFEM6_V12_11/RFEMWebServiceLibrary.dll | 80030c38f6cf | RFEM6_Toolkit Release | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.12.11\lib\net48\RFEMWebServiceLibrary.dll |
-| Assemblies/RFEM6_Client/RFEM6_V8_2/RFEMWebServiceLibrary.dll | 9ad1136580a2 | RFEM6_Toolkit Release_V682 | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.8.2\lib\net48\RFEMWebServiceLibrary.dll |
+| C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.12.11\lib\net48\RFEMWebServiceLibrary.dll | Assemblies/RFEM6_Client/RFEM6_V12_11/RFEMWebServiceLibrary.dll | 80030c38f6cf | RFEM6_Toolkit Release |
+| C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.8.2\lib\net48\RFEMWebServiceLibrary.dll | Assemblies/RFEM6_Client/RFEM6_V8_2/RFEMWebServiceLibrary.dll | 9ad1136580a2 | RFEM6_Toolkit Release_V682 |
 
 Compiled against:
 
-| repo | config | project | compiled against | kind | sha256 |
+| compiled against | config | kind | project | repo | sha256 |
 |---|---|---|---|---|---|
-| RFEM6_Toolkit | Release | RFEM6_Adapter/RFEM6_Adapter.csproj | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.12.11\lib\net48\RFEMWebServiceLibrary.dll | nuget_cache | 80030c38f6cf |
-| RFEM6_Toolkit | Release_V12 | RFEM6_Adapter/RFEM6_Adapter.csproj | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.12.11\lib\net48\RFEMWebServiceLibrary.dll | nuget_cache | 80030c38f6cf |
-| RFEM6_Toolkit | Release_V682 | RFEM6_Adapter/RFEM6_Adapter.csproj | C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.8.2\lib\net48\RFEMWebServiceLibrary.dll | nuget_cache | 9ad1136580a2 |
+| C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.12.11\lib\net48\RFEMWebServiceLibrary.dll | Release | nuget_cache | RFEM6_Adapter/RFEM6_Adapter.csproj | RFEM6_Toolkit | 80030c38f6cf |
+| C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.12.11\lib\net48\RFEMWebServiceLibrary.dll | Release_V12 | nuget_cache | RFEM6_Adapter/RFEM6_Adapter.csproj | RFEM6_Toolkit | 80030c38f6cf |
+| C:\Users\runneradmin\.nuget\packages\dlubal.rfemwebservicelibrary\6.8.2\lib\net48\RFEMWebServiceLibrary.dll | Release_V682 | nuget_cache | RFEM6_Adapter/RFEM6_Adapter.csproj | RFEM6_Toolkit | 9ad1136580a2 |
 
 ### Package versions restored
 
 A meta-package such as Microsoft.Windows.Compatibility brings its DLLs through dependency packages, so it is not traced by name above; any collision it causes in ProgramData appears in the next section.
 
-| package | repo | project | config | restored version |
+| config | package | project | repo | restored version |
 |---|---|---|---|---|
-| CoordinateSharp | OpenStreetMap_Toolkit | OpenStreetMap_Engine/OpenStreetMap_Engine.csproj | Release | 2.5.1.1 |
-| CoordinateSharp | OpenStreetMap_Toolkit | OpenStreetMap_oM/OpenStreetMap_oM.csproj | Release | 2.3.1.1 |
-| Dlubal.RFEMWebServiceLibrary | RFEM6_Toolkit | RFEM6_Adapter/RFEM6_Adapter.csproj | Release | 6.12.11 |
-| Dlubal.RFEMWebServiceLibrary | RFEM6_Toolkit | RFEM6_Adapter/RFEM6_Adapter.csproj | Release_V12 | 6.12.11 |
-| Dlubal.RFEMWebServiceLibrary | RFEM6_Toolkit | RFEM6_Adapter/RFEM6_Adapter.csproj | Release_V682 | 6.8.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Acoustic_Engine/Acoustic_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Analytical_Engine/Analytical_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Architecture_Engine/Architecture_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | BHoM_Engine/BHoM_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Classification_Engine/Classification_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Data_Engine/Data_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Diffing_Engine/Diffing_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Environment_Engine/Environment_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Facade_Engine/Facade_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Geometry_Engine/Geometry_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Graphics_Engine/Graphics_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Ground_Engine/Ground_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Humans_Engine/Humans_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Library_Engine/Library_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Lighting_Engine/Lighting_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | MEP_Engine/MEP_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Matter_Engine/Matter_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Physical_Engine/Physical_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Programming_Engine/Programming_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Reflection_Engine/Reflection_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Results_Engine/Results_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Search_Engine/Search_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Security_Engine/Security_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Serialiser_Engine/Serialiser_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Settings_Engine/Settings_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Spatial_Engine/Spatial_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Structure_Engine/Structure_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Verification_Engine/Verification_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | BHoM_Engine | Versioning_Engine/Versioning_Engine.csproj | Release | 5.0.2 |
-| Microsoft.Windows.Compatibility | SAP_Toolkit | Argyle_Adapter/Argyle_Adapter.csproj | Release | 6.0.9 |
-| Microsoft.Windows.Compatibility | SAP_Toolkit | SAP_Adapter/SAP_Adapter.csproj | Release | 6.0.9 |
+| Release | CoordinateSharp | OpenStreetMap_Engine/OpenStreetMap_Engine.csproj | OpenStreetMap_Toolkit | 2.5.1.1 |
+| Release | CoordinateSharp | OpenStreetMap_oM/OpenStreetMap_oM.csproj | OpenStreetMap_Toolkit | 2.3.1.1 |
+| Release | Dlubal.RFEMWebServiceLibrary | RFEM6_Adapter/RFEM6_Adapter.csproj | RFEM6_Toolkit | 6.12.11 |
+| Release_V12 | Dlubal.RFEMWebServiceLibrary | RFEM6_Adapter/RFEM6_Adapter.csproj | RFEM6_Toolkit | 6.12.11 |
+| Release_V682 | Dlubal.RFEMWebServiceLibrary | RFEM6_Adapter/RFEM6_Adapter.csproj | RFEM6_Toolkit | 6.8.2 |
+| Release | Microsoft.Windows.Compatibility | Acoustic_Engine/Acoustic_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Analytical_Engine/Analytical_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Architecture_Engine/Architecture_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | BHoM_Engine/BHoM_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Classification_Engine/Classification_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Data_Engine/Data_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Diffing_Engine/Diffing_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Environment_Engine/Environment_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Facade_Engine/Facade_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Geometry_Engine/Geometry_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Graphics_Engine/Graphics_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Ground_Engine/Ground_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Humans_Engine/Humans_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Library_Engine/Library_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Lighting_Engine/Lighting_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | MEP_Engine/MEP_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Matter_Engine/Matter_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Physical_Engine/Physical_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Programming_Engine/Programming_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Reflection_Engine/Reflection_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Results_Engine/Results_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Search_Engine/Search_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Security_Engine/Security_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Serialiser_Engine/Serialiser_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Settings_Engine/Settings_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Spatial_Engine/Spatial_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Structure_Engine/Structure_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Verification_Engine/Verification_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Versioning_Engine/Versioning_Engine.csproj | BHoM_Engine | 5.0.2 |
+| Release | Microsoft.Windows.Compatibility | Argyle_Adapter/Argyle_Adapter.csproj | SAP_Toolkit | 6.0.9 |
+| Release | Microsoft.Windows.Compatibility | SAP_Adapter/SAP_Adapter.csproj | SAP_Toolkit | 6.0.9 |
 
 ## ProgramData files overwritten during the build
 
 Written with different content by more than one build; the installer ships the last. Not predictable from the map: most are third-party copies that come from transitive packages.
 
-| programdata path | writes, in order | final | kind |
+| final | kind | programdata path | writes, in order |
 |---|---|---|---|
-| Assemblies/GSA87_Adapter.dll | GSA_Toolkit Release 6763b335f09f; GSA_Toolkit Release87 d0127504408f | d0127504408f | configurations of one repo |
-| Assemblies/RFEM6_Engine.dll | RFEM6_Toolkit Release 4215dc75596f; RFEM6_Toolkit Release_V682 6d4849ac93fa; RFEM6_Toolkit Release_V12 e176e5461359 | e176e5461359 | configurations of one repo |
-| Assemblies/RFEM6_oM.dll | RFEM6_Toolkit Release 4f8beecc038e; RFEM6_Toolkit Release_V682 31e7895b8679; RFEM6_Toolkit Release_V12 32675a67efe1 | 32675a67efe1 | configurations of one repo |
-| Assemblies/Revit_Core_Adapter_2023.dll | Revit_Toolkit Release 0f708b48789f; Revit_Toolkit Release2023 7a60bbc18191 | 7a60bbc18191 | configurations of one repo |
-| Assemblies/Revit_Core_Engine_2023.dll | Revit_Toolkit Release 6c04f70a5d0b; Revit_Toolkit Release2023 67b2481f1a67 | 67b2481f1a67 | configurations of one repo |
-| Assemblies/System.Buffers.dll | CSharp_Toolkit Release 9444b5a41a81; Mongo_Toolkit Release c65fff603b28 | c65fff603b28 | different repos |
-| Assemblies/System.Memory.dll | CSharp_Toolkit Release 41b5e1a4c59a; Mongo_Toolkit Release d2e3949fcf3a | d2e3949fcf3a | different repos |
-| Assemblies/System.Runtime.CompilerServices.Unsafe.dll | BHoM_Engine Release fd67abc4c4af; Mongo_Toolkit Release 52fb179fb0ec | 52fb179fb0ec | different repos |
-| Assemblies/System.Text.Encoding.CodePages.dll | CSharp_Toolkit Release 809a9712030d; Mongo_Toolkit Release 51ce387387a8 | 51ce387387a8 | different repos |
-| Assemblies/System.Threading.Tasks.Extensions.dll | CSharp_Toolkit Release 1f54718bbab6; Mongo_Toolkit Release 09901f63ebc4 | 09901f63ebc4 | different repos |
+| d0127504408f | configurations of one repo | Assemblies/GSA87_Adapter.dll | GSA_Toolkit Release 6763b335f09f; GSA_Toolkit Release87 d0127504408f |
+| e176e5461359 | configurations of one repo | Assemblies/RFEM6_Engine.dll | RFEM6_Toolkit Release 4215dc75596f; RFEM6_Toolkit Release_V682 6d4849ac93fa; RFEM6_Toolkit Release_V12 e176e5461359 |
+| 32675a67efe1 | configurations of one repo | Assemblies/RFEM6_oM.dll | RFEM6_Toolkit Release 4f8beecc038e; RFEM6_Toolkit Release_V682 31e7895b8679; RFEM6_Toolkit Release_V12 32675a67efe1 |
+| 7a60bbc18191 | configurations of one repo | Assemblies/Revit_Core_Adapter_2023.dll | Revit_Toolkit Release 0f708b48789f; Revit_Toolkit Release2023 7a60bbc18191 |
+| 67b2481f1a67 | configurations of one repo | Assemblies/Revit_Core_Engine_2023.dll | Revit_Toolkit Release 6c04f70a5d0b; Revit_Toolkit Release2023 67b2481f1a67 |
+| c65fff603b28 | different repos | Assemblies/System.Buffers.dll | CSharp_Toolkit Release 9444b5a41a81; Mongo_Toolkit Release c65fff603b28 |
+| d2e3949fcf3a | different repos | Assemblies/System.Memory.dll | CSharp_Toolkit Release 41b5e1a4c59a; Mongo_Toolkit Release d2e3949fcf3a |
+| 52fb179fb0ec | different repos | Assemblies/System.Runtime.CompilerServices.Unsafe.dll | BHoM_Engine Release fd67abc4c4af; Mongo_Toolkit Release 52fb179fb0ec |
+| 51ce387387a8 | different repos | Assemblies/System.Text.Encoding.CodePages.dll | CSharp_Toolkit Release 809a9712030d; Mongo_Toolkit Release 51ce387387a8 |
+| 09901f63ebc4 | different repos | Assemblies/System.Threading.Tasks.Extensions.dll | CSharp_Toolkit Release 1f54718bbab6; Mongo_Toolkit Release 09901f63ebc4 |
 
 ## Declared but not reached: effect on build order
 
-| repo | declares | positions | effect on map order | BHoM_Datasets result |
+| BHoM_Datasets result | declares | effect on map order | positions | repo |
 |---|---|---|---|---|
-| BHoM_Datasets | BHoM | 2 and 1 | none, already built first | pass |
-| BHoM_Datasets | BHoM_Engine | 2 and 3 | BHoM_Datasets is built before BHoM_Engine | pass |
-| BHoM_UI | CSharp_Toolkit | 5 and 7 | BHoM_UI is built before CSharp_Toolkit |  |
-| Excel_UI | CSharp_Toolkit | 10 and 7 | none, already built first |  |
-| Grasshopper_UI | CSharp_Toolkit | 35 and 7 | none, already built first |  |
+| pass | BHoM | none, already built first | 2 and 1 | BHoM_Datasets |
+| pass | BHoM_Engine | BHoM_Datasets is built before BHoM_Engine | 2 and 3 | BHoM_Datasets |
+|  | CSharp_Toolkit | BHoM_UI is built before CSharp_Toolkit | 5 and 7 | BHoM_UI |
+|  | CSharp_Toolkit | none, already built first | 10 and 7 | Excel_UI |
+|  | CSharp_Toolkit | none, already built first | 35 and 7 | Grasshopper_UI |
 
 Positions that change if the declarations are added as edges:
 
-| repo | map order | with declarations |
+| map order | repo | with declarations |
 |---|---|---|
-| BHoM_Datasets | 2 | 4 |
-| BHoM_Engine | 3 | 2 |
-| BHoM_Adapter | 4 | 3 |
-| BHoM_UI | 5 | 7 |
-| Clipper_Toolkit | 6 | 5 |
-| CSharp_Toolkit | 7 | 6 |
+| 2 | BHoM_Datasets | 4 |
+| 3 | BHoM_Engine | 2 |
+| 4 | BHoM_Adapter | 3 |
+| 5 | BHoM_UI | 7 |
+| 6 | Clipper_Toolkit | 5 |
+| 7 | CSharp_Toolkit | 6 |
 
 ## Predicted against actual
 
 Assemblies each repo's main solution should produce (map) against what its build wrote. "Predicted, not written" means no file of that name (.dll, .exe or .gha) was written anywhere under `ProgramData\BHoM`. "Written, not predicted" lists DLLs written to `Assemblies` that no project of that repo produces, mostly third-party copies. Repos that match exactly are not listed.
 
-| repo | result | predicted, not written | written, not predicted |
+| predicted, not written | repo | result | written, not predicted |
 |---|---|---|---|
-| BHoM_Datasets | pass | bhom_datasets |  |
-| BHoM_Engine | pass |  | accord, accord.machinelearning, accord.math, accord.math.core, deepcloner, fuzzysharp, kellermansoftware.compare-net-objects, microsoft.codeanalysis.csharp.scripting, microsoft.codeanalysis.scripting, mongodb.bson, mono.cecil, mono.cecil.mdb, mono.cecil.pdb, mono.cecil.rocks, mono.reflection, system.drawing.common, system.runtime.compilerservices.unsafe, system.valuetuple |
-| Clipper_Toolkit | pass |  | clipper2lib |
-| CSharp_Toolkit | pass |  | humanizer, icsharpcode.decompiler, microsoft.codeanalysis, microsoft.codeanalysis.csharp, microsoft.csharp, system.buffers, system.codedom, system.collections.immutable, system.memory, system.numerics.vectors, system.reflection.metadata, system.text.encoding.codepages, system.threading.tasks.extensions |
-| Excel_Toolkit | pass |  | closedxml, closedxml.parser, documentformat.openxml, documentformat.openxml.framework, excelnumberformat, microsoft.bcl.hashcode, sixlabors.fonts, system.io.packaging |
-| Excel_UI | pass |  | exceldna.intellisense |
-| File_Toolkit | pass |  | system.io.filesystem.accesscontrol, system.management.automation, system.security.accesscontrol, system.security.principal.windows |
-| IES_Toolkit | pass | ies_engine |  |
-| Karamba3D_Toolkit | pass |  | piglet |
-| Localisation_Toolkit | pass |  | unitsnet |
-| ETABS_Toolkit | pass |  | csiapiv1, etabs2016, etabsv17 |
-| Mongo_Toolkit | pass |  | awssdk.core, awssdk.securitytoken, dnsclient, microsoft.bcl.asyncinterfaces, microsoft.extensions.logging.abstractions, microsoft.win32.registry, mongodb.driver, mongodb.driver.core, mongodb.libmongocrypt, sharpcompress, snappier, system.buffers, system.memory, system.runtime.compilerservices.unsafe, system.text.encoding.codepages, system.threading.tasks.extensions, zstdsharp |
-| OpenAI_Toolkit | pass |  | system.text.encodings.web, system.text.json |
-| OpenStreetMap_Toolkit | pass |  | coordinatesharp |
-| Psychrometrics_Toolkit | pass |  | psychrolib |
-| RFEM6_Toolkit | pass |  | rfemwebservicelibrary |
-| SAP2000_Toolkit | pass |  | sap2000v1 |
-| SQLite_Toolkit | pass | sqlite_toolkit.tests | e_sqlite3, microsoft.data.sqlite, sqlitepclraw.batteries_v2, sqlitepclraw.core, sqlitepclraw.provider.e_sqlite3 |
-| TriangleNet_Toolkit | pass |  | triangle |
+| bhom_datasets | BHoM_Datasets | pass |  |
+|  | BHoM_Engine | pass | accord, accord.machinelearning, accord.math, accord.math.core, deepcloner, fuzzysharp, kellermansoftware.compare-net-objects, microsoft.codeanalysis.csharp.scripting, microsoft.codeanalysis.scripting, mongodb.bson, mono.cecil, mono.cecil.mdb, mono.cecil.pdb, mono.cecil.rocks, mono.reflection, system.drawing.common, system.runtime.compilerservices.unsafe, system.valuetuple |
+|  | Clipper_Toolkit | pass | clipper2lib |
+|  | CSharp_Toolkit | pass | humanizer, icsharpcode.decompiler, microsoft.codeanalysis, microsoft.codeanalysis.csharp, microsoft.csharp, system.buffers, system.codedom, system.collections.immutable, system.memory, system.numerics.vectors, system.reflection.metadata, system.text.encoding.codepages, system.threading.tasks.extensions |
+|  | Excel_Toolkit | pass | closedxml, closedxml.parser, documentformat.openxml, documentformat.openxml.framework, excelnumberformat, microsoft.bcl.hashcode, sixlabors.fonts, system.io.packaging |
+|  | Excel_UI | pass | exceldna.intellisense |
+|  | File_Toolkit | pass | system.io.filesystem.accesscontrol, system.management.automation, system.security.accesscontrol, system.security.principal.windows |
+| ies_engine | IES_Toolkit | pass |  |
+|  | Karamba3D_Toolkit | pass | piglet |
+|  | Localisation_Toolkit | pass | unitsnet |
+|  | ETABS_Toolkit | pass | csiapiv1, etabs2016, etabsv17 |
+|  | Mongo_Toolkit | pass | awssdk.core, awssdk.securitytoken, dnsclient, microsoft.bcl.asyncinterfaces, microsoft.extensions.logging.abstractions, microsoft.win32.registry, mongodb.driver, mongodb.driver.core, mongodb.libmongocrypt, sharpcompress, snappier, system.buffers, system.memory, system.runtime.compilerservices.unsafe, system.text.encoding.codepages, system.threading.tasks.extensions, zstdsharp |
+|  | OpenAI_Toolkit | pass | system.text.encodings.web, system.text.json |
+|  | OpenStreetMap_Toolkit | pass | coordinatesharp |
+|  | Psychrometrics_Toolkit | pass | psychrolib |
+|  | RFEM6_Toolkit | pass | rfemwebservicelibrary |
+|  | SAP2000_Toolkit | pass | sap2000v1 |
+| sqlite_toolkit.tests | SQLite_Toolkit | pass | e_sqlite3, microsoft.data.sqlite, sqlitepclraw.batteries_v2, sqlitepclraw.core, sqlitepclraw.provider.e_sqlite3 |
+|  | TriangleNet_Toolkit | pass | triangle |
+
+# Build order: installer order against map order
+
+a = map order, https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/46960453147; b = installer order, https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/46967093250. Final `C:\ProgramData\BHoM` compared file by file by hash. Files: a 852, b 852; identical 849, different 3, only in a 0, only in b 0.
+
+Build order changes what ProgramData holds, so the daily build uses the installer's order.
+
+## By folder
+
+| folder | only_in_a | only_in_b | different |
+|---|---|---|---|
+| Assemblies | 0 | 0 | 3 |
+
+## Upgrades
+
+None.
+
+## Every differing file
+
+| path | a | b | a written last by | b written last by |
+|---|---|---|---|---|
+| Assemblies/RFEM5_Adapter.dll | 52e30c8d165e | d90d36ee4b98 | RFEM5_Toolkit Release | RFEM5_Toolkit Release |
+| Assemblies/RFEM5_Engine.dll | 44c6f6d1b865 | c7661ff7cc9c | RFEM5_Toolkit Release | RFEM5_Toolkit Release |
+| Assemblies/RFEM5_oM.dll | abe35d4ac6a7 | 7699dc9123fb | RFEM5_Toolkit Release | RFEM5_Toolkit Release |
+
+## Only in one run
+
+None.
+
+## Build result differences
+
+None.
