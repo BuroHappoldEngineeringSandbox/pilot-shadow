@@ -113,9 +113,13 @@ def one_version_answers(fleet_map, results):
     for m in results["modules"]:
         for dll in m.get("committed_dlls", []):
             sources.setdefault(dll["sha256"], set()).add(f"committed {m['module']}/{dll['path']}")
+    packages = {item["package"].lower() for item in checks["one_version_packages"]}
     consumers = {}
     for module, config, project, entry in reference_records(results):
         key = stem(entry["name"])
+        package = next((p for p in packages if f"\\{p}\\" in entry["path"].lower()), None)
+        if package:
+            names.add(key)
         if key in names:
             consumers.setdefault(key, []).append({"repo": module, "config": config, "project": project,
                                                   "compiled against": entry["path"], "kind": entry["kind"],
@@ -139,6 +143,25 @@ def one_version_answers(fleet_map, results):
                                          "config": c["config"], "restored version": version})
     package_rows.sort(key=lambda r: (r["package"].lower(), r["repo"], r["project"], r["config"]))
     return sections, package_rows
+
+
+def overwritten_files(results):
+    """ProgramData files written with different content by more than one build, last writer wins."""
+    hashes = {}
+    for m in results["modules"]:
+        for c in m.get("configs", []):
+            for path, digest in c["programdata"]["hashes"].items():
+                hashes.setdefault(path, []).append((m["module"], c["config"], digest))
+    final = results["programdata_final"]
+    rows = []
+    for path, writes in sorted(hashes.items()):
+        if len({d for _, _, d in writes}) > 1:
+            same_repo = len({w[0] for w in writes}) == 1
+            rows.append({"programdata path": path,
+                         "writes, in order": "; ".join(f"{w[0]} {w[1]} {w[2][:12]}" for w in writes),
+                         "final": (final.get(path) or "removed")[:12],
+                         "kind": "configurations of one repo" if same_repo else "different repos"})
+    return rows
 
 
 def declared_unused_answers(fleet_map, results):
@@ -195,6 +218,7 @@ def analyse(fleet_map, results):
     return {"repo_results": rows, "proposed_exclusions": proposed,
             "unresolved": unresolved_answers(fleet_map, results),
             "one_version": one_version, "package_versions": packages,
+            "overwritten": overwritten_files(results),
             "declared_unused": declared, "order_with_declarations": moved,
             "predicted_against_actual": predicted_against_actual(fleet_map, results)}
 
@@ -222,7 +246,14 @@ def render_build(analysis, results, run_url):
     for section in analysis["one_version"]:
         out += [f"### {section['name']}", "", "Final copies:", "", table(section["final_copies"]),
                 "Compiled against:", "", table(section["consumers"])]
-    out += ["### Package versions restored", "", table(analysis["package_versions"]),
+    out += ["### Package versions restored", "",
+            "A meta-package such as Microsoft.Windows.Compatibility brings its DLLs through dependency packages, so it is "
+            "not traced by name above; any collision it causes in ProgramData appears in the next section.", "",
+            table(analysis["package_versions"]),
+            "## ProgramData files overwritten during the build", "",
+            "Written with different content by more than one build; the installer ships the last. Not predictable from "
+            "the map: most are third-party copies that come from transitive packages.", "",
+            table(analysis["overwritten"]),
             "## Declared but not reached: effect on build order", "", table(analysis["declared_unused"]),
             "Positions that change if the declarations are added as edges:", "", table(analysis["order_with_declarations"]),
             "## Predicted against actual", "",

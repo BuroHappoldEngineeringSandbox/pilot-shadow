@@ -155,10 +155,25 @@ class AnalysisTests(unittest.TestCase):
         self.assertEqual(rows["SAP"]["predicted, not written"], ["sap_adapter"])
         self.assertNotIn("BHoM", rows)
 
+    def test_overwritten_files_and_package_dlls_matched_by_folder(self):
+        import copy
+        results = copy.deepcopy(RESULTS)
+        sap = results["modules"][3]["configs"][0]
+        sap["programdata"]["hashes"]["Assemblies/BHoM.dll"] = "other"
+        sap["resolution"]["SAP_Adapter/SAP_Adapter.csproj"]["references"].append(
+            {"name": "CoordSharp.dll", "kind": "nuget_cache", "sha256": "c1",
+             "path": "C:\\Users\\r\\.nuget\\packages\\coordinatesharp\\2.5.1.1\\lib\\CoordSharp.dll"})
+        analysis = analyse(FLEET_MAP, results)
+        self.assertEqual([(r["programdata path"], r["kind"]) for r in analysis["overwritten"]],
+                         [("Assemblies/BHoM.dll", "different repos")])
+        section = next(s for s in analysis["one_version"] if s["name"] == "coordsharp")
+        self.assertEqual([c["repo"] for c in section["consumers"]], ["SAP"])
+
     def test_render_has_every_section(self):
         text = render_build(self.analysis, RESULTS, "https://example/run")
         for heading in ("## Per-repo results", "## Proposed exclusions", "## Unresolved references on the runner",
-                        "### csiapiv1", "## Declared but not reached: effect on build order", "## Predicted against actual"):
+                        "### csiapiv1", "## ProgramData files overwritten during the build",
+                        "## Declared but not reached: effect on build order", "## Predicted against actual"):
             self.assertIn(heading, text)
         self.assertNotIn("\u2014", text)
 
