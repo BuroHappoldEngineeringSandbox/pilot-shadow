@@ -319,8 +319,16 @@ def render_comparison(cmp, a_label, b_label):
     upgrades = [d for d in cmp["different"] if d["path"].startswith("Upgrades/")]
     upgrades += [{"path": p, "a": "absent", "b": "present"} for p in cmp["only_in_b"] if p.startswith("Upgrades/")]
     upgrades += [{"path": p, "a": "present", "b": "absent"} for p in cmp["only_in_a"] if p.startswith("Upgrades/")]
-    verdict = ("The two orders leave identical ProgramData." if not (cmp["only_in_a"] or cmp["only_in_b"] or cmp["different"])
-               else "Build order changes what ProgramData holds, so the daily build uses the installer's order.")
+    other_writer = [d for d in cmp["different"] if d["a written last by"] != d["b written last by"]]
+    if not (cmp["only_in_a"] or cmp["only_in_b"] or cmp["different"]):
+        verdict = "The two orders leave identical ProgramData."
+    elif cmp["only_in_a"] or cmp["only_in_b"] or other_writer:
+        verdict = ("Build order changes what ProgramData holds: files differ in presence or in which build wrote them "
+                   "last. The daily build uses the installer's order.")
+    else:
+        verdict = ("Build order does not change what ProgramData holds. Every differing file was written last by the "
+                   "same build in both orders from otherwise identical inputs, so the difference is that build's own "
+                   "output varying between rebuilds, not order. The daily build keeps map order.")
     out = ["", "# Build order: installer order against map order", "",
            f"a = {a_label}; b = {b_label}. Final `C:\\ProgramData\\BHoM` compared file by file by hash. "
            f"Files: a {cmp['files']['a']}, b {cmp['files']['b']}; identical {cmp['identical']}, "

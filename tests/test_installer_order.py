@@ -4,7 +4,7 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 
-from build_audit import compare_runs, group_steps  # noqa: E402
+from build_audit import compare_runs, group_steps, render_comparison  # noqa: E402
 from build_plan import installer_sequence  # noqa: E402
 
 
@@ -59,6 +59,15 @@ class StepTests(unittest.TestCase):
         self.assertEqual([d["path"] for d in cmp["different"]], ["Upgrades/v93.json"])
         self.assertEqual(cmp["by_folder"]["Upgrades"], {"only_in_a": 0, "only_in_b": 1, "different": 1})
         self.assertEqual(cmp["identical"], 1)
+        self.assertIn("Build order changes what ProgramData holds", render_comparison(cmp, "a", "b"))
+
+    def test_same_last_writer_is_not_an_order_effect(self):
+        a = {"modules": [step("RFEM5", 1, "Release", written={"Assemblies/RFEM5.dll": "r1"})],
+             "programdata_final": {"Assemblies/RFEM5.dll": "r1", "Upgrades/v.json": "u"}}
+        b = {"modules": [step("RFEM5", 7, "Release", written={"Assemblies/RFEM5.dll": "r2"})],
+             "programdata_final": {"Assemblies/RFEM5.dll": "r2", "Upgrades/v.json": "u"}}
+        text = render_comparison(compare_runs(a, b), "a", "b")
+        self.assertIn("Build order does not change what ProgramData holds", text)
 
 
 if __name__ == "__main__":

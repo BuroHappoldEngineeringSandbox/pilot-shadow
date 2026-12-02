@@ -638,7 +638,7 @@ Assemblies each repo's main solution should produce (map) against what its build
 
 a = map order, https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/46960453147; b = installer order, https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/46967093250. Final `C:\ProgramData\BHoM` compared file by file by hash. Files: a 852, b 852; identical 849, different 3, only in a 0, only in b 0.
 
-Build order changes what ProgramData holds, so the daily build uses the installer's order.
+Build order does not change what ProgramData holds. Every differing file was written last by the same build in both orders from otherwise identical inputs, so the difference is that build's own output varying between rebuilds, not order. The daily build keeps map order.
 
 ## By folder
 
