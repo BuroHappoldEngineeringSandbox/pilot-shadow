@@ -1,0 +1,96 @@
+name: fleet-build
+
+# Component 1, post-build: build the installer fleet in map order at the heads
+# map/map.json evaluated, record outputs and reference resolution, and commit
+# map/build.json and an updated map/audit.md. Dispatch only.
+# The build job runs BHoM code with contents: read; only publish can write.
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pilot-fleet-build
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/build_plan.py map/map.json "$RUNNER_TEMP/plan.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plan
+          path: ${{ runner.temp }}/plan.json
+          if-no-files-found: error
+          retention-days: 1
+
+  build:
+    needs: plan
+    runs-on: windows-2025-vs2026
+    timeout-minutes: 300
+    permissions:
+      contents: read
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: ${{ runner.temp }}/plan
+      - name: Clone at the planned heads
+        run: python scripts/clone_fleet.py "$env:RUNNER_TEMP\plan\plan.json" "$env:RUNNER_TEMP\repos"
+      - name: Build the fleet
+        run: python scripts/fleet_build.py "$env:RUNNER_TEMP\plan\plan.json" "$env:RUNNER_TEMP\repos" "$env:RUNNER_TEMP\out"
+      # upload-artifact follows symlinks, so upload only a fresh, allowlisted copy.
+      - name: Stage allowlisted output
+        run: python scripts/stage_artifacts.py "$env:RUNNER_TEMP\out" "$env:RUNNER_TEMP\stage"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: build-output
+          path: ${{ runner.temp }}/stage
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: [plan, build]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Hash pilot scripts before download
+        run: sha256sum scripts/*.py > "$RUNNER_TEMP/scripts-before.sha256"
+      - uses: actions/download-artifact@v4
+        with:
+          name: build-output
+          path: ${{ runner.temp }}/artifacts
+      - name: Validate build output
+        run: |
+          set -euo pipefail
+          sha256sum --check --quiet "$RUNNER_TEMP/scripts-before.sha256"
+          python3 scripts/validate_artifacts.py "$RUNNER_TEMP/artifacts" build
+      - name: Write the audit
+        run: |
+          python3 scripts/build_audit.py map/map.json "$RUNNER_TEMP/artifacts/results.json" "$RUNNER_TEMP/audit" \
+            "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+      - name: Commit build results
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 scripts/commit_files.py main "map: fleet build results (run ${{ github.run_id }})" \
+            "map/build.json=$RUNNER_TEMP/audit/build.json" "map/audit.md=$RUNNER_TEMP/audit/audit.md"

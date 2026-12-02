@@ -45,7 +45,7 @@ def table(rows):
     for row in rows[:ROW_LIMIT]:
         lines.append("| " + " | ".join(cell(row.get(k, "")) for k in keys) + " |")
     if len(rows) > ROW_LIMIT:
-        lines.append(f"\n{len(rows) - ROW_LIMIT} more rows in map.json.")
+        lines.append(f"\n{len(rows) - ROW_LIMIT} more rows in the JSON beside this file.")
     return "\n".join(lines) + "\n"
 
 

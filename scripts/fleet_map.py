@@ -238,7 +238,7 @@ def build_map(evaluation):
     return {
         "installer": evaluation["installer"],
         "msbuild": evaluation.get("msbuild"),
-        "repos": {r: {"head": v["head"], "dependencies": sorted(v["dependencies"]),
+        "repos": {r: {"head": v["head"], "dependencies": sorted(v["dependencies"]), "configs": v.get("configs"),
                       "solution_configurations": (v["solution"] or {}).get("configurations"),
                       "problems": v["problems"]} for r, v in sorted(repos.items())},
         "projects": sorted(projects, key=lambda p: (p["repo"], p["project"], p["config"])),

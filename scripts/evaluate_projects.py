@@ -151,7 +151,7 @@ def locate(path, repo_dir):
 def plan_repo(clones, repo, configs):
     name = repo.split("/", 1)[1]
     repo_dir = os.path.join(clones, name)
-    record = {"head": git(repo_dir, "rev-parse", "HEAD").strip(), "dependencies": [],
+    record = {"head": git(repo_dir, "rev-parse", "HEAD").strip(), "dependencies": [], "configs": list(configs),
               "committed_dlls": committed_dlls(repo_dir), "solution": None, "projects": {},
               "problems": []}
     dep_file = os.path.join(repo_dir, "dependencies.txt")
