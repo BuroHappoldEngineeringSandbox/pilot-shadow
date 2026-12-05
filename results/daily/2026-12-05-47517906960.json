@@ -1,0 +1,1708 @@
+{
+ "baseline": {
+  "source": "results/daily/2026-12-04-47266721936.json"
+ },
+ "build_minutes": 6.6,
+ "changes": {
+  "commits": 84,
+  "count": 6,
+  "items": [
+   {
+    "date": "2026-10-16T11:08:28Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "d80f374f0ffa78cf859459a30600790432ad2d6d",
+    "title": "New methods added for initial review"
+   },
+   {
+    "date": "2026-10-18T20:48:17Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "06c53ffff23e2a9c87918e32aadcb4742451e74d",
+    "title": "Fix BoxCorners elevation"
+   },
+   {
+    "date": "2026-10-21T11:12:46Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "794b56942d4d47c4970f8263b5dad68ab515871c",
+    "title": "Migration to Tagging_Tool and reanaming"
+   },
+   {
+    "date": "2026-10-21T15:04:39Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "1cc8aa9155e803f656f3ffb30eec15649cee6db3",
+    "title": "Migration to ModelLaundry and Tagging_Tool"
+   },
+   {
+    "date": "2026-10-22T10:20:53Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "6e336ded212ea179c5de7e82793322d15ad4bb8c",
+    "title": "Loop distance tweaks and method migration"
+   },
+   {
+    "date": "2026-11-02T09:43:40Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "d15c38b313aca45313a45da7b85124d2e69ad1e6",
+    "title": "Polyline check and BHoM tolerance added"
+   },
+   {
+    "date": "2026-11-26T09:45:14Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "ed3a007ee145c1a7be957adac2a4415d7c994dfa",
+    "title": "IsSame tweaked"
+   },
+   {
+    "date": "2026-11-26T14:55:20Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "21bb9b1f27579e939a01c758a06e61856080e15c",
+    "title": "RemoveShortSegments returns the collapsed result instead of the original polyline"
+   },
+   {
+    "date": "2026-11-26T21:22:29Z",
+    "depends_on": [],
+    "head_ref": "Spatial_Engine-#-ImproveShapePRofileCurveGeneration",
+    "note": null,
+    "pr": 3657,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "1f2a05f670fca33f37ba340971313a9ebd9c2b71",
+    "title": "Overhaul how the profile curves for the shape profiles are generated"
+   },
+   {
+    "date": "2026-11-26T21:24:27Z",
+    "depends_on": [],
+    "head_ref": "Spatial_Engine-#-ImproveShapePRofileCurveGeneration",
+    "note": null,
+    "pr": 3657,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "b11a7db1eb9b6e856afdf5737b7d46105a8dc10b",
+    "title": "Fix mutation issue in WetBlanketInterpretation"
+   },
+   {
+    "date": "2026-11-26T21:25:16Z",
+    "depends_on": [],
+    "head_ref": "Spatial_Engine-#-ImproveShapePRofileCurveGeneration",
+    "note": null,
+    "pr": 3657,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "b99cd7cdc5a1a8c27c6765cd918deaa71ab34c51",
+    "title": "Skip the profile movement step if the profile is already centred around the origin for shape profiles integrate"
+   },
+   {
+    "date": "2026-11-26T21:25:44Z",
+    "depends_on": [],
+    "head_ref": "Spatial_Engine-#-ImproveShapePRofileCurveGeneration",
+    "note": null,
+    "pr": 3657,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "30cbf04641cafc26c136a801de6a9c3695a9c91d",
+    "title": "Fix bug for warping constant for mirrored channels"
+   },
+   {
+    "date": "2026-11-27T14:07:07Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "b497367b8fc1be915f42c231f08c3d9e4a423d1a",
+    "title": "IsInRange error tweaks"
+   },
+   {
+    "date": "2026-12-02T22:38:16Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "cb4fb0b0f76a0ac5eb144f701f2b18630dd39034",
+    "title": "code cleanup"
+   },
+   {
+    "date": "2026-12-02T22:42:29Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "216160752630097c7d6d871a9006ea884ea74fc2",
+    "title": "reverting non-meaningful signature change"
+   },
+   {
+    "date": "2026-12-02T22:57:18Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "6e0d347ed1cf5058e9b3c0710af778d1ade9d3d0",
+    "title": "thicken for polylines migrated to Geometry_Engine"
+   },
+   {
+    "date": "2026-12-03T12:14:16Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "8ab3ec859422c8dc7e0028dd2e528873f7887c45",
+    "title": "Merge branch 'develop' into Clipper_Toolkit-#104-CodeCleanUp2"
+   },
+   {
+    "date": "2026-12-03T20:26:31Z",
+    "depends_on": [],
+    "head_ref": "Spatial_Engine-#-ImproveShapePRofileCurveGeneration",
+    "note": null,
+    "pr": 3657,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "7fdb89663172a506e5233ca6d8a8ce0d848e45f0",
+    "title": "Merge branch 'develop' into Spatial_Engine-#-ImproveShapePRofileCurveGeneration"
+   },
+   {
+    "date": "2026-12-03T21:16:31Z",
+    "depends_on": [],
+    "head_ref": "Spatial_Engine-#-ImproveShapePRofileCurveGeneration",
+    "note": null,
+    "pr": 3657,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "acee21c3749f39f1594e5ea2b4ae69501a0f7740",
+    "title": "Update failing UTs"
+   },
+   {
+    "date": "2026-12-03T21:23:08Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "7db0ece2123cbe009c4084cbc96c7207f9726fac",
+    "title": "float changed to double"
+   },
+   {
+    "date": "2026-12-03T21:23:48Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "b29aa7f3a62ec2e4fb7f7507dc3e842f0cc54df9",
+    "title": "Merge branch 'develop' into Clipper_Toolkit-#104-CodeCleanUp2"
+   },
+   {
+    "date": "2026-12-03T21:59:05Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "d302fe8df5b7e7189c0aa86527ee3b1e27368233",
+    "title": "bisector query simplified"
+   },
+   {
+    "date": "2026-12-04T08:19:14Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "dd319f52c59abab209f56adda50e6d9f6c80a435",
+    "title": "UTs added"
+   },
+   {
+    "date": "2026-12-04T12:42:30Z",
+    "depends_on": [],
+    "head_ref": "Spatial_Engine-#-ImproveShapePRofileCurveGeneration",
+    "note": null,
+    "pr": 3657,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "94ff360a6e097d06b47c0e031b080853e56745f7",
+    "title": "Spatial_Engine: Improve shape profile curve generation (#3657)"
+   },
+   {
+    "date": "2026-12-04T13:10:20Z",
+    "depends_on": [],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 3661,
+    "repo": "BHoM/BHoM_Engine",
+    "sha": "5a6f35fe51ce9446720e19dc09f30b25178e9aa4",
+    "title": "Geometry_Engine: New methods added (#3661)"
+   },
+   {
+    "date": "2026-10-16T11:07:28Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "2de8211b083e5dcfd2cf85cbf487dd9129087c2e",
+    "title": "Initial clean-up"
+   },
+   {
+    "date": "2026-10-18T20:51:26Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "cd1094c3c09eadf92ae2bbc94e26dd3debcd4c24",
+    "title": "Fix plane containment and difference"
+   },
+   {
+    "date": "2026-10-19T14:41:44Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "9a3ddf43cc8dafd141cfe8104852519e6f10f6e8",
+    "title": "suggested cleanup"
+   },
+   {
+    "date": "2026-10-19T14:47:57Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "522e93633f87bbefd3488253a715be29a6983a9d",
+    "title": "is containing cleaned up"
+   },
+   {
+    "date": "2026-10-19T14:50:15Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "b599804463301edd94f0d1c9ede77c062961637b",
+    "title": "boolean difference cleaned up"
+   },
+   {
+    "date": "2026-10-21T11:20:37Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "3685b4de4ec523350a9e3ff2b47a1b3462ce748d",
+    "title": "Plane rename and methods migration"
+   },
+   {
+    "date": "2026-10-21T15:06:49Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "b74acd4ff08e4cc823b139623ff1eb13cb593229",
+    "title": "Input and RecordError tweaks"
+   },
+   {
+    "date": "2026-10-22T10:20:08Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "2eecaa1cecea1494609dc727f0822f3a4638eb27",
+    "title": "Renaming"
+   },
+   {
+    "date": "2026-10-22T10:33:39Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "b8ac0c9b19745002ca2305bb05d5e6b8360b3a51",
+    "title": "Surface check tweaks"
+   },
+   {
+    "date": "2026-10-22T10:39:21Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "9c654559e92aa362ebed035975338703528e8f1c",
+    "title": "Clean up"
+   },
+   {
+    "date": "2026-10-22T14:56:57Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "f726f2ceaef74911ad42b4e8bbbc91005cda21eb",
+    "title": "IsClosed check added"
+   },
+   {
+    "date": "2026-10-22T15:23:05Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "4569956ac7d2d932ff38c7e626dff6e5125418ba",
+    "title": "IsContaining new method added"
+   },
+   {
+    "date": "2026-10-23T12:26:14Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "23e275c271f028336a8dd46ca63d187c66556aa4",
+    "title": "Methods migration"
+   },
+   {
+    "date": "2026-10-23T14:40:20Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "50affd4d0980a7b4e2016d70940ee6fb2e1bc997",
+    "title": "Cleanup"
+   },
+   {
+    "date": "2026-10-27T16:12:04Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "cf834c53f450982020d487db5757c57fca07a429",
+    "title": "Migration"
+   },
+   {
+    "date": "2026-11-02T09:44:29Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "e7aa7f5ed151d9114ad83a3df163c6b6178952b0",
+    "title": "plane check added"
+   },
+   {
+    "date": "2026-11-10T12:52:26Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "b4eaf285e8b42e9902961ea4435d2c3002ad2a7a",
+    "title": "Structure tags fix"
+   },
+   {
+    "date": "2026-11-26T09:46:58Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "2db49ddddb75f9675ae1d0acffaca221373028a4",
+    "title": "tweaks & fixes"
+   },
+   {
+    "date": "2026-11-26T14:55:20Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "f4e4e6ae0891b397fcd966991c3859dd3db48d75",
+    "title": "Make the plane input authoritative in Clipper methods"
+   },
+   {
+    "date": "2026-12-02T22:38:39Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "891f0ddb20357b3bc0ad916f96be0ee467b8e72b",
+    "title": "another wave of refactor"
+   },
+   {
+    "date": "2026-12-02T22:55:00Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "de729452c7882d7cd75ad887853cc274c79d95c0",
+    "title": "bugfixing"
+   },
+   {
+    "date": "2026-12-02T23:05:35Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "fc63bb2143d908ab46d5e07c9118281b8387c3ff",
+    "title": "descriptions, versioning & cleanup"
+   },
+   {
+    "date": "2026-12-03T18:27:27Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "7e44077ecbf505edfcac30f142af26b556ec593c",
+    "title": "intersection parameters made private"
+   },
+   {
+    "date": "2026-12-03T21:00:09Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "291702cef27367f03ea70a4f78c40d821c15ce3d",
+    "title": "more cleanup"
+   },
+   {
+    "date": "2026-12-04T09:09:37Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "12f988212b9c6f3fa98d4f9c244a6bfaf4e8a8b2",
+    "title": "UTs added"
+   },
+   {
+    "date": "2026-12-04T09:36:36Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "aeeb94ca0c49355aae18f5f250578a36cc6b3c5e",
+    "title": "removed UTs for methods returning IEnumerables"
+   },
+   {
+    "date": "2026-12-04T13:10:24Z",
+    "depends_on": [
+     "BHoM/BHoM_Engine#3661"
+    ],
+    "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "note": null,
+    "pr": 107,
+    "repo": "BHoM/Clipper_Toolkit",
+    "sha": "a2e458f83012e4e411928dc47397fefd6ca6e913",
+    "title": "Refactor exisiting methods, clean-up and new methods added (#107)"
+   },
+   {
+    "date": "2026-10-05T21:18:34Z",
+    "depends_on": [],
+    "head_ref": "Etabs_Toolkit-#551-ExtendAdapterRuntime",
+    "note": null,
+    "pr": 552,
+    "repo": "BHoM/ETABS_Toolkit",
+    "sha": "913b67f632137d7f37e73105e0d41055c1bf55c5",
+    "title": "Remove .NEt 8 guard and fix runtime connection"
+   },
+   {
+    "date": "2026-10-05T22:14:41Z",
+    "depends_on": [],
+    "head_ref": "Etabs_Toolkit-#551-ExtendAdapterRuntime",
+    "note": null,
+    "pr": 552,
+    "repo": "BHoM/ETABS_Toolkit",
+    "sha": "eb6a1fe0ab37deda06851248e8b1831e00f1b3c0",
+    "title": "update etabs settings"
+   },
+   {
+    "date": "2026-11-05T13:19:46Z",
+    "depends_on": [],
+    "head_ref": "Etabs_Toolkit-#551-ExtendAdapterRuntime",
+    "note": null,
+    "pr": 552,
+    "repo": "BHoM/ETABS_Toolkit",
+    "sha": "7a725aff7e57b200ca1d1e239c4348e95b81cf25",
+    "title": "Add Output attribute to ETABSAdapter constructor"
+   },
+   {
+    "date": "2026-11-26T15:59:54Z",
+    "depends_on": [],
+    "head_ref": "Etabs_Toolkit-#551-ExtendAdapterRuntime",
+    "note": null,
+    "pr": 552,
+    "repo": "BHoM/ETABS_Toolkit",
+    "sha": "207ab5c1d0f8ab16678939016a4df218b0c8456a",
+    "title": "Apply suggestion from @GCRA101"
+   },
+   {
+    "date": "2026-11-26T16:00:05Z",
+    "depends_on": [],
+    "head_ref": "Etabs_Toolkit-#551-ExtendAdapterRuntime",
+    "note": null,
+    "pr": 552,
+    "repo": "BHoM/ETABS_Toolkit",
+    "sha": "57492763ad9c4e70b1e8a6ad55a88021e2407701",
+    "title": "Apply suggestion from @GCRA101"
+   },
+   {
+    "date": "2026-11-26T16:00:19Z",
+    "depends_on": [],
+    "head_ref": "Etabs_Toolkit-#551-ExtendAdapterRuntime",
+    "note": null,
+    "pr": 552,
+    "repo": "BHoM/ETABS_Toolkit",
+    "sha": "144b086e95f001ccf5f6b0f600804574bb18e3c5",
+    "title": "Apply suggestion from @GCRA101"
+   },
+   {
+    "date": "2026-12-01T16:46:24Z",
+    "depends_on": [],
+    "head_ref": "Etabs_Toolkit-#551-ExtendAdapterRuntime",
+    "note": null,
+    "pr": 552,
+    "repo": "BHoM/ETABS_Toolkit",
+    "sha": "a60b027c64c595b68858bfd47569658a428f8d97",
+    "title": "Fix build and revert EtabsVersion default"
+   },
+   {
+    "date": "2026-12-01T16:57:01Z",
+    "depends_on": [],
+    "head_ref": "Etabs_Toolkit-#551-ExtendAdapterRuntime",
+    "note": null,
+    "pr": 552,
+    "repo": "BHoM/ETABS_Toolkit",
+    "sha": "7585b2cab18ed97dcf952a8d4cbebc6987330e5c",
+    "title": "Add Release16 and Release17 to altConfigs.txt"
+   },
+   {
+    "date": "2026-12-04T15:49:55Z",
+    "depends_on": [],
+    "head_ref": "Etabs_Toolkit-#551-ExtendAdapterRuntime",
+    "note": null,
+    "pr": 552,
+    "repo": "BHoM/ETABS_Toolkit",
+    "sha": "2182e189daa3a3ebd35d2156d65cd5befa3c6557",
+    "title": "Extend Adapter Runtime (#552)"
+   },
+   {
+    "date": "2026-11-17T10:41:26Z",
+    "depends_on": [],
+    "head_ref": "LifeCycleAssessment_Toolkit-#395-ICE-Data-Replacement",
+    "note": null,
+    "pr": 400,
+    "repo": "BHoM/LifeCycleAssessment_Toolkit",
+    "sha": "63024a68a4ec641f24aafd5e9bb6337426e44335",
+    "title": "Replaced old ICE data"
+   },
+   {
+    "date": "2026-12-01T17:27:56Z",
+    "depends_on": [],
+    "head_ref": "LifeCycleAssessment_Toolkit-#395-ICE-Data-Replacement",
+    "note": null,
+    "pr": 400,
+    "repo": "BHoM/LifeCycleAssessment_Toolkit",
+    "sha": "501fc1160fad72e2016c1246a4fe48929c3ae9e3",
+    "title": "Added some more data from the Excel"
+   },
+   {
+    "date": "2026-12-04T17:27:45Z",
+    "depends_on": [],
+    "head_ref": "LifeCycleAssessment_Toolkit-#395-ICE-Data-Replacement",
+    "note": null,
+    "pr": 400,
+    "repo": "BHoM/LifeCycleAssessment_Toolkit",
+    "sha": "f0781cbf7b678c43161dc69a5158ceac4915221e",
+    "title": "Updated confidence to high"
+   },
+   {
+    "date": "2026-12-04T18:02:51Z",
+    "depends_on": [],
+    "head_ref": "LifeCycleAssessment_Toolkit-#395-ICE-Data-Replacement",
+    "note": null,
+    "pr": 400,
+    "repo": "BHoM/LifeCycleAssessment_Toolkit",
+    "sha": "1ead17c18c5f3fc3c72976ef7ab4ae5a67fa5f2a",
+    "title": "Updated the publisher, author, title and version attributes for the source datasets"
+   },
+   {
+    "date": "2026-12-04T18:57:04Z",
+    "depends_on": [],
+    "head_ref": "LifeCycleAssessment_Toolkit-#395-ICE-Data-Replacement",
+    "note": null,
+    "pr": 400,
+    "repo": "BHoM/LifeCycleAssessment_Toolkit",
+    "sha": "013d8ea56ba560f4e4f9a394b4df6b5b936ee46a",
+    "title": "Updated ICE data with Educational Dataset v5 (#395) (#400)"
+   },
+   {
+    "date": "2026-10-20T14:51:47Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "cc9d30761d8edec7e173eb6542239e62af554059",
+    "title": "Migration to new API"
+   },
+   {
+    "date": "2026-10-28T16:12:08Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "1079b13eaea044ecd89b8b720a2200bd2ec5cf13",
+    "title": "Merge branch 'develop' into RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion"
+   },
+   {
+    "date": "2026-11-03T13:42:39Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "855131b59d76f8dccb6e1d31563b092e41a34e66",
+    "title": "Target RFEM API II and simplify build configs"
+   },
+   {
+    "date": "2026-11-03T13:44:10Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "3b2390202e86bab34e434b83b998bea6ca157b91",
+    "title": "Merge branch 'RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion' of https://github.com/BHoM/RFEM6_Toolkit into RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion"
+   },
+   {
+    "date": "2026-11-03T16:27:39Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "dea5ad1853ecc74afbb266a815042380cf56f2e2",
+    "title": "Unify RFEM6 adapter on Dlubal API"
+   },
+   {
+    "date": "2026-11-04T09:16:01Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "a9d07d2c29754f66666d12be5e0f5be2bde7a0d4",
+    "title": "Add comparer metadata and build configurations"
+   },
+   {
+    "date": "2026-11-05T16:52:09Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "f45fb44fec7dcb91ed83cc431cc5f56e95ab1225",
+    "title": "Improve RFEM6 pull/push for panels, sections, materials, and bar rotation"
+   },
+   {
+    "date": "2026-11-06T08:30:12Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "918b8cfbc6aecd6142ef50421c8519269cf8d650",
+    "title": "Store RFEM adapter metadata in fragments"
+   },
+   {
+    "date": "2026-11-13T10:07:25Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "c365db2b6b6dff5010d19a6b42cc60cf664058d4",
+    "title": "Fix API key defaults, Engine deploy, and compliance findings."
+   },
+   {
+    "date": "2026-11-13T10:08:45Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "724a81b70b36022fed7a0eff03859c679ffedc51",
+    "title": "Remove incorrect PreviousVersion for unchanged constructor signature."
+   },
+   {
+    "date": "2026-11-13T10:17:09Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "a58401853815e8c640e3d8c1df12cfd2d31cac66",
+    "title": "Split Query methods into files matching MethodNameContainsFileName."
+   },
+   {
+    "date": "2026-11-16T09:05:40Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "413a0a7e3af2118fe3bf0bf2a069a1e7fc824d1a",
+    "title": "Parse decimal RFEM section dimensions"
+   },
+   {
+    "date": "2026-11-25T10:49:30Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "6e07fafc132ff5d22d0a618f159cc19f9a294933",
+    "title": "Use RFEM names and center panel grids"
+   },
+   {
+    "date": "2026-11-25T16:22:36Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "ae9cc4a676e9c80639ed8224d7ac2651925bd685",
+    "title": "Improve RFEM6 connection and object sync"
+   },
+   {
+    "date": "2026-12-04T12:26:01Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "3a7a9baa26be2a2cbc631efb91b598b16696e436",
+    "title": "Address PR review: restore NextFreeId, use BHoM tolerances and Units, and warn on unsupported RFEM configs."
+   },
+   {
+    "date": "2026-12-04T12:39:21Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "774267497a3380c923db07bb1b9f2592a8b937e3",
+    "title": "Build Units_Engine in CI by depending on Localisation_Toolkit."
+   },
+   {
+    "date": "2026-12-04T16:37:32Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "cf73e4aaa4a2a4d5968524c45f84c333830b8147",
+    "title": "Address the Combined Roofs bar pull review."
+   },
+   {
+    "date": "2026-12-04T21:31:56Z",
+    "depends_on": [],
+    "head_ref": "RFEM6_Toolkit-#160UpgradeRFEM6_ToolkitToLatestAPIversion",
+    "note": null,
+    "pr": 172,
+    "repo": "BHoM/RFEM6_Toolkit",
+    "sha": "6a735cea9136ae5876b21c0f558f60ed579af38c",
+    "title": "Migration to new API (#172)"
+   }
+  ],
+  "repos_changed": [
+   "BHoM_Engine",
+   "Clipper_Toolkit",
+   "ETABS_Toolkit",
+   "LifeCycleAssessment_Toolkit",
+   "RFEM6_Toolkit"
+  ]
+ },
+ "counts": {
+  "fail": 0,
+  "not_attempted": 0,
+  "pass": 44
+ },
+ "date": "2026-12-05",
+ "failures": [],
+ "finished_at": "2026-12-05T12:18:29+00:00",
+ "fleet": {
+  "repos": [
+   "BHoM/AGS_Toolkit",
+   "BHoM/BHoM",
+   "BHoM/BHoM_Adapter",
+   "BHoM/BHoM_Datasets",
+   "BHoM/BHoM_Engine",
+   "BHoM/BHoM_UI",
+   "BHoM/CSharp_Toolkit",
+   "BHoM/CarbonQueryDatabase_Toolkit",
+   "BHoM/Clipper_Toolkit",
+   "BHoM/ETABS_Toolkit",
+   "BHoM/EmbodiedSuffering_Toolkit",
+   "BHoM/Excel_Toolkit",
+   "BHoM/Excel_UI",
+   "BHoM/File_Toolkit",
+   "BHoM/GSA_Toolkit",
+   "BHoM/Grasshopper_UI",
+   "BHoM/HTTP_Toolkit",
+   "BHoM/IES_Toolkit",
+   "BHoM/Karamba3D_Toolkit",
+   "BHoM/LadybugTools_Toolkit",
+   "BHoM/LifeCycleAssessment_Toolkit",
+   "BHoM/Localisation_Toolkit",
+   "BHoM/Lusas_Toolkit",
+   "BHoM/MidasCivil_Toolkit",
+   "BHoM/Mongo_Toolkit",
+   "BHoM/OpenAI_Toolkit",
+   "BHoM/PowerPoint_Toolkit",
+   "BHoM/Psychrometrics_Toolkit",
+   "BHoM/Python_Toolkit",
+   "BHoM/RAM_Toolkit",
+   "BHoM/RFEM5_Toolkit",
+   "BHoM/RFEM6_Toolkit",
+   "BHoM/Revit_Toolkit",
+   "BHoM/Rhinoceros_Toolkit",
+   "BHoM/Robot_Toolkit",
+   "BHoM/SAP2000_Toolkit",
+   "BHoM/SAP_Toolkit",
+   "BHoM/SQLite_Toolkit",
+   "BHoM/STL_Toolkit",
+   "BHoM/Socket_Toolkit",
+   "BHoM/TriangleNet_Toolkit",
+   "BHoM/Versioning_Toolkit",
+   "BHoM/XML_Toolkit",
+   "BHoM/iAuditor_Toolkit"
+  ]
+ },
+ "fleet_change": {
+  "added": [],
+  "removed": []
+ },
+ "heads": {
+  "BHoM/AGS_Toolkit": "5b21ff52d1ecda8eeae0ace5c791271295df61bb",
+  "BHoM/BHoM": "f3a05e8d68bd51200afc235aa8d0f93e3fae1173",
+  "BHoM/BHoM_Adapter": "4ce149cc0ceca18bc2c098ed85b707805206eb52",
+  "BHoM/BHoM_Datasets": "1dd61fab36c0836188a60cf334e8d950ee456d45",
+  "BHoM/BHoM_Engine": "5a6f35fe51ce9446720e19dc09f30b25178e9aa4",
+  "BHoM/BHoM_UI": "e0f31854c8cad58e9dba25780ebd738880b99b5a",
+  "BHoM/CSharp_Toolkit": "afada8f6e75e8039f4537175c34e6852c914b6ab",
+  "BHoM/CarbonQueryDatabase_Toolkit": "aa45613300d64078d654891ff04c7c327912181c",
+  "BHoM/Clipper_Toolkit": "a2e458f83012e4e411928dc47397fefd6ca6e913",
+  "BHoM/ETABS_Toolkit": "2182e189daa3a3ebd35d2156d65cd5befa3c6557",
+  "BHoM/EmbodiedSuffering_Toolkit": "23f165f1970a1334522dcfcce2b5f20b5fe9ed32",
+  "BHoM/Excel_Toolkit": "7f21db51a93ba5606a195830f1b898783d8e6f28",
+  "BHoM/Excel_UI": "9b18563d97ecd41436f914138b6731e8f517a7b0",
+  "BHoM/File_Toolkit": "76a2b4ae422bc1ada3c68b5b09370107dd00df2a",
+  "BHoM/GSA_Toolkit": "d89638fb51eef02285429bdfa00ea96763130cf6",
+  "BHoM/Grasshopper_UI": "c815d71197f367ad1931dae6ee22043a57a1be4c",
+  "BHoM/HTTP_Toolkit": "3c9dfa19dba91fe65d840c445972144ad7a3e4b1",
+  "BHoM/IES_Toolkit": "3224b736d3a9fbab1b8cde6de2ef19949025f52f",
+  "BHoM/Karamba3D_Toolkit": "bf134025d62ba8c7f0381d09b54f7a4f5f099306",
+  "BHoM/LadybugTools_Toolkit": "d5e4038c2bac55fcb4b6f28caf3c7943ee13f9e8",
+  "BHoM/LifeCycleAssessment_Toolkit": "013d8ea56ba560f4e4f9a394b4df6b5b936ee46a",
+  "BHoM/Localisation_Toolkit": "a99a3e78f6d0871be96be04c8df32ede4af81a38",
+  "BHoM/Lusas_Toolkit": "699cdbce2ded8a47de49564e659cfd26eef8389a",
+  "BHoM/MidasCivil_Toolkit": "8b35a1dc5eb480084cbdaf5d530f44cd7555533b",
+  "BHoM/Mongo_Toolkit": "0681a2431b18a7311639d23a90db7b401d3b7de7",
+  "BHoM/OpenAI_Toolkit": "36c0cca37ad3282b096577f76381167587065c0a",
+  "BHoM/PowerPoint_Toolkit": "a070e108865ca4e21aa23e849cdada8679676cbe",
+  "BHoM/Psychrometrics_Toolkit": "230a46eb267452ee71fb6a465165e06f0b5888f5",
+  "BHoM/Python_Toolkit": "d7bc2eab9c714a89c0a775d89abfb6448ff84caf",
+  "BHoM/RAM_Toolkit": "938c4027f13ac8a6cfb6da471c48be5d806f3117",
+  "BHoM/RFEM5_Toolkit": "36d771b5d87820b5a7a9a7c1e05049775376ad87",
+  "BHoM/RFEM6_Toolkit": "6a735cea9136ae5876b21c0f558f60ed579af38c",
+  "BHoM/Revit_Toolkit": "07c5b1e7c68424577f619f71d9e13b4c8c915525",
+  "BHoM/Rhinoceros_Toolkit": "d287ec440969e4fc3d23defa07733ef6196ea885",
+  "BHoM/Robot_Toolkit": "7d5160c271996adb9e650524906d06c72ae49392",
+  "BHoM/SAP2000_Toolkit": "b9c0de8fcb6a6e5d8b70ca8fc934a05db84a6df7",
+  "BHoM/SAP_Toolkit": "5cdccab07a8cbc32509a9e71c26cfcb70f2df39e",
+  "BHoM/SQLite_Toolkit": "042e4379dd6799f661fd8f49b0fa231a380a87f2",
+  "BHoM/STL_Toolkit": "40085feb430aacf08cbfd34bb1d22fa54bbd067e",
+  "BHoM/Socket_Toolkit": "f5e21279a52d17f47847c3abed255f0a31367b60",
+  "BHoM/TriangleNet_Toolkit": "22f6965ce2c41a9e78a829896cf57cdaed18e6c1",
+  "BHoM/Versioning_Toolkit": "b0b8c9fa8f77acd090dde25a4e76b2a1fa423f2e",
+  "BHoM/XML_Toolkit": "2b464ae7c606af9a09b3e55052e875f0aa5cfa8a",
+  "BHoM/iAuditor_Toolkit": "1c4e9796efb5a1b1a92660173cba7c243b3e2234"
+ },
+ "health": {
+  "created_at": "2026-12-05T12:06:52Z",
+  "event": "schedule",
+  "lag_hours": 8.83,
+  "missed_slots": [
+   "2026-12-03"
+  ],
+  "schedule_start": "2026-12-03",
+  "scheduled_runs": [
+   {
+    "created_at": "2026-12-04T04:27:36Z",
+    "id": 47266721936,
+    "lag_hours": 1.18,
+    "slot": "2026-12-04"
+   },
+   {
+    "created_at": "2026-12-05T12:06:52Z",
+    "id": 47517906960,
+    "lag_hours": 8.83,
+    "slot": "2026-12-05"
+   }
+  ],
+  "slot": "2026-12-05T03:17:00+00:00"
+ },
+ "installer_sha": "8f73f14457fa98169fb4d076fd36e01aa47331ce",
+ "lockstep": {
+  "age_days": 1.3,
+  "covered_status": {
+   "BHoM": "pass",
+   "BHoM_Adapter": "pass",
+   "BHoM_Engine": "pass",
+   "BHoM_UI": "pass",
+   "CSharp_Toolkit": "pass",
+   "Excel_Toolkit": "pass",
+   "File_Toolkit": "pass",
+   "LadybugTools_Toolkit": "pass",
+   "LifeCycleAssessment_Toolkit": "pass",
+   "Localisation_Toolkit": "pass",
+   "Mongo_Toolkit": "pass",
+   "PowerPoint_Toolkit": "pass",
+   "Python_Toolkit": "pass",
+   "TriangleNet_Toolkit": "pass"
+  },
+  "fleet_repos_covered": [
+   "BHoM/BHoM",
+   "BHoM/BHoM_Adapter",
+   "BHoM/BHoM_Engine",
+   "BHoM/BHoM_UI",
+   "BHoM/CSharp_Toolkit",
+   "BHoM/Excel_Toolkit",
+   "BHoM/File_Toolkit",
+   "BHoM/LadybugTools_Toolkit",
+   "BHoM/LifeCycleAssessment_Toolkit",
+   "BHoM/Localisation_Toolkit",
+   "BHoM/Mongo_Toolkit",
+   "BHoM/PowerPoint_Toolkit",
+   "BHoM/Python_Toolkit",
+   "BHoM/TriangleNet_Toolkit"
+  ],
+  "outside_fleet": [
+   "BHoM/BHoMAnalytics_Toolkit",
+   "BHoM/SQL_Toolkit"
+  ],
+  "packages": [
+   {
+    "id": "BHoM",
+    "repo": "BHoM/BHoM"
+   },
+   {
+    "id": "BHoM.Adapter",
+    "repo": "BHoM/BHoM_Adapter"
+   },
+   {
+    "id": "BHoM.Engine",
+    "repo": "BHoM/BHoM_Engine"
+   },
+   {
+    "id": "BHoM.Interop.Analytics",
+    "repo": "BHoM/BHoMAnalytics_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.CSharp",
+    "repo": "BHoM/CSharp_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.Excel",
+    "repo": "BHoM/Excel_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.File",
+    "repo": "BHoM/File_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.LadybugTools",
+    "repo": "BHoM/LadybugTools_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.LifeCycleAssessment",
+    "repo": "BHoM/LifeCycleAssessment_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.Localisation",
+    "repo": "BHoM/Localisation_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.Mongo",
+    "repo": "BHoM/Mongo_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.PowerPoint",
+    "repo": "BHoM/PowerPoint_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.Python",
+    "repo": "BHoM/Python_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.SQL",
+    "repo": "BHoM/SQL_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.TriangleNet",
+    "repo": "BHoM/TriangleNet_Toolkit"
+   },
+   {
+    "id": "BHoM.UI",
+    "repo": "BHoM/BHoM_UI"
+   }
+  ],
+  "published": "2026-12-04T05:16:34.59+00:00",
+  "published_today": false,
+  "version": "10.0.0-alpha.5.0"
+ },
+ "map_summary": {
+  "one_version_committed_dlls": 1,
+  "one_version_packages": 1,
+  "overwritten_files": [
+   "Assemblies/GSA87_Adapter.dll",
+   "Assemblies/Revit_Core_Adapter_2023.dll",
+   "Assemblies/Revit_Core_Engine_2023.dll",
+   "Assemblies/System.Buffers.dll",
+   "Assemblies/System.Memory.dll",
+   "Assemblies/System.Runtime.CompilerServices.Unsafe.dll",
+   "Assemblies/System.Text.Encoding.CodePages.dll",
+   "Assemblies/System.Threading.Tasks.Extensions.dll"
+  ],
+  "undeclared_build_order_risk": [
+   "OpenAI_Toolkit -> File_Toolkit"
+  ]
+ },
+ "order": "map",
+ "recovered": [],
+ "repos": [
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.32,
+   "repo": "BHoM",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "BHoM_Datasets",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.8,
+   "repo": "BHoM_Engine",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "BHoM_Adapter",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.08,
+   "repo": "BHoM_UI",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "Clipper_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "CSharp_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "EmbodiedSuffering_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.1,
+   "repo": "Excel_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "Excel_UI",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "File_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release87",
+    "Release101",
+    "Release102"
+   ],
+   "minutes": 0.21,
+   "repo": "GSA_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "HTTP_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "IES_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.13,
+   "repo": "Karamba3D_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "LifeCycleAssessment_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "Localisation_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "AGS_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "CarbonQueryDatabase_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release16",
+    "Release17"
+   ],
+   "minutes": 0.19,
+   "repo": "ETABS_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "iAuditor_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release220",
+    "Release230",
+    "Release240"
+   ],
+   "minutes": 0.24,
+   "repo": "Lusas_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.09,
+   "repo": "MidasCivil_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.14,
+   "repo": "Mongo_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.09,
+   "repo": "OpenAI_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "PowerPoint_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "Psychrometrics_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "Python_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "LadybugTools_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "RAM_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.14,
+   "repo": "RFEM5_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release_V682",
+    "Release_V12"
+   ],
+   "minutes": 0.42,
+   "repo": "RFEM6_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "Rhinoceros_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.08,
+   "repo": "Grasshopper_UI",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "Robot_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "SAP2000_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "Socket_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release2023",
+    "Release2024",
+    "Release2025",
+    "Release2026",
+    "Release2027"
+   ],
+   "minutes": 1.02,
+   "repo": "Revit_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.56,
+   "repo": "SQLite_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.08,
+   "repo": "TriangleNet_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "STL_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.1,
+   "repo": "Versioning_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.06,
+   "repo": "XML_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.17,
+   "repo": "SAP_Toolkit",
+   "status": "pass"
+  }
+ ],
+ "run": {
+  "created_at": "2026-12-05T12:06:52Z",
+  "event": "schedule",
+  "id": 47517906960,
+  "note": null,
+  "url": "https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/47517906960"
+ },
+ "runner": {
+  "image": "win25-vs2026 20261129.326.1",
+  "msbuild": "18.12.3.55912",
+  "nuget": "NuGet Version: 8.0.0.137"
+ },
+ "series": {
+  "branch_groups": [
+   {
+    "branch": "Clipper_Toolkit-#104-CodeCleanUp2",
+    "members": [
+     "BHoM/BHoM_Engine#3661",
+     "BHoM/Clipper_Toolkit#107"
+    ]
+   }
+  ],
+  "bursts": [],
+  "changes": 84,
+  "explicit_links": 27,
+  "explicit_links_both_in_window": 27,
+  "links": [
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   },
+   {
+    "from": "BHoM/Clipper_Toolkit#107",
+    "target_in_window": true,
+    "to": "BHoM/BHoM_Engine#3661"
+   }
+  ],
+  "overlap_links_in_same_branch_group": 27,
+  "with_pr": 6
+ },
+ "started_at": "2026-12-05T12:09:29+00:00",
+ "streaks": {}
+}
