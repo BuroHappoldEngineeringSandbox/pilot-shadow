@@ -109,6 +109,18 @@ class SeriesTests(unittest.TestCase):
         self.assertEqual(summary["links"], [{"from": "BHoM/Clipper_Toolkit#107", "to": "BHoM/BHoM_Engine#3661",
                                              "target_in_window": True}])
 
+    def test_series_changes_count_merged_changes_not_commits(self):
+        # 2026-12-05: two PRs with 45 commits between them were reported as 45 series changes.
+        changes = [{"repo": "BHoM/Clipper_Toolkit", "sha": f"c{i}", "pr": 107, "head_ref": "b", "depends_on": []}
+                   for i in range(27)]
+        changes += [{"repo": "BHoM/BHoM_Engine", "sha": f"e{i}", "pr": 3661, "head_ref": "b", "depends_on": []}
+                    for i in range(18)]
+        changes += [{"repo": "BHoM/BHoM", "sha": "d1", "pr": None, "head_ref": None, "depends_on": []},
+                    {"repo": "BHoM/BHoM", "sha": "d1", "note": "develop is diverged from the baseline head"}]
+        summary = series_summary(changes)
+        self.assertEqual(summary["changes"], 3)
+        self.assertEqual(summary["commits_in_those_prs"], 46)
+
 
 class LockstepTests(unittest.TestCase):
     def test_lockstep_set_is_packages_at_core_version(self):
@@ -236,6 +248,8 @@ class DailyTests(unittest.TestCase):
         daily = build_daily(plan, results_fixture(), None, {"event": "workflow_dispatch"})
         self.assertEqual(daily["changes"]["count"], 3)
         self.assertEqual(daily["changes"]["commits"], 4)
+        self.assertEqual(daily["series"]["changes"], daily["changes"]["count"])
+        self.assertEqual(daily["series"]["commits_in_those_prs"], daily["changes"]["commits"])
 
     def test_dispatch_note_is_reported(self):
         plan = plan_fixture()

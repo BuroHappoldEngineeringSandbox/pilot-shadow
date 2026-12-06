@@ -49,6 +49,16 @@ def branch_groups(changes, minimum=2):
             if len({r for r, _ in members}) >= minimum}
 
 
+def merged_changes(changes):
+    """A merged change is a pull request, or a direct commit with none. Note entries are not commits."""
+    return (len({(c["repo"], c["pr"]) for c in changes if c.get("pr") is not None})
+            + sum(1 for c in changes if c.get("pr") is None and c.get("sha") and not c.get("note")))
+
+
+def commits(changes):
+    return sum(1 for c in changes if not c.get("note"))
+
+
 def summarise(changes):
     """changes: [{repo, pr, head_ref, depends_on}] for the merged changes in the window."""
     in_window = {f"{c['repo']}#{c['pr']}" for c in changes if c.get("pr") is not None}
@@ -61,7 +71,8 @@ def summarise(changes):
     group_of = {member: ref for ref, members in groups.items() for member in members}
     both = [(a, b) for a, b in links if b in in_window]
     return {
-        "changes": len(changes),
+        "changes": merged_changes(changes),
+        "commits_in_those_prs": commits(changes),
         "with_pr": len(in_window),
         "explicit_links": len(links),
         "explicit_links_both_in_window": len(both),

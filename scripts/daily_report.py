@@ -17,7 +17,7 @@ from build_audit import group_steps, overwritten_files
 from oracle import attribute, carry_streaks, dependants, error_location
 from lockstep import first_run_after_publish
 from schedule_health import health as schedule_record, parse, slot_statuses
-from series import summarise as series_summary
+from series import commits, merged_changes, summarise as series_summary
 
 WORKFLOW = "daily.yml"
 
@@ -93,9 +93,8 @@ def build_daily(plan, results, previous, health):
         "repos": [{"repo": m["module"], "status": m["status"], "minutes": minutes[m["module"]],
                    "configs": [c["config"] for c in m["configs"]]} for m in modules],
         "failures": failures, "recovered": recovered, "streaks": streaks,
-        "changes": {"count": len({(c["repo"], c["pr"]) for c in change_list if c.get("pr") is not None})
-                             + sum(1 for c in change_list if c.get("pr") is None and c.get("sha") and not c.get("note")),
-                    "commits": sum(1 for c in change_list if not c.get("note")),
+        "changes": {"count": merged_changes(change_list),
+                    "commits": commits(change_list),
                     "repos_changed": sorted(changed),
                     "items": [{k: c.get(k) for k in ("repo", "sha", "date", "pr", "title", "head_ref", "depends_on", "note")}
                               for c in change_list]},
@@ -156,7 +155,7 @@ def render_daily(daily):
            table(columns(daily["changes"]["items"], ITEM_COLUMNS)),
            "## Series", "",
            table(columns([{k: v for k, v in daily["series"].items() if not isinstance(v, list)}],
-                         ("changes", "with_pr", "explicit_links", "explicit_links_both_in_window",
+                         ("changes", "commits_in_those_prs", "with_pr", "explicit_links", "explicit_links_both_in_window",
                           "overlap_links_in_same_branch_group"))),
            "Explicit links:", "", table(columns(daily["series"]["links"], ("from", "to", "target_in_window"))),
            "Branch-name groups:", "", table(columns(daily["series"]["branch_groups"], ("branch", "members"))),

@@ -86,6 +86,7 @@ def aggregate(dailies, start, end, as_of, history=None):
                                   **{k: (len(v) if isinstance(v, list) else v) for k, v in d["map_summary"].items()}}
                                  for d in runs],
         "series": {"changes": sum(d["series"]["changes"] for d in runs),
+                   "commits_in_those_prs": sum(d["series"].get("commits_in_those_prs", 0) for d in runs),
                    "explicit_links": sum(d["series"]["explicit_links"] for d in runs),
                    "branch_groups": sum(len(d["series"]["branch_groups"]) for d in runs),
                    "bursts": sum(len(d["series"]["bursts"]) for d in runs),
