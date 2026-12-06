@@ -1121,7 +1121,8 @@
    }
   ],
   "bursts": [],
-  "changes": 45,
+  "changes": 8,
+  "commits_in_those_prs": 45,
   "explicit_links": 2,
   "explicit_links_both_in_window": 1,
   "links": [
