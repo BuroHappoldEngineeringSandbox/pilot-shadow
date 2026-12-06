@@ -7,7 +7,6 @@ GH_TOKEN with actions: read and REPO, to read this workflow's scheduled runs.
 <daily-dir> holds earlier daily records: the latest is the previous run.
 """
 
-import datetime
 import glob
 import json
 import os
@@ -16,7 +15,8 @@ import sys
 from audit_report import table
 from build_audit import group_steps, overwritten_files
 from oracle import attribute, carry_streaks, dependants, error_location
-from schedule_health import health as schedule_record
+from lockstep import first_run_after_publish
+from schedule_health import health as schedule_record, parse, slot_statuses
 from series import summarise as series_summary
 
 WORKFLOW = "daily.yml"
@@ -73,6 +73,9 @@ def build_daily(plan, results, previous, health):
     previous_repos = set((previous or {}).get("fleet", {}).get("repos", []))
     lockstep = dict(plan.get("lockstep") or {})
     if lockstep:
+        lockstep.pop("published_today", None)
+        lockstep.update(first_run_after_publish(lockstep, ((previous or {}).get("run") or {}).get("created_at"),
+                                                plan["run"]["created_at"]))
         lockstep["covered_status"] = {short(r): statuses.get(short(r), "not built")
                                       for r in lockstep.get("fleet_repos_covered", [])}
     minutes = {m["module"]: round(sum(c["restore"]["seconds"] + c["build"]["seconds"] for c in m["configs"]) / 60, 2)
@@ -109,10 +112,32 @@ def build_daily(plan, results, previous, health):
     }
 
 
+def derived_health(daily):
+    """Slot status as derived when the page is written; the weekly report derives it again."""
+    health = daily["health"]
+    if not health.get("schedule_start") or not daily.get("finished_at"):
+        return {"runs": [], "slots": []}
+    runs = list(health.get("scheduled_runs", []))
+    if health.get("event") == "schedule" and all(r["id"] != daily["run"].get("id") for r in runs):
+        runs.append({"id": daily["run"]["id"], "created_at": health["created_at"]})
+    return slot_statuses(runs, health["schedule_start"], parse(daily["finished_at"]))
+
+
+ITEM_COLUMNS = ("repo", "sha", "date", "pr", "title", "head_ref", "depends_on", "note")
+SLOT_COLUMNS = ("slot", "status", "run", "lag_hours", "missed_at")
+
+
+def columns(rows, keys):
+    """Fix column order: records are stored with sorted keys, so a re-render must not depend on dict order."""
+    return [dict({k: r.get(k) for k in keys}, **{k: v for k, v in r.items() if k not in keys}) for r in rows]
+
+
 def render_daily(daily):
     counts = daily["counts"]
     run = daily["run"]
     health = daily["health"]
+    derived = derived_health(daily)
+    own = next((r for r in derived["runs"] if r["id"] == run.get("id")), {})
     out = [f"# Daily fleet build {daily['date']}", "",
            f"Run {run.get('url')} ({run.get('event')}), {daily['started_at']} to {daily['finished_at']}, "
            f"{daily.get('order')} order, installer list at `{(daily.get('installer_sha') or '')[:7]}`. "
@@ -124,25 +149,31 @@ def render_daily(daily):
            table([{"repo": f["repo"], "config": f["config"], "first error": f["first_error"],
                    "attribution": f"{f['attribution']['kind']}: {', '.join(f['attribution']['repos'])}".rstrip(": "),
                    "failing since": f["failing_since"], "drop bound": f["drop_bound"]} for f in daily["failures"]]),
-           "## Back to green", "", table(daily["recovered"]),
+           "## Back to green", "", table(columns(daily["recovered"], ("repo", "failing_since", "green_at", "hours_to_green"))),
            "## Changes since the baseline", "",
            f"{daily['changes']['count']} merged changes ({daily['changes']['commits']} commits) in "
            f"{len(daily['changes']['repos_changed'])} repos. A merged change is a pull request, or a direct commit with none.", "",
-           table(daily["changes"]["items"]),
+           table(columns(daily["changes"]["items"], ITEM_COLUMNS)),
            "## Series", "",
-           table([{k: v for k, v in daily["series"].items() if not isinstance(v, list)}]),
-           "Explicit links:", "", table(daily["series"]["links"]),
-           "Branch-name groups:", "", table(daily["series"]["branch_groups"]),
-           "Bursts (more than 10 changes on one branch name):", "", table(daily["series"]["bursts"]),
-           "## One-version and undeclared dependencies at heads", "", table([daily["map_summary"]]),
-           "## Lockstep baseline", "", table([{k: v for k, v in daily["lockstep"].items() if k != "packages"}]),
-           "## Fleet list", "", table([daily["fleet_change"]]),
+           table(columns([{k: v for k, v in daily["series"].items() if not isinstance(v, list)}],
+                         ("changes", "with_pr", "explicit_links", "explicit_links_both_in_window",
+                          "overlap_links_in_same_branch_group"))),
+           "Explicit links:", "", table(columns(daily["series"]["links"], ("from", "to", "target_in_window"))),
+           "Branch-name groups:", "", table(columns(daily["series"]["branch_groups"], ("branch", "members"))),
+           "Bursts (more than 10 changes on one branch name):", "", table(columns(daily["series"]["bursts"], ("branch", "changes"))),
+           "## One-version and undeclared dependencies at heads", "", table(columns([daily["map_summary"]], ("one_version_packages", "one_version_committed_dlls",
+                                                         "undeclared_build_order_risk", "overwritten_files"))),
+           "## Lockstep baseline", "", table(columns([{k: v for k, v in daily["lockstep"].items() if k != "packages"}],
+                         ("version", "published", "age_days", "first_run_after_publish", "hours_after_publish",
+                          "fleet_repos_covered", "outside_fleet", "covered_status"))),
+           "## Fleet list", "", table(columns([daily["fleet_change"]], ("added", "removed"))),
            "## Pilot health", "",
-           table([{"event": health.get("event"), "created_at": health.get("created_at"), "slot": health.get("slot"),
-                   "lag hours": health.get("lag_hours"), "schedule start": health.get("schedule_start"),
-                   "missed slots": health.get("missed_slots")}]),
-           "Scheduled runs so far:", "", table(health.get("scheduled_runs", [])),
-           "## Per-repo results", "", table(daily["repos"])]
+           "Slots are derived from raw created times by the queue model (scripts/schedule_health.py), "
+           "as of this run's finish. A manual run never fills a slot.", "",
+           table([{"event": health.get("event"), "created_at": health.get("created_at"), "slot": own.get("slot"),
+                   "lag hours": own.get("lag_hours"), "schedule start": health.get("schedule_start")}]),
+           "Slots:", "", table(columns(derived["slots"], SLOT_COLUMNS)),
+           "## Per-repo results", "", table(columns(daily["repos"], ("repo", "status", "minutes", "configs")))]
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -169,9 +200,8 @@ def main(argv):
     with open(argv[2], encoding="utf-8") as handle:
         results = json.load(handle)
     previous = latest_daily(argv[3])
-    today = datetime.date.fromisoformat(plan["date"])
     health = schedule_record(plan["run"]["event"], plan["run"]["created_at"], scheduled_runs(),
-                             plan.get("schedule_start"), today)
+                             plan.get("schedule_start"))
     daily = build_daily(plan, results, previous, health)
     os.makedirs(argv[4], exist_ok=True)
     name = f"{plan['date']}-{plan['run']['id']}"

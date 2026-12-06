@@ -1,4 +1,5 @@
 import datetime
+import json
 import os
 import sys
 import unittest
@@ -6,9 +7,10 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
 
 from daily_report import build_daily, render_daily  # noqa: E402
-from lockstep import summarise as lockstep_summary  # noqa: E402
+from lockstep import first_run_after_publish, summarise as lockstep_summary  # noqa: E402
 from oracle import attribute, carry_streaks, dependants, error_location  # noqa: E402
-from schedule_health import lag_hours, missed_slots, slot_for  # noqa: E402
+from rederive_daily import rederive  # noqa: E402
+from schedule_health import slot_statuses  # noqa: E402
 from series import branch_groups, depends_on_links, summarise as series_summary  # noqa: E402
 from weekly_report import aggregate, render_weekly  # noqa: E402
 from test_installer_order import step  # noqa: E402
@@ -94,6 +96,19 @@ class SeriesTests(unittest.TestCase):
         self.assertEqual([g["branch"] for g in summary["branch_groups"]], ["x"])
         self.assertEqual([g["branch"] for g in summary["bursts"]], ["fleet"])
 
+    def test_a_link_is_counted_once_per_pull_request_pair(self):
+        # 2026-12-05: Clipper_Toolkit#107 had 27 commits, each carrying the PR's one "Depends on" link.
+        changes = [{"repo": "BHoM/Clipper_Toolkit", "pr": 107, "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+                    "depends_on": ["BHoM/BHoM_Engine#3661"]} for _ in range(27)]
+        changes += [{"repo": "BHoM/BHoM_Engine", "pr": 3661, "head_ref": "Clipper_Toolkit-#104-CodeCleanUp2",
+                     "depends_on": []} for _ in range(18)]
+        summary = series_summary(changes)
+        self.assertEqual(summary["explicit_links"], 1)
+        self.assertEqual(summary["explicit_links_both_in_window"], 1)
+        self.assertEqual(summary["overlap_links_in_same_branch_group"], 1)
+        self.assertEqual(summary["links"], [{"from": "BHoM/Clipper_Toolkit#107", "to": "BHoM/BHoM_Engine#3661",
+                                             "target_in_window": True}])
+
 
 class LockstepTests(unittest.TestCase):
     def test_lockstep_set_is_packages_at_core_version(self):
@@ -107,18 +122,55 @@ class LockstepTests(unittest.TestCase):
         self.assertEqual(summary["fleet_repos_covered"], ["BHoM/BHoM", "BHoM/BHoM_Engine"])
         self.assertEqual(summary["outside_fleet"], ["BHoM/SQL_Toolkit"])
         self.assertEqual(summary["age_days"], 13.2)
-        self.assertFalse(summary["published_today"])
+        self.assertNotIn("published_today", summary)
+
+    def test_first_run_after_publish(self):
+        # alpha.5.0 was published 35 min after the 2026-12-04 run; the 2026-12-05 run is the first after it.
+        lockstep = {"version": "10.0.0-alpha.5.0", "published": "2026-12-04T05:16:34.59+00:00"}
+        self.assertEqual(first_run_after_publish(lockstep, "2026-12-04T04:27:36Z", "2026-12-05T12:06:52Z"),
+                         {"first_run_after_publish": True, "hours_after_publish": 30.84})
+        self.assertEqual(first_run_after_publish(lockstep, "2026-12-05T12:06:52Z", "2026-12-06T12:03:56Z"),
+                         {"first_run_after_publish": False, "hours_after_publish": None})
+        self.assertTrue(first_run_after_publish(lockstep, None, "2026-12-05T12:06:52Z")["first_run_after_publish"])
+        self.assertFalse(first_run_after_publish({}, None, "2026-12-05T12:06:52Z")["first_run_after_publish"])
+
+
+SCHEDULED_2026_12 = [{"id": 47266721936, "created_at": "2026-12-04T04:27:36Z"},
+                     {"id": 47517906960, "created_at": "2026-12-05T12:06:52Z"},
+                     {"id": 47647151388, "created_at": "2026-12-06T12:03:56Z"}]
 
 
 class ScheduleTests(unittest.TestCase):
-    def test_slot_and_lag(self):
-        self.assertEqual(slot_for(utc("2026-12-04T00:28:41Z")), utc("2026-12-03T03:17:00Z"))
-        self.assertEqual(slot_for(utc("2026-12-03T03:17:00Z")), utc("2026-12-03T03:17:00Z"))
-        self.assertEqual(lag_hours(utc("2026-12-04T00:28:41Z")), 21.19)
+    def statuses(self, as_of, runs=SCHEDULED_2026_12):
+        return {s["slot"]: s for s in slot_statuses(runs, "2026-12-03", utc(as_of))["slots"]}
 
-    def test_missed_slots(self):
-        runs = [utc("2026-12-03T22:00:00Z"), utc("2026-12-05T23:00:00Z")]
-        self.assertEqual(missed_slots(runs, datetime.date(2026, 12, 3), datetime.date(2026, 12, 6)), ["2026-12-04"])
+    def test_queue_model_on_the_first_week(self):
+        derived = slot_statuses(SCHEDULED_2026_12, "2026-12-03", utc("2026-12-06T14:50:00Z"))
+        self.assertEqual([(r["slot"], r["lag_hours"]) for r in derived["runs"]],
+                         [("2026-12-03", 25.18), ("2026-12-05", 8.83), ("2026-12-06", 8.78)])
+        self.assertEqual([(s["slot"], s["status"]) for s in derived["slots"]],
+                         [("2026-12-03", "arrived"), ("2026-12-04", "missed"), ("2026-12-05", "arrived"),
+                          ("2026-12-06", "arrived")])
+
+    def test_unfilled_slot_is_pending_for_36_hours(self):
+        slots = self.statuses("2026-12-08T15:00:00Z")
+        self.assertEqual(slots["2026-12-07"], {"slot": "2026-12-07", "status": "pending",
+                                               "missed_at": "2026-12-08T15:17:00+00:00"})
+        self.assertEqual(self.statuses("2026-12-08T15:17:01Z")["2026-12-07"]["status"], "missed")
+
+    def test_run_more_than_36_hours_late_still_counts_as_missed(self):
+        slots = self.statuses("2026-12-06T00:00:00Z", [{"id": 1, "created_at": "2026-12-04T16:00:00Z"}])
+        self.assertEqual(slots["2026-12-03"]["status"], "missed")
+        self.assertEqual(slots["2026-12-03"]["lag_hours"], 36.72)
+        self.assertEqual(slots["2026-12-04"]["status"], "missed")
+        self.assertEqual(slots["2026-12-05"]["status"], "pending")
+
+    def test_run_before_the_waited_slot_is_reported_not_assigned(self):
+        derived = slot_statuses([{"id": 1, "created_at": "2026-12-02T23:00:00Z"}], "2026-12-03",
+                                utc("2026-12-03T04:00:00Z"))
+        self.assertEqual(derived["early_runs"], [{"id": 1, "created_at": "2026-12-02T23:00:00Z"}])
+        self.assertEqual(derived["slots"], [{"slot": "2026-12-03", "status": "pending",
+                                             "missed_at": "2026-12-04T15:17:00+00:00"}])
 
 
 def results_fixture():
@@ -144,7 +196,7 @@ def plan_fixture(previous_heads=True):
             "changes": {"BHoM/BHoM": [{"sha": "a2", "pr": 10, "head_ref": "core-fix", "depends_on": []}],
                         "BHoM/OpenAI_Toolkit": [{"sha": "c2", "pr": 20, "head_ref": "core-fix", "depends_on": ["BHoM/BHoM#10"]}]},
             "lockstep": {"version": "10.0.0-alpha.4.0", "published": "2026-11-20T05:19:17+00:00", "age_days": 13.0,
-                         "published_today": False, "fleet_repos_covered": ["BHoM/BHoM", "BHoM/File_Toolkit"],
+                         "fleet_repos_covered": ["BHoM/BHoM", "BHoM/File_Toolkit"],
                          "outside_fleet": [], "packages": []}}
 
 
@@ -190,7 +242,8 @@ class DailyTests(unittest.TestCase):
         plan["run"]["note"] = "missed slot 2026-12-05"
         daily = build_daily(plan, results_fixture(), None, {"event": "workflow_dispatch"})
         self.assertIn("Note: missed slot 2026-12-05.", render_daily(daily))
-        self.assertEqual(aggregate([daily])["runs"][0]["note"], "missed slot 2026-12-05")
+        week = aggregate([daily], "2026-12-03", "2026-12-04", utc("2026-12-04T00:00:00Z"))
+        self.assertEqual(week["runs"][0]["note"], "missed slot 2026-12-05")
 
     def test_no_baseline(self):
         daily = build_daily(plan_fixture(previous_heads=False), results_fixture(), None,
@@ -205,24 +258,88 @@ class DailyTests(unittest.TestCase):
             self.assertIn(heading, text)
         self.assertNotIn("\u2014", text)
 
+    def test_render_survives_a_sorted_key_round_trip(self):
+        # Records are stored with sorted keys and re-rendered by rederive_daily.py.
+        stored = json.loads(json.dumps(self.daily, sort_keys=True))
+        self.assertEqual(render_daily(stored), render_daily(self.daily))
+
+
+def daily_for(run_id, event, created_at, failures=0, changes=1, scheduled_runs=()):
+    plan = plan_fixture()
+    plan["date"] = created_at[:10]
+    plan["run"] = {"id": run_id, "event": event, "created_at": created_at, "url": f"https://example/run/{run_id}"}
+    health = {"event": event, "created_at": created_at, "schedule_start": "2026-12-03",
+              "scheduled_runs": list(scheduled_runs)}
+    daily = build_daily(plan, results_fixture(), None, health)
+    daily["failures"] = daily["failures"][:failures]
+    daily["changes"] = dict(daily["changes"], count=changes)
+    return daily
+
 
 class WeeklyTests(unittest.TestCase):
-    def test_aggregate(self):
-        health = {"event": "schedule", "lag_hours": 20.5, "scheduled_runs": [], "missed_slots": [], "schedule_start": None}
-        first = build_daily(plan_fixture(), results_fixture(), None, health)
-        second = dict(first, date="2026-12-04", failures=[], counts={"pass": 3, "fail": 0, "not_attempted": 0},
-                      recovered=[{"repo": "OpenAI_Toolkit", "failing_since": "x", "green_at": "y", "hours_to_green": 24.0}],
-                      health=dict(health, lag_hours=22.5, missed_slots=["2026-12-02"]))
-        week = aggregate([first, second])
-        self.assertEqual(week["days"], 2)
-        self.assertEqual(week["repo_days"], 6)
-        self.assertEqual(week["failing_repo_days"], 1)
-        self.assertEqual(week["break_rate_per_repo_day"], 0.167)
-        self.assertEqual(week["attribution"], {"own_change": 1})
-        self.assertEqual(week["time_to_green_hours"], [24.0])
-        self.assertEqual(week["health"]["lag_hours"], {"median": 21.5, "max": 22.5})
-        self.assertEqual(week["health"]["missed_slots"], ["2026-12-02"])
-        self.assertIn("# Weekly fleet build report", render_weekly(week))
+    AS_OF = utc("2026-12-06T14:50:00Z")
+
+    def week(self):
+        listed = SCHEDULED_2026_12
+        runs = [daily_for(47266721936, "schedule", "2026-12-04T04:27:36Z", failures=1, changes=8, scheduled_runs=listed[:1]),
+                daily_for(47517906960, "schedule", "2026-12-05T12:06:52Z", changes=6, scheduled_runs=listed[:2]),
+                daily_for(47647151388, "schedule", "2026-12-06T12:03:56Z", changes=2, scheduled_runs=listed),
+                daily_for(47663613770, "workflow_dispatch", "2026-12-06T14:54:14Z", failures=1, changes=3,
+                          scheduled_runs=listed)]
+        runs[3]["run"]["note"] = "missed slot 2026-12-04"
+        return aggregate(runs, "2026-12-03", "2026-12-07", self.AS_OF)
+
+    def test_every_run_is_kept_and_marked(self):
+        # The make-up run shares a date with the 12-06 scheduled run. Both are data.
+        week = self.week()
+        self.assertEqual([(r["run"], r["kind"]) for r in week["runs"]],
+                         [(47266721936, "scheduled"), (47517906960, "scheduled"), (47647151388, "scheduled"),
+                          (47663613770, "manual")])
+        self.assertEqual(week["changes"], 19)
+        self.assertEqual(week["failing_repo_runs"], 2)
+        self.assertEqual(week["repo_runs"], 12)
+        self.assertEqual(week["attribution"], {"own_change": 2})
+
+    def test_lag_and_missed_come_from_scheduled_runs_only(self):
+        week = self.week()
+        self.assertEqual((week["health"]["scheduled"], week["health"]["manual"]), (3, 1))
+        self.assertEqual(week["health"]["lag_hours"], {"median": 8.83, "max": 25.18})
+        self.assertEqual(week["health"]["missed_slots"], ["2026-12-04"])
+        self.assertIsNone(week["runs"][3]["slot"])
+        self.assertIsNone(week["runs"][3]["lag_hours"])
+        self.assertEqual(week["runs"][0]["slot"], "2026-12-03")
+
+    def test_a_scheduled_run_with_no_record_still_fills_its_slot(self):
+        runs = [daily_for(47647151388, "schedule", "2026-12-06T12:03:56Z", scheduled_runs=SCHEDULED_2026_12)]
+        week = aggregate(runs, "2026-12-03", "2026-12-07", self.AS_OF)
+        self.assertEqual(week["health"]["missed_slots"], ["2026-12-04"])
+        self.assertEqual(len(week["runs"]), 1)
+
+    def test_render(self):
+        text = render_weekly(self.week())
+        self.assertIn("# Weekly fleet build report", text)
+        self.assertIn("4 runs (3 scheduled, 1 manual)", text)
+        self.assertNotIn("2014", text)
+
+
+class RederiveTests(unittest.TestCase):
+    def test_rederive_fixes_links_health_and_lockstep(self):
+        previous = daily_for(47266721936, "schedule", "2026-12-04T04:27:36Z")
+        daily = daily_for(47517906960, "schedule", "2026-12-05T12:06:52Z", scheduled_runs=SCHEDULED_2026_12[:2])
+        item = {"repo": "BHoM/Clipper_Toolkit", "sha": "s", "date": "d", "pr": 107, "title": "t",
+                "head_ref": "b", "depends_on": ["BHoM/BHoM_Engine#3661"], "note": None}
+        daily["changes"]["items"] = [item] * 27
+        daily["series"] = dict(daily["series"], explicit_links=27)
+        daily["health"] = dict(daily["health"], slot="2026-12-05T03:17:00+00:00", lag_hours=8.83,
+                               missed_slots=["2026-12-03"])
+        daily["lockstep"] = dict(daily["lockstep"], version="10.0.0-alpha.5.0",
+                                 published="2026-12-04T05:16:34.59+00:00", published_today=False)
+        result = rederive(daily, previous)
+        self.assertEqual(result["series"]["explicit_links"], 1)
+        self.assertEqual(sorted(result["health"]), ["created_at", "event", "schedule_start", "scheduled_runs"])
+        self.assertNotIn("published_today", result["lockstep"])
+        self.assertEqual(result["lockstep"]["hours_after_publish"], 30.84)
+        self.assertEqual(result["counts"], daily["counts"])
 
 
 if __name__ == "__main__":

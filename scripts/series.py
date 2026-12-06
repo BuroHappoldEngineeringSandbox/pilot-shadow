@@ -52,8 +52,9 @@ def branch_groups(changes, minimum=2):
 def summarise(changes):
     """changes: [{repo, pr, head_ref, depends_on}] for the merged changes in the window."""
     in_window = {f"{c['repo']}#{c['pr']}" for c in changes if c.get("pr") is not None}
-    links = [(f"{c['repo']}#{c['pr']}", target) for c in changes if c.get("pr") is not None
-             for target in c.get("depends_on", [])]
+    # Every commit of a PR carries the PR's links, so a link is a distinct PR pair.
+    links = sorted({(f"{c['repo']}#{c['pr']}", target) for c in changes if c.get("pr") is not None
+                    for target in c.get("depends_on") or []})
     groups = branch_groups(changes)
     bursts = {ref: members for ref, members in groups.items() if len(members) > BURST}
     ordinary = {ref: members for ref, members in groups.items() if len(members) <= BURST}

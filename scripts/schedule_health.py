@@ -1,51 +1,80 @@
-"""Daily schedule health: each run's lag behind its cron slot, and slots with no run.
+"""Daily schedule health, derived at report time from raw run created times (pilot-plan section 5.4).
 
-The slot is 17 3 * * * (03:17 UTC). A run is assigned to the latest slot at or
-before its created_at. Lags on this owner have been 18 to 23 h, so a run more
-than 24 h late would be assigned to the next slot and show as a missed day plus
-a short lag; the record keeps every created_at so that case can be re-read.
+Records store only each scheduled run's id and created_at; slots are derived
+here, so the rule can change without losing data.
+
+The rule is the queue model from the schedule investigation. The cron slot is
+17 3 * * * (03:17 UTC). The workflow waits on one slot at a time, starting with
+the first slot at or after schedule_start. A scheduled run fills the slot being
+waited on, whatever its lag. The next slot waited on is the first one after
+that run's created_at, so any slot in between is skipped and counts as missed.
+A slot with no run is pending until 36 h after it, then missed. A run more than
+36 h late still fills its slot for lag, but the slot counts as missed (the
+missed-day rule). Manual runs never fill a slot.
 """
 
 import datetime
 
 SLOT_HOUR, SLOT_MINUTE = 3, 17
+MISSED_AFTER = datetime.timedelta(hours=36)
+DAY = datetime.timedelta(days=1)
 
 
-def slot_for(created):
-    slot = created.replace(hour=SLOT_HOUR, minute=SLOT_MINUTE, second=0, microsecond=0)
-    return slot if slot <= created else slot - datetime.timedelta(days=1)
+def parse(text):
+    return datetime.datetime.fromisoformat(text.replace("Z", "+00:00"))
 
 
-def lag_hours(created):
-    return round((created - slot_for(created)).total_seconds() / 3600, 2)
+def first_slot_at_or_after(moment):
+    slot = moment.replace(hour=SLOT_HOUR, minute=SLOT_MINUTE, second=0, microsecond=0)
+    return slot if slot >= moment else slot + DAY
 
 
-def missed_slots(created_ats, start, end):
-    """Slot dates in [start, end) with no scheduled run assigned to them."""
-    covered = {slot_for(c).date() for c in created_ats}
-    missed, day = [], start
-    while day < end:
-        if day not in covered:
-            missed.append(day.isoformat())
-        day += datetime.timedelta(days=1)
-    return missed
+def first_slot_after(moment):
+    slot = first_slot_at_or_after(moment)
+    return slot if slot > moment else slot + DAY
 
 
-def health(event, created_at, scheduled_runs, schedule_start, today):
-    """Record for one run. scheduled_runs: [{id, created_at}] of this workflow's schedule runs."""
-    created = datetime.datetime.fromisoformat(created_at.replace("Z", "+00:00"))
-    times = [datetime.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")) for r in scheduled_runs]
-    record = {"event": event, "created_at": created_at,
-              "lag_hours": lag_hours(created) if event == "schedule" else None,
-              "slot": slot_for(created).isoformat() if event == "schedule" else None,
-              "schedule_start": schedule_start,
-              "scheduled_runs": [{"id": r["id"], "created_at": r["created_at"],
-                                  "slot": slot_for(t).date().isoformat(), "lag_hours": lag_hours(t)}
-                                 for r, t in zip(scheduled_runs, times)],
-              "missed_slots": []}
-    if schedule_start:
-        # A slot's run can still be pending for up to a day, so only slots
-        # before yesterday's are counted as missed.
-        start = datetime.date.fromisoformat(schedule_start)
-        record["missed_slots"] = missed_slots(times, start, today - datetime.timedelta(days=1))
-    return record
+def hours(delta):
+    return round(delta.total_seconds() / 3600, 2)
+
+
+def slot_statuses(scheduled_runs, schedule_start, as_of):
+    """scheduled_runs: [{id, created_at}]; schedule_start: 'YYYY-MM-DD'; as_of: aware datetime.
+
+    Returns runs with their slot and lag, every slot from schedule_start to
+    as_of with its status, and runs that came before the slot being waited on.
+    """
+    start = datetime.datetime.fromisoformat(schedule_start).replace(tzinfo=datetime.timezone.utc)
+    waiting = first_slot_at_or_after(start)
+    filled, runs, early = {}, [], []
+    for run in sorted(scheduled_runs, key=lambda r: parse(r["created_at"])):
+        created = parse(run["created_at"])
+        if created < waiting:
+            early.append({"id": run["id"], "created_at": run["created_at"]})
+            continue
+        filled[waiting] = run
+        runs.append({"id": run["id"], "created_at": run["created_at"], "slot": waiting.date().isoformat(),
+                     "lag_hours": hours(created - waiting)})
+        waiting = first_slot_after(created)
+    slots, slot = [], first_slot_at_or_after(start)
+    while slot <= as_of:
+        entry = {"slot": slot.date().isoformat()}
+        run = filled.get(slot)
+        if run:
+            lag = parse(run["created_at"]) - slot
+            entry.update(status="missed" if lag > MISSED_AFTER else "arrived", run=run["id"], lag_hours=hours(lag))
+        elif slot < waiting:
+            entry.update(status="missed")
+        elif as_of < slot + MISSED_AFTER:
+            entry.update(status="pending", missed_at=(slot + MISSED_AFTER).isoformat())
+        else:
+            entry.update(status="missed")
+        slots.append(entry)
+        slot += DAY
+    return {"runs": runs, "slots": slots, "early_runs": early}
+
+
+def health(event, created_at, scheduled_runs, schedule_start):
+    """Raw record for one run: no slot or lag, those are derived at report time."""
+    return {"event": event, "created_at": created_at, "schedule_start": schedule_start,
+            "scheduled_runs": [{"id": r["id"], "created_at": r["created_at"]} for r in scheduled_runs]}

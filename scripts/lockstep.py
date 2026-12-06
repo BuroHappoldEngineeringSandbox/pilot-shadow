@@ -55,11 +55,25 @@ def summarise(search, published, fleet_repos, now):
         "version": version,
         "published": published,
         "age_days": round((now - when).total_seconds() / 86400, 1) if when else None,
-        "published_today": bool(when and when.date() == now.date()),
         "packages": [{"id": p["id"], "repo": repo_of(p.get("projectUrl"))} for p in members],
         "fleet_repos_covered": [r for r in repos if r in fleet],
         "outside_fleet": [r for r in repos if r not in fleet],
     }
+
+
+def first_run_after_publish(lockstep, previous_created_at, created_at):
+    """Whether this run is the first daily run after the lockstep version was published, and how long after.
+
+    previous_created_at: the previous daily run's created_at, or None for the first record.
+    """
+    if not lockstep.get("published"):
+        return {"first_run_after_publish": False, "hours_after_publish": None}
+    published = datetime.datetime.fromisoformat(lockstep["published"].replace("Z", "+00:00"))
+    created = datetime.datetime.fromisoformat(created_at.replace("Z", "+00:00"))
+    previous = datetime.datetime.fromisoformat(previous_created_at.replace("Z", "+00:00")) if previous_created_at else None
+    first = published <= created and (previous is None or published > previous)
+    return {"first_run_after_publish": first,
+            "hours_after_publish": round((created - published).total_seconds() / 3600, 2) if first else None}
 
 
 def fetch(fleet_repos, now):

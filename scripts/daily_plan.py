@@ -23,7 +23,6 @@ import sys
 from fleet_repos import read_fleet
 from github_api import ApiError, request
 from lockstep import fetch as fetch_lockstep
-from schedule_health import slot_for
 from series import depends_on_links
 
 MAX_COMMITS = 250
@@ -73,7 +72,7 @@ def make_plan(config, daily_dir, map_path):
     repo, run_id = os.environ["REPO"], os.environ["RUN_ID"]
     run = request("GET", f"repos/{repo}/actions/runs/{run_id}")
     created = datetime.datetime.fromisoformat(run["created_at"].replace("Z", "+00:00"))
-    day = slot_for(created).date() if run["event"] == "schedule" else created.date()
+    day = created.date()
     fleet = read_fleet("develop")
     heads = {r: request("GET", f"repos/{r}/branches/develop")["commit"]["sha"] for r in fleet["repos"]}
     base = baseline(daily_dir, map_path)
