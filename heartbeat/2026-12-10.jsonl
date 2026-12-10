@@ -1,0 +1,1 @@
+{"event": "schedule", "healthy": true, "mode": "normal", "publish_started_at": "2026-12-10T18:08:27+00:00", "results": {"build": "success", "plan": "success", "validate": "success"}, "run_attempt": 1, "run_id": 48612553580}
