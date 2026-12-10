@@ -1,0 +1,760 @@
+{
+ "baseline": {
+  "source": "results/daily/2026-12-09-48355186140.json"
+ },
+ "build_minutes": 6.9,
+ "changes": {
+  "commits": 8,
+  "count": 3,
+  "items": [
+   {
+    "date": "2026-12-09T13:32:22Z",
+    "depends_on": [],
+    "head_ref": "LadybugTools_Toolkit-#378-MakeTimezoneAware",
+    "note": null,
+    "pr": 379,
+    "repo": "BHoM/LadybugTools_Toolkit",
+    "sha": "641e8c6ea61eeb54ea18fcac8b79a355679b566e",
+    "title": "add timezone info when creating timezones from analysis periods"
+   },
+   {
+    "date": "2026-12-10T10:34:50Z",
+    "depends_on": [],
+    "head_ref": "LadybugTools_Toolkit-#378-MakeTimezoneAware",
+    "note": null,
+    "pr": 379,
+    "repo": "BHoM/LadybugTools_Toolkit",
+    "sha": "17aa2edc44bb0e1f0698626ba31950ecb8a0b751",
+    "title": "return utc timezone from sunrise_sunset_azimuths"
+   },
+   {
+    "date": "2026-12-10T13:28:56Z",
+    "depends_on": [],
+    "head_ref": "LadybugTools_Toolkit-#378-MakeTimezoneAware",
+    "note": null,
+    "pr": 379,
+    "repo": "BHoM/LadybugTools_Toolkit",
+    "sha": "73c27b91b4aef879ba3e127e465415ff4a95fae8",
+    "title": "fix for seasonality"
+   },
+   {
+    "date": "2026-12-10T16:11:44Z",
+    "depends_on": [],
+    "head_ref": "LadybugTools_Toolkit-#378-MakeTimezoneAware",
+    "note": null,
+    "pr": 379,
+    "repo": "BHoM/LadybugTools_Toolkit",
+    "sha": "60724426d86a0ebd5231e839c39f1d0f142ff200",
+    "title": "Add timezone information to analysis periods (#379)"
+   },
+   {
+    "date": "2026-12-09T11:44:55Z",
+    "depends_on": [],
+    "head_ref": "Python_Toolkit-#278-Fixthkinterfiledialog",
+    "note": null,
+    "pr": 279,
+    "repo": "BHoM/Python_Toolkit",
+    "sha": "2ef74d8394fc86aa614e26ff9ae97ad20f78578c",
+    "title": "set thread to STA before calling CLR"
+   },
+   {
+    "date": "2026-12-09T16:43:56Z",
+    "depends_on": [],
+    "head_ref": "Python_Toolkit-#281-FigureContainerScaleGrowth",
+    "note": null,
+    "pr": 282,
+    "repo": "BHoM/Python_Toolkit",
+    "sha": "e633c8111cc62c28afcd3c41ba6d3730df7226e3",
+    "title": "FigureContainer: stop figures growing on every embed at display scales above 100% (#281)"
+   },
+   {
+    "date": "2026-12-10T09:28:25Z",
+    "depends_on": [],
+    "head_ref": "Python_Toolkit-#278-Fixthkinterfiledialog",
+    "note": null,
+    "pr": 279,
+    "repo": "BHoM/Python_Toolkit",
+    "sha": "0e4b6116e325ec3e7016ba2f28087d101a304a78",
+    "title": "Python: set current thread to STA before calling CLR (#279)"
+   },
+   {
+    "date": "2026-12-10T10:49:03Z",
+    "depends_on": [],
+    "head_ref": "Python_Toolkit-#281-FigureContainerScaleGrowth",
+    "note": null,
+    "pr": 282,
+    "repo": "BHoM/Python_Toolkit",
+    "sha": "78181361d3c85361ecbd25b4645d86e596bcdfc6",
+    "title": "FigureContainer: stop figures growing on every embed at display scales above 100% (#282)"
+   }
+  ],
+  "repos_changed": [
+   "LadybugTools_Toolkit",
+   "Python_Toolkit"
+  ]
+ },
+ "counts": {
+  "fail": 0,
+  "not_attempted": 0,
+  "pass": 44
+ },
+ "date": "2026-12-10",
+ "failures": [],
+ "finished_at": "2026-12-10T18:37:34+00:00",
+ "fleet": {
+  "repos": [
+   "BHoM/AGS_Toolkit",
+   "BHoM/BHoM",
+   "BHoM/BHoM_Adapter",
+   "BHoM/BHoM_Datasets",
+   "BHoM/BHoM_Engine",
+   "BHoM/BHoM_UI",
+   "BHoM/CSharp_Toolkit",
+   "BHoM/CarbonQueryDatabase_Toolkit",
+   "BHoM/Clipper_Toolkit",
+   "BHoM/ETABS_Toolkit",
+   "BHoM/EmbodiedSuffering_Toolkit",
+   "BHoM/Excel_Toolkit",
+   "BHoM/Excel_UI",
+   "BHoM/File_Toolkit",
+   "BHoM/GSA_Toolkit",
+   "BHoM/Grasshopper_UI",
+   "BHoM/HTTP_Toolkit",
+   "BHoM/IES_Toolkit",
+   "BHoM/Karamba3D_Toolkit",
+   "BHoM/LadybugTools_Toolkit",
+   "BHoM/LifeCycleAssessment_Toolkit",
+   "BHoM/Localisation_Toolkit",
+   "BHoM/Lusas_Toolkit",
+   "BHoM/MidasCivil_Toolkit",
+   "BHoM/Mongo_Toolkit",
+   "BHoM/OpenAI_Toolkit",
+   "BHoM/PowerPoint_Toolkit",
+   "BHoM/Psychrometrics_Toolkit",
+   "BHoM/Python_Toolkit",
+   "BHoM/RAM_Toolkit",
+   "BHoM/RFEM5_Toolkit",
+   "BHoM/RFEM6_Toolkit",
+   "BHoM/Revit_Toolkit",
+   "BHoM/Rhinoceros_Toolkit",
+   "BHoM/Robot_Toolkit",
+   "BHoM/SAP2000_Toolkit",
+   "BHoM/SAP_Toolkit",
+   "BHoM/SQLite_Toolkit",
+   "BHoM/STL_Toolkit",
+   "BHoM/Socket_Toolkit",
+   "BHoM/TriangleNet_Toolkit",
+   "BHoM/Versioning_Toolkit",
+   "BHoM/XML_Toolkit",
+   "BHoM/iAuditor_Toolkit"
+  ]
+ },
+ "fleet_change": {
+  "added": [],
+  "removed": []
+ },
+ "heads": {
+  "BHoM/AGS_Toolkit": "5b21ff52d1ecda8eeae0ace5c791271295df61bb",
+  "BHoM/BHoM": "bef0209945632c7338abf66a7f4b5a7db8814fd6",
+  "BHoM/BHoM_Adapter": "4ce149cc0ceca18bc2c098ed85b707805206eb52",
+  "BHoM/BHoM_Datasets": "1dd61fab36c0836188a60cf334e8d950ee456d45",
+  "BHoM/BHoM_Engine": "5a6f35fe51ce9446720e19dc09f30b25178e9aa4",
+  "BHoM/BHoM_UI": "e0f31854c8cad58e9dba25780ebd738880b99b5a",
+  "BHoM/CSharp_Toolkit": "afada8f6e75e8039f4537175c34e6852c914b6ab",
+  "BHoM/CarbonQueryDatabase_Toolkit": "aa45613300d64078d654891ff04c7c327912181c",
+  "BHoM/Clipper_Toolkit": "a2e458f83012e4e411928dc47397fefd6ca6e913",
+  "BHoM/ETABS_Toolkit": "2182e189daa3a3ebd35d2156d65cd5befa3c6557",
+  "BHoM/EmbodiedSuffering_Toolkit": "23f165f1970a1334522dcfcce2b5f20b5fe9ed32",
+  "BHoM/Excel_Toolkit": "7f21db51a93ba5606a195830f1b898783d8e6f28",
+  "BHoM/Excel_UI": "9b18563d97ecd41436f914138b6731e8f517a7b0",
+  "BHoM/File_Toolkit": "76a2b4ae422bc1ada3c68b5b09370107dd00df2a",
+  "BHoM/GSA_Toolkit": "d89638fb51eef02285429bdfa00ea96763130cf6",
+  "BHoM/Grasshopper_UI": "c815d71197f367ad1931dae6ee22043a57a1be4c",
+  "BHoM/HTTP_Toolkit": "3c9dfa19dba91fe65d840c445972144ad7a3e4b1",
+  "BHoM/IES_Toolkit": "3224b736d3a9fbab1b8cde6de2ef19949025f52f",
+  "BHoM/Karamba3D_Toolkit": "bf134025d62ba8c7f0381d09b54f7a4f5f099306",
+  "BHoM/LadybugTools_Toolkit": "60724426d86a0ebd5231e839c39f1d0f142ff200",
+  "BHoM/LifeCycleAssessment_Toolkit": "013d8ea56ba560f4e4f9a394b4df6b5b936ee46a",
+  "BHoM/Localisation_Toolkit": "a99a3e78f6d0871be96be04c8df32ede4af81a38",
+  "BHoM/Lusas_Toolkit": "699cdbce2ded8a47de49564e659cfd26eef8389a",
+  "BHoM/MidasCivil_Toolkit": "8b35a1dc5eb480084cbdaf5d530f44cd7555533b",
+  "BHoM/Mongo_Toolkit": "0681a2431b18a7311639d23a90db7b401d3b7de7",
+  "BHoM/OpenAI_Toolkit": "36c0cca37ad3282b096577f76381167587065c0a",
+  "BHoM/PowerPoint_Toolkit": "a070e108865ca4e21aa23e849cdada8679676cbe",
+  "BHoM/Psychrometrics_Toolkit": "230a46eb267452ee71fb6a465165e06f0b5888f5",
+  "BHoM/Python_Toolkit": "78181361d3c85361ecbd25b4645d86e596bcdfc6",
+  "BHoM/RAM_Toolkit": "938c4027f13ac8a6cfb6da471c48be5d806f3117",
+  "BHoM/RFEM5_Toolkit": "36d771b5d87820b5a7a9a7c1e05049775376ad87",
+  "BHoM/RFEM6_Toolkit": "6a735cea9136ae5876b21c0f558f60ed579af38c",
+  "BHoM/Revit_Toolkit": "07c5b1e7c68424577f619f71d9e13b4c8c915525",
+  "BHoM/Rhinoceros_Toolkit": "d287ec440969e4fc3d23defa07733ef6196ea885",
+  "BHoM/Robot_Toolkit": "7d5160c271996adb9e650524906d06c72ae49392",
+  "BHoM/SAP2000_Toolkit": "b9c0de8fcb6a6e5d8b70ca8fc934a05db84a6df7",
+  "BHoM/SAP_Toolkit": "5cdccab07a8cbc32509a9e71c26cfcb70f2df39e",
+  "BHoM/SQLite_Toolkit": "042e4379dd6799f661fd8f49b0fa231a380a87f2",
+  "BHoM/STL_Toolkit": "40085feb430aacf08cbfd34bb1d22fa54bbd067e",
+  "BHoM/Socket_Toolkit": "f5e21279a52d17f47847c3abed255f0a31367b60",
+  "BHoM/TriangleNet_Toolkit": "22f6965ce2c41a9e78a829896cf57cdaed18e6c1",
+  "BHoM/Versioning_Toolkit": "b0b8c9fa8f77acd090dde25a4e76b2a1fa423f2e",
+  "BHoM/XML_Toolkit": "2b464ae7c606af9a09b3e55052e875f0aa5cfa8a",
+  "BHoM/iAuditor_Toolkit": "1c4e9796efb5a1b1a92660173cba7c243b3e2234"
+ },
+ "health": {
+  "created_at": "2026-12-10T18:25:55Z",
+  "event": "schedule",
+  "schedule_start": "2026-12-03",
+  "scheduled_runs": [
+   {
+    "created_at": "2026-12-04T04:27:36Z",
+    "id": 47266721936
+   },
+   {
+    "created_at": "2026-12-05T12:06:52Z",
+    "id": 47517906960
+   },
+   {
+    "created_at": "2026-12-06T12:03:56Z",
+    "id": 47647151388
+   },
+   {
+    "created_at": "2026-12-07T13:40:11Z",
+    "id": 47833070048
+   },
+   {
+    "created_at": "2026-12-08T14:35:06Z",
+    "id": 48083140845
+   },
+   {
+    "created_at": "2026-12-09T16:55:35Z",
+    "id": 48355186140
+   },
+   {
+    "created_at": "2026-12-10T18:25:55Z",
+    "id": 48616109328
+   }
+  ]
+ },
+ "installer_sha": "8f73f14457fa98169fb4d076fd36e01aa47331ce",
+ "lockstep": {
+  "age_days": 6.5,
+  "covered_status": {
+   "BHoM": "pass",
+   "BHoM_Adapter": "pass",
+   "BHoM_Engine": "pass",
+   "BHoM_UI": "pass",
+   "CSharp_Toolkit": "pass",
+   "Excel_Toolkit": "pass",
+   "File_Toolkit": "pass",
+   "LadybugTools_Toolkit": "pass",
+   "LifeCycleAssessment_Toolkit": "pass",
+   "Localisation_Toolkit": "pass",
+   "Mongo_Toolkit": "pass",
+   "PowerPoint_Toolkit": "pass",
+   "Python_Toolkit": "pass",
+   "TriangleNet_Toolkit": "pass"
+  },
+  "first_run_after_publish": false,
+  "fleet_repos_covered": [
+   "BHoM/BHoM",
+   "BHoM/BHoM_Adapter",
+   "BHoM/BHoM_Engine",
+   "BHoM/BHoM_UI",
+   "BHoM/CSharp_Toolkit",
+   "BHoM/Excel_Toolkit",
+   "BHoM/File_Toolkit",
+   "BHoM/LadybugTools_Toolkit",
+   "BHoM/LifeCycleAssessment_Toolkit",
+   "BHoM/Localisation_Toolkit",
+   "BHoM/Mongo_Toolkit",
+   "BHoM/PowerPoint_Toolkit",
+   "BHoM/Python_Toolkit",
+   "BHoM/TriangleNet_Toolkit"
+  ],
+  "hours_after_publish": null,
+  "outside_fleet": [
+   "BHoM/BHoMAnalytics_Toolkit",
+   "BHoM/SQL_Toolkit"
+  ],
+  "packages": [
+   {
+    "id": "BHoM",
+    "repo": "BHoM/BHoM"
+   },
+   {
+    "id": "BHoM.Adapter",
+    "repo": "BHoM/BHoM_Adapter"
+   },
+   {
+    "id": "BHoM.Engine",
+    "repo": "BHoM/BHoM_Engine"
+   },
+   {
+    "id": "BHoM.Interop.Analytics",
+    "repo": "BHoM/BHoMAnalytics_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.CSharp",
+    "repo": "BHoM/CSharp_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.Excel",
+    "repo": "BHoM/Excel_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.File",
+    "repo": "BHoM/File_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.LadybugTools",
+    "repo": "BHoM/LadybugTools_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.LifeCycleAssessment",
+    "repo": "BHoM/LifeCycleAssessment_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.Localisation",
+    "repo": "BHoM/Localisation_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.Mongo",
+    "repo": "BHoM/Mongo_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.PowerPoint",
+    "repo": "BHoM/PowerPoint_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.Python",
+    "repo": "BHoM/Python_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.SQL",
+    "repo": "BHoM/SQL_Toolkit"
+   },
+   {
+    "id": "BHoM.Interop.TriangleNet",
+    "repo": "BHoM/TriangleNet_Toolkit"
+   },
+   {
+    "id": "BHoM.UI",
+    "repo": "BHoM/BHoM_UI"
+   }
+  ],
+  "published": "2026-12-04T05:16:34.59+00:00",
+  "version": "10.0.0-alpha.5.0"
+ },
+ "map_summary": {
+  "one_version_committed_dlls": 1,
+  "one_version_packages": 1,
+  "overwritten_files": [
+   "Assemblies/GSA87_Adapter.dll",
+   "Assemblies/Revit_Core_Adapter_2023.dll",
+   "Assemblies/Revit_Core_Engine_2023.dll",
+   "Assemblies/System.Buffers.dll",
+   "Assemblies/System.Memory.dll",
+   "Assemblies/System.Runtime.CompilerServices.Unsafe.dll",
+   "Assemblies/System.Text.Encoding.CodePages.dll",
+   "Assemblies/System.Threading.Tasks.Extensions.dll"
+  ],
+  "undeclared_build_order_risk": [
+   "OpenAI_Toolkit -> File_Toolkit"
+  ]
+ },
+ "order": "map",
+ "recovered": [],
+ "repos": [
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.37,
+   "repo": "BHoM",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "BHoM_Datasets",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.74,
+   "repo": "BHoM_Engine",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "BHoM_Adapter",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.08,
+   "repo": "BHoM_UI",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "Clipper_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "CSharp_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "EmbodiedSuffering_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.1,
+   "repo": "Excel_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.08,
+   "repo": "Excel_UI",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "File_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release87",
+    "Release101",
+    "Release102"
+   ],
+   "minutes": 0.25,
+   "repo": "GSA_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "HTTP_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "IES_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.13,
+   "repo": "Karamba3D_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "LifeCycleAssessment_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "Localisation_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "AGS_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "CarbonQueryDatabase_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release16",
+    "Release17"
+   ],
+   "minutes": 0.21,
+   "repo": "ETABS_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "iAuditor_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release220",
+    "Release230",
+    "Release240"
+   ],
+   "minutes": 0.25,
+   "repo": "Lusas_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.09,
+   "repo": "MidasCivil_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.15,
+   "repo": "Mongo_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.09,
+   "repo": "OpenAI_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.08,
+   "repo": "PowerPoint_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "Psychrometrics_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "Python_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.08,
+   "repo": "LadybugTools_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "RAM_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.16,
+   "repo": "RFEM5_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release_V682",
+    "Release_V12"
+   ],
+   "minutes": 0.48,
+   "repo": "RFEM6_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.19,
+   "repo": "Rhinoceros_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.17,
+   "repo": "Grasshopper_UI",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.11,
+   "repo": "Robot_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.08,
+   "repo": "SAP2000_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "Socket_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release",
+    "Release2023",
+    "Release2024",
+    "Release2025",
+    "Release2026",
+    "Release2027"
+   ],
+   "minutes": 1.01,
+   "repo": "Revit_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.28,
+   "repo": "SQLite_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "TriangleNet_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.07,
+   "repo": "STL_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.12,
+   "repo": "Versioning_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.08,
+   "repo": "XML_Toolkit",
+   "status": "pass"
+  },
+  {
+   "configs": [
+    "Release"
+   ],
+   "minutes": 0.21,
+   "repo": "SAP_Toolkit",
+   "status": "pass"
+  }
+ ],
+ "run": {
+  "created_at": "2026-12-10T18:25:55Z",
+  "event": "schedule",
+  "id": 48616109328,
+  "note": null,
+  "url": "https://github.com/BuroHappoldEngineeringSandbox/pilot-shadow/actions/runs/48616109328"
+ },
+ "runner": {
+  "image": "win25-vs2026 20261129.326.1",
+  "msbuild": "18.12.3.55912",
+  "nuget": "NuGet Version: 8.0.0.137"
+ },
+ "series": {
+  "branch_groups": [],
+  "bursts": [],
+  "changes": 3,
+  "commits_in_those_prs": 8,
+  "explicit_links": 0,
+  "explicit_links_both_in_window": 0,
+  "links": [],
+  "overlap_links_in_same_branch_group": 0,
+  "with_pr": 3
+ },
+ "started_at": "2026-12-10T18:27:56+00:00",
+ "streaks": {}
+}
